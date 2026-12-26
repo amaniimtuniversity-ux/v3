@@ -84,7 +84,13 @@ episode.
 `ur_studio/brand.py` (single-threaded 4K frame encoder) — all committed with this
 release, plus `ep84_production_notes/NARRATION_HINGLISH_voice00.txt`.
 
-_Verification block appended after publish._
+## Publish verification
+
+- Commit `5d83ba7` → follow-up `6066202` on `main` (v3), tag `ep84`
+- Release **498285209** — 5 assets uploaded (video/mp4 ×4, image/jpeg)
+- Range-GET check on every asset: **HTTP 206** × 5
+- Master asset: 1,273,131,538 B · shorts 18,594,361 / 7,928,877 / 7,789,677 B ·
+  thumbnail 3,401,652 B
 
 ## Chapter starts
 
