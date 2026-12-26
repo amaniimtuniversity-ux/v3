@@ -93,4 +93,17 @@ The KSC image library has 8,000-px launch frames from other angles — EP88
 should pull the largest available version for any launch-day shot rather than
 the first feasible one.
 
-@@VERIFY@@
+## Publish verification (checked after upload)
+
+| Asset | HTTP | Bytes |
+|---|---|---|
+| ep87_the_spy_glass.mp4 | 206 | 1,912,924,901 |
+| ep87_short1.mp4 | 206 | 9,311,964 |
+| ep87_short2.mp4 | 206 | 11,627,099 |
+| ep87_short3.mp4 | 206 | 17,531,324 |
+| ep87_thumbnail.jpg | 206 | 2,412,489 |
+| ep87_RELEASE_NOTES.md | 206 | 4,900+ |
+
+Range request `-r 0-1023` returned 206 on all six assets, release reports
+6 assets on tag `ep87`. Commit `61bb80b` on `main`.
+

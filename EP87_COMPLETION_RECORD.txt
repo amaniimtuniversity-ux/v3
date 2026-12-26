@@ -1,0 +1,128 @@
+=========================================================
+UNSEEN REALITY — EPISODE 87 COMPLETION RECORD
+=========================================================
+Episode  : 87 — The Spy Glass
+Topic    : Roman Space Telescope — the NRO mirror, the cancellations,
+           the 30 Aug 2026 launch, and the seven first images
+Published: 2026-12-26 (Asia/Kolkata)
+Repo     : github.com/amaniimtuniversity-ux/v3
+Release  : 498689958  https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep87
+Tag      : ep87 -> commit 61bb80b (main)
+Assets   : 6 uploaded, all verified 206 with a 1 KiB range request
+
+---------------------------------------------------------
+1. MASTER
+---------------------------------------------------------
+File        : ep87_the_spy_glass.mp4
+Size        : 1,912,924,901 bytes (1.78 GiB)
+Runtime     : 530.63 s (8:51)
+Video       : H.264 High, 3840x2160 (4K UHD), 30 fps, yuv420p, 28.7 Mbps
+Audio       : AAC-LC 111 kbps, 48 kHz stereo
+Loudness    : -15.9 LUFS integrated, -2.1 dBTP true peak, LRA 2.5 LU
+Structure   : 14 chapters / 52 shots, 10 spoken + 4 silent data interludes
+Voice       : Hinglish, 184.86 s of speech across S00-S09
+Score       : original, generated in-pipeline (A drone bed, 700 s)
+On-screen   : ALL TEXT ENGLISH (house rule from EP86)
+
+Voice durations (s): S00 16.31  S01 19.83  S02 19.19  S03 19.51  S04 18.55
+                     S05 21.11  S06 17.59  S07 21.75  S08 17.27  S09 13.75
+
+Chapter starts: 00:00 00:11 00:31 00:57 01:23 01:48 02:49 03:14 03:42
+                04:43 05:07 05:35 06:36 07:00 08:00 08:21
+
+---------------------------------------------------------
+2. SHORTS (1080x1920)
+---------------------------------------------------------
+ep87_short1.mp4   25.38 s   from S01 "The Gift"
+ep87_short2.mp4   24.07 s   from S04 "The Camera"
+ep87_short3.mp4   27.70 s   from S07 "Two Weeks Ago" (first images)
+Post plan: Day 0 / Day 1 / Day 2, 19:30 IST.
+
+---------------------------------------------------------
+3. THUMBNAIL
+---------------------------------------------------------
+ep87_thumbnail.jpg  3840x2160  2,412,489 bytes
+Text: "A SPY AGENCY'S / GAVE NASA THIS"
+Background: Roman's galactic-core star field (10 Gpx). Inset: Carina slice,
+tagged "CARINA · ROMAN, 7 DEC 2026". Kicker "ROMAN SPACE TELESCOPE · EP87".
+
+---------------------------------------------------------
+4. WHAT CHANGED FOR THIS EPISODE
+---------------------------------------------------------
+- Content: entirely new imagery class. After EP86's terrain-heavy look, EP87
+  leads with real Roman first-image data (nebulae, galaxy fields, a 10-gigapixel
+  mosaic), so no chapter reads as "brown ground".
+- Format: four silent "data interlude" chapters (X1-X4) carrying numbers on
+  cards over music only. They break narration rhythm between every two
+  spoken chapters and give the retention curve a breather.
+- Hook: "a spy agency gave NASA two telescopes, free" inside the first 8 s.
+- Score: new key (A, 98 Hz base), regenerated from scratch.
+- Caption discipline: long stat lines shortened after QC caught the
+  "$75,000 TO $100,000 A YEAR." card touching the stat panel. Re-rendered S02
+  only (REUSE_SEGMENTS=1) rather than the whole master.
+
+---------------------------------------------------------
+5. SOURCES & ACCURACY
+---------------------------------------------------------
+Every number is traced in ep87_fact_check_and_sources.txt.
+Primary: NASA "Building Roman" (2026); NASA/JPL 4 Dec 2025; NASA release
+26-071 (launch); NASA release 26-101 (first images, 7 Dec 2026);
+Scientific American 13 Oct 2026 (NRO transfer); spacedaily 17 Sep and
+30 Aug 2026 (mirror rebuild, storage cost, $4.316B, nine months early);
+GAO replanned life-cycle cost; NPR and Astronomy coverage of the AGU
+briefing.
+
+Stated limits kept on screen and in voice:
+- surplus optics, not a complete telescope
+- mirror substantially rebuilt, not "turned around"
+- potential technology demonstration, not a science result
+- coronagraph cancelled a star; it has not imaged a planet
+- 100,000 exoplanets is a projection, not a count
+
+Imagery: NASA/STScI/Caltech-IPAC data products + NASA photography
+(Chris Gunn, SpaceX joint credit, KSC, JPL-Caltech, Joel Kowsky).
+No artist's concepts, no AI frames.
+
+---------------------------------------------------------
+6. QC
+---------------------------------------------------------
+qc87_master.jpg — 24 frames across all 14 chapters: English text, legible on
+scrim, no clipping after the S02 re-render, badge on every shot.
+Thumbnail reviewed at 1280x720 before upload.
+Two plates are upscaled below native 4K (launch_sun 1.28x, pad 1.92x) and
+are flagged in the credits file rather than hidden.
+Duplicate check vs EP37-86 in ep87_duplicate_check.txt.
+
+Known limitation logged for EP88: pull the largest available KSC launch frame
+instead of the first feasible one, so no launch plate needs upscaling.
+
+---------------------------------------------------------
+7. FILES
+---------------------------------------------------------
+Workspace root:
+  ep87_the_spy_glass.mp4             master
+  ep87_short1/2/3.mp4                vertical shorts
+  ep87_thumbnail.jpg                 3840x2160
+  ep87_fact_check_and_sources.txt
+  ep87_CREDITS_AND_LICENSES.txt
+  ep87_duplicate_check.txt
+  ep87_youtube_upload_kit.txt        (chapters filled)
+  ep87_shorts_reels_kit.txt          (durations filled)
+  ep87_narration_hinglish.txt
+  ep87_RELEASE_NOTES.md
+  qc87_master.jpg                    QC contact sheet
+  qc87_plates.jpg, qc87_data.jpg     plate and source review sheets
+  ep87_production_notes/NARRATION_HINGLISH_voice00.txt
+Repo (v3):
+  ep87_*.txt, ep87_RELEASE_NOTES.md, ep87_production_notes/, qc87_master.jpg
+  ur_studio/ep87_spec.json, ep87_short_spec.json, mkspec.py, oneplate.py,
+  mkthumb87.py, mkchapters.py, mkbed87.sh
+
+---------------------------------------------------------
+8. STATE AFTER PUBLISH
+---------------------------------------------------------
+EP84 Titan (610.50 s, release 498285209)
+EP85 Bennu (614.53 s, release 498384690)
+EP86 Mars kept the rock (526.43 s, release 498526125)
+EP87 The Spy Glass (530.63 s, release 498689958)  <- current
+Next episode not started. Topics 37-87 consumed except 72 (held).
