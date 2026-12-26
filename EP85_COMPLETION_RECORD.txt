@@ -1,0 +1,81 @@
+UNSEEN REALITY — COMPLETION RECORD
+EPISODE 85 — "Bennu: Zindagi Ka Kaccha Maal" (OSIRIS-REx asteroid sample)
+===============================================================
+RELEASE ID   : 498384690
+RELEASE URL  : https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep85
+REPO         : amaniimtuniversity-ux/v3   (branch main)
+TAG          : ep85
+COMMIT       : e49bb80  (EP85: Bennu: Zindagi Ka Kaccha Maal — 4K master,
+               kits, specs, plates)
+DATE         : 2026-12-26
+===============================================================
+
+1. MASTER
+   ep85_bennu_zindagi_ka_kaccha_maal.mp4
+   duration    614.53 s  (10:14)
+   resolution  3840 x 2160  (4K UHD)
+   fps / codec 30.000 fps, H.264 High, yuv420p
+   video rate  24.9 Mbps (two-pass per shot: ultrafast crf18 -> veryfast crf20)
+   audio       AAC-LC 114 kbps, 48 kHz stereo
+   loudness    -17.3 LUFS integrated, -1.6 dBTP, LRA 14.0
+   size        1,922,104,770 B  (1.79 GiB)
+   faststart   yes
+
+2. SHORTS (1080 x 1920)
+   ep85_short1.mp4   27.17 s   "2016 se 2018: safar"            8,385,995 B
+   ep85_short2.mp4   31.13 s   "121 gram mein kya mila"        10,102,068 B
+   ep85_short3.mp4   33.67 s   "ATP ka dil / phosphorus"        9,297,109 B
+
+3. THUMBNAIL
+   ep85_thumbnail.jpg  3840 x 2160, JPEG q92, 1,912,805 B
+   "121 GRAM ASTEROID KA MAAL" + "ZINDAGI KE SAARE INGREDIENTS"
+   inset: opened sample canister (TAGSAM), labelled "TAGSAM · 121.6 GRAM SAMPLE"
+
+4. CONTENT
+   Breaking science: Nature (2 Dec 2026, Hirakawa et al.) and Nature Astronomy
+   (11 Dec 2026, Naraoka et al.) — phosphoesters and polyphosphates in the
+   Bennu sample; NASA release 16 Dec 2026.
+   Sample facts used: 121.6 g, 14/20 amino acids, 5/5 nucleobases, ribose and
+   glucose, ammonia, urea, triphosphate 0.18 umol/g, diphosphate 2.16 umol/g,
+   chains to heptaphosphate, bulk P 1,052-1,567 ppm, 50-70% water-soluble P in
+   mottled grains, formation <100 C (carbonates 20-40 C).
+   Explicit non-claims: ATP not detected; no life evidence.
+
+5. QUALITY WORK
+   - 12 plates at true 3840x2160 from native NASA files; ten downsampled from
+     larger sources, only the Atlas V liftoff upscaled (1.28x).
+   - Native 4K typography and stat cards; EP_HQ two-pass encode path (same as
+     EP84) with the layer-free-before-pass-2 memory fix.
+   - Thumbnail 3840x2160; background muted 0.62 so the MapCam annotation boxes
+     do not fight the type.
+
+6. QC
+   qc85_plates.jpg  — 12 plates reviewed (native size, scale factors)
+   qc85_master.jpg  — 24-frame contact sheet across the master: clean type,
+                      readable captions, no ghosting or seams
+   Chapters recomputed from the rendered segment durations (14 chapters).
+
+7. ASSETS UPLOADED (5) AND VERIFIED
+   ep85_bennu_zindagi_ka_kaccha_maal.mp4  206 (range GET 0-1023)
+   ep85_short1.mp4                        206
+   ep85_short2.mp4                        206
+   ep85_short3.mp4                        206
+   ep85_thumbnail.jpg                     206
+
+8. TEXT DELIVERABLES (workspace + repo)
+   ep85_fact_check_and_sources.txt   ep85_CREDITS_AND_LICENSES.txt
+   ep85_duplicate_check.txt          ep85_youtube_upload_kit.txt
+   ep85_shorts_reels_kit.txt         ep85_narration_hinglish.txt
+   ep85_RELEASE_NOTES.md             ep85_production_notes/NARRATION_HINGLISH_voice00.txt
+
+9. PIPELINE FILES COMMITTED
+   ur_studio/ep85_spec.json, ep85_short_spec.json, mkspec.py, oneplate.py,
+   mkthumb85.py, mkchapters.py (plus the shared motion.py / build_ep.py /
+   brand.py 4K path)
+
+10. LOCAL COPIES
+   /home/user/ep85_bennu_zindagi_ka_kaccha_maal.mp4 (1.79 GiB)
+   /home/user/ep85_short1.mp4  ep85_short2.mp4  ep85_short3.mp4
+   /home/user/ep85_thumbnail.jpg
+===============================================================
+STATUS: COMPLETE — published to v3, verified.

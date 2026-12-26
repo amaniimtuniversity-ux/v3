@@ -88,4 +88,10 @@ found, and there is no sign of life on Bennu. It is prebiotic chemistry, not lif
 - No artist's concepts: every visual is real spacecraft data or real NASA
   photography from JSC, GSFC, KSC and the Utah recovery.
 
-_Verification block appended after publish._
+## Publish verification
+
+- Commit `e49bb80` on `main` (v3), tag `ep85`
+- Release **498384690** — 5 assets uploaded (video/mp4 ×4, image/jpeg)
+- Range-GET on every asset: **HTTP 206** × 5
+- Master asset: 1,922,104,770 B (under the 2 GiB per-asset limit) ·
+  shorts 8,385,995 / 10,102,068 / 9,297,109 B · thumbnail 1,912,805 B
