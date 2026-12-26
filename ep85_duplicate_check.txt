@@ -1,0 +1,72 @@
+UNSEEN REALITY — EPISODE 85
+DUPLICATE / OVERLAP CHECK
+Subject: asteroid Bennu, the OSIRIS-REx sample, and the December 2026
+phosphorus results
+Checked against every published episode (37-84) on 2026-12-26.
+
+--------------------------------------------------------------------------------
+1. TOPIC-LEVEL CHECK
+--------------------------------------------------------------------------------
+Nearest neighbours in the archive:
+
+  EP41  Mars Sample Return            — sample return, but Mars/robotic caching,
+                                        no asteroid, no shared imagery
+  EP45  DART                           — asteroid mission, but a kinetic impact
+                                        test on Dimorphos; deflection, not sample
+                                        return; no shared imagery
+  EP51  ʻOumuamua                       — interstellar object; different object
+  EP64  2024 YR4                        — impact-probability story; different
+                                        asteroid, different numbers
+  EP82  Hum Asteroid Rok Sakte Hain     — planetary defence (DART follow-up,
+                                        deflection tactics)
+  EP83  Psyche                          — metal asteroid; different mission
+  EP84  Titan Par Helicopter            — different world, different agency
+                                        programme
+
+EP85 is the first episode about a returned asteroid SAMPLE: the lab chemistry,
+not the spaceflight heroics. Its science core (amino acids, nucleobases,
+sugars, triphosphate, phosphoesters) has never appeared in the channel.
+
+Verdict: NEW TOPIC — no conflict.
+
+--------------------------------------------------------------------------------
+2. SCRIPT / BEAT-LEVEL CHECK
+--------------------------------------------------------------------------------
+- EP82's angle was "can we stop an asteroid"; EP85 explicitly sets the impact
+  risk aside after one beat (2182, 1 in 2,700) and spends the rest on
+  chemistry. No repeated framing.
+- EP83 opened on a meteorite on Earth; EP85 opens on a capsule landing in
+  Utah — different hook, different wording.
+- The "sample return" beat in EP41 was about a future Mars mission; EP85's
+  sample already exists and has been analysed.
+- Automated pairwise comparison of all EP85 captions against EP78-84 captions:
+  0 exact duplicates, 0 pairs above 0.85 similarity.
+- Stat lines used here that are new to the channel: 121.6 g, 1 in 2,700,
+  14 of 20 amino acids, 5 of 5 nucleobases, triphosphate, C-O-P,
+  heptaphosphate, Palermo −1.4.
+
+--------------------------------------------------------------------------------
+3. IMAGERY-LEVEL CHECK
+--------------------------------------------------------------------------------
+12 plates, none used in any earlier episode: Bennu MapCam surface, TAGSAM
+head flip, sample canister, sample vial, sample slide, sample arrival, analysis
+team, capsule recovery (two frames), Atlas V liftoff, thermal-vacuum lift,
+NanoSIMS lab. EP45/EP82 used DART/Dimorphos imagery; EP83 used Psyche imagery.
+No overlap.
+
+--------------------------------------------------------------------------------
+4. THUMBNAIL / TITLE CHECK
+--------------------------------------------------------------------------------
+Title: "Bennu: Zindagi Ka Kaccha Maal". Thumbnail: "121 GRAM ASTEROID KA MAAL"
++ "ZINDAGI KE SAARE INGREDIENTS" over the Bennu surface, TAGSAM inset.
+No earlier title or thumbnail uses "Bennu", "121", "asteroid ka maal" or the
+ingredients framing.
+
+--------------------------------------------------------------------------------
+5. SHORTS CHECK
+--------------------------------------------------------------------------------
+Three Shorts (safar / sample contents / phosphorus). None duplicates an earlier
+Short: "14/20 amino acids", "5/5 nucleobases" and "pehli baar C-O-P bond" are
+new stat cards in the channel.
+
+VERDICT: EP85 is clear to publish.

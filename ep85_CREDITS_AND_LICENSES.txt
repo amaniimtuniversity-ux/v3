@@ -1,0 +1,102 @@
+UNSEEN REALITY — EPISODE 85
+CREDITS, LICENCES AND ATTRIBUTION
+Title: "Bennu: Zindagi Ka Kaccha Maal" (NASA OSIRIS-REx asteroid sample)
+
+--------------------------------------------------------------------------------
+1. IMAGERY — shot by shot
+--------------------------------------------------------------------------------
+Every still is real NASA imagery: OSIRIS-REx spacecraft data, sample
+photography from Johnson Space Center and Goddard, recovery and launch
+photography, and one 2025 laboratory photograph. No artist's concepts, no
+AI-generated photography, no stock imagery, no ISRO or Chinese-agency imagery.
+
+bennusurf — "A Region of Bennu's Northern Hemisphere Close Up"
+  NASA/Goddard/University of Arizona — OSIRIS-REx MapCam wide view and
+  close-ups. https://images-api.nasa.gov/search?nasa_id=2019-02-25_regolith_image_compilation
+
+tagflip — "OSIRIS-REx - Flipping the TAGSAM" (jsc2023e058644)
+  NASA/Johnson Space Center — astromaterials processors setting the TAGSAM
+  head down in the canister glovebox after flipping it.
+  https://images-api.nasa.gov/search?nasa_id=jsc2023e058644
+
+canister — "OSIRIS-REx sample canister with lid open" (jsc2024e023024)
+  NASA/Johnson Space Center — photography by Erika Blumenfeld & Joseph
+  Aebersold. https://images-api.nasa.gov/search?nasa_id=jsc2024e023024
+
+vial — "Vial with Sample of Asteroid Bennu" (Bennu_Sample2)
+  NASA/Goddard — a portion of the returned sample in a laboratory vial.
+  https://images-api.nasa.gov/search?nasa_id=Bennu_Sample2
+
+gravel — "Sample of Asteroid Bennu" (DSCN0130)
+  NASA/Goddard — photo by Molly Wasser. Sample material on a microscope slide.
+  https://images-api.nasa.gov/search?nasa_id=DSCN0130
+
+arrives — "OSIRIS-REx Bennu Sample Arrives at NASA Goddard" (DSCN0120)
+  NASA/Goddard — photo by Molly Wasser.
+  https://images-api.nasa.gov/search?nasa_id=DSCN0120
+
+team — "OSIRIS-REx Sample Analysis Team Members at NASA Goddard" (DSCN0123)
+  NASA/Goddard — photo by Molly Wasser.
+  https://images-api.nasa.gov/search?nasa_id=DSCN0123
+
+capsule1 — "OSIRIS-REx Sample Return" (NHQ202309240025)
+  NASA/Keegan Barber — curation teams processing the sample return capsule in
+  a cleanroom at the Utah Test and Training Range, 24 Sept 2023.
+  https://images-api.nasa.gov/search?nasa_id=NHQ202309240025
+
+capsule2 — "OSIRIS-REx Sample Return" (NHQ202309250005)
+  NASA/Keegan Barber — recovery and curation teams before loading the science
+  canister, 25 Sept 2023.
+  https://images-api.nasa.gov/search?nasa_id=NHQ202309250005
+
+liftoff — "OSIRIS-REx Liftoff" (KSC-20160908-PH_SRJ03_0024)
+  NASA/Sandy Joseph and Tim Terry — Atlas V lifting off from Space Launch
+  Complex 41, 8 Sept 2016.
+  https://images-api.nasa.gov/search?nasa_id=KSC-20160908-PH_SRJ03_0024
+
+tvac — "OSIRIS-REx lift into thermal vacuum testing"
+  NASA/Marina Behabetz — spacecraft being lifted into the thermal-vacuum
+  chamber at Lockheed Martin.
+  https://images-api.nasa.gov/search?nasa_id=nasas-osiris-rex-spacecraft-in-thermal-vacuum-testing_24994043003_o
+
+lab2025 — "OSIRIS-REx Research" (jsc2025e008857)
+  NASA/JSC/James Blair — Ann Nguyen at the NanoSIMS 50L ion microprobe in the
+  Astromaterials Research and Exploration Science division.
+  https://images-api.nasa.gov/search?nasa_id=jsc2025e008857
+
+--------------------------------------------------------------------------------
+2. AUDIO
+--------------------------------------------------------------------------------
+Narration: original Hinglish script written for this episode; synthetic
+voice-00 performance. No third-party voice recordings.
+
+Music bed: the channel's standard bed (Crypto / Fretless / Snowdrop
+royalty-free library cues) — licensed for monetised YouTube use; credited
+here for completeness. Sound design: original, generated in-house.
+
+--------------------------------------------------------------------------------
+3. SCIENCE SOURCES CITED IN THE EPISODE
+--------------------------------------------------------------------------------
+Hirakawa et al., Nature (2 December 2026) — phosphoesters in Bennu samples.
+Naraoka et al., Nature Astronomy (11 December 2026) — polyphosphates.
+NASA Science, "NASA's Asteroid Bennu Sample Yields Phosphorous Critical for
+Life" (16 December 2026).
+University of Arizona News (11 December 2026; 11 October 2026 retrospective).
+Farnocchia et al. 2021 (Icarus) via the OSIRIS-APEX mission paper (PSJ 2023)
+for the 2182 impact probability.
+Full table in ep85_fact_check_and_sources.txt.
+
+--------------------------------------------------------------------------------
+4. SOFTWARE AND ASSETS
+--------------------------------------------------------------------------------
+Rendering pipeline: original "Unseen Reality Studio" code (Python + ffmpeg +
+Pillow), channel-owned. DejaVu Sans (free licence, embedding permitted).
+Channel logo: channel-owned artwork.
+
+--------------------------------------------------------------------------------
+5. LICENCE SUMMARY FOR RE-USE
+--------------------------------------------------------------------------------
+NASA imagery is generally not copyrighted in the United States and may be
+used with credit; partner and photographer credits are carried on screen and
+repeated here. Narration, script, music mix, graphics and edit: © Unseen
+Reality.

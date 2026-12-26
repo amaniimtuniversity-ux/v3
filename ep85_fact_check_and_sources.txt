@@ -1,0 +1,121 @@
+UNSEEN REALITY — EPISODE 85
+FACT CHECK AND SOURCES
+Title: "Bennu: Zindagi Ka Kaccha Maal" — the OSIRIS-REx asteroid sample
+Checked: 2026-12-26. Every number below is traceable to the source named with it.
+
+--------------------------------------------------------------------------------
+1. MISSION TIMELINE
+--------------------------------------------------------------------------------
+CLAIM  Launched 8 September 2016 at 23:05 UTC on a United Launch Alliance
+       Atlas V 411 from Space Launch Complex 41, Cape Canaveral.
+SOURCE  NASA NSSDCA spacecraft record 2016-055A; NASA/KSC launch imagery
+        (KSC-20160908-PH_SRJ03_0024)
+
+CLAIM  Earth flyby 22 September 2017; rendezvoused with Bennu on
+       3 December 2018.
+SOURCE  NASA NSSDCA; OSIRIS-REx mission summaries
+
+CLAIM  Sampling site "Nightingale" (inside Hokioi crater, northern
+       hemisphere) was selected in December 2019 from four candidate sites
+       (Nightingale, Kingfisher, Osprey, Sandpiper).
+SOURCE  NASA/UArizona mission summaries; Wikipedia "101955 Bennu"
+
+CLAIM  Touch-and-Go (TAG) on 20 October 2020 at 22:13 UTC, about
+       320 million km from Earth; the TAGSAM arm fired nitrogen gas and the
+       spacecraft touched the surface for a few seconds — the team described
+       it as dipping into a ball pit.
+SOURCE  NASA/UArizona mission summaries; Lauretta et al. 2022
+
+CLAIM  A rock held the mylar flap open, the sample leaked, the mass
+       measurement was cancelled and the head was stowed eight days after TAG.
+SOURCE  University of Arizona retrospective (Oct 2026)
+
+CLAIM  Departed Bennu 10 May 2021; the capsule was released on
+       24 September 2023, re-entered about four hours later (14:42 UTC) and
+       landed at the Utah Test and Training Range at 14:52 UTC.
+SOURCE  NASA NSSDCA; NASA/Keegan Barber recovery imagery captions
+
+CLAIM  121.6 g (4.3 oz) of material — more than twice the 60 g mission
+       requirement.
+SOURCE  NASA/UArizona; NASA sample announcement (Oct 2023)
+
+--------------------------------------------------------------------------------
+2. THE SAMPLE'S CONTENTS (the science payload of this episode)
+--------------------------------------------------------------------------------
+CLAIM  14 of the 20 amino acids used by Earth life; all five nucleobases used
+       in DNA and RNA; sugars including ribose and glucose; ammonia; urea.
+SOURCE  NASA Science, "NASA's Asteroid Bennu Sample Yields Phosphorous
+        Critical for Life" (16 Dec 2026); University of Arizona News
+        (11 Dec 2026)
+
+CLAIM  New in December 2026: diphosphate, triphosphate (0.18 µmol/g in one
+       extract), chains up to heptaphosphate (seven phosphate units), and the
+       first phosphoesters (methyl and ethyl phosphate, ~30-200 pmol/g) ever
+       found in an extraterrestrial sample — the C-O-P bond that forms the
+       backbone of DNA and RNA.
+SOURCE  Hirakawa et al., Nature (2 Dec 2026); Naraoka et al.,
+        Nature Astronomy (11 Dec 2026), summarised by NASA Science
+        (16 Dec 2026)
+
+CLAIM  Bulk phosphorus in the samples is 1,052-1,567 ppm (1,310 ± 364 ppm);
+       in "mottled" phosphate-rich grains 50-70% of that phosphorus is
+       water-soluble, versus under 1% in unsorted aggregate material.
+SOURCE  Naraoka et al., Nature Astronomy (11 Dec 2026)
+
+CLAIM  Formation conditions: below 100 °C; carbonates in the same samples
+       formed at roughly 20-40 °C; sodium- and magnesium-bearing phosphate
+       minerals point to evaporating brines inside Bennu's parent body, which
+       may have spent ~3 million years in that wet, salty state.
+SOURCE  NASA Science (16 Dec 2026); Glavin and co-authors in the same
+        release
+
+CLAIM  ATP itself was NOT detected, and nothing in the sample indicates past
+       or present life on Bennu. The claim is narrower: the ingredients and
+       one key bond can form without life.
+SOURCE  NASA Science (16 Dec 2026) — stated explicitly in the release
+
+CLAIM  Bennu is a ~500 m carbonaceous (B-type) rubble-pile asteroid,
+       discovered 11 September 1999 by LINEAR, made of material 4.5 billion
+       years old — leftovers from the solar system's formation.
+SOURCE  NASA OSIRIS-REx mission pages; Wikipedia "101955 Bennu"
+
+CLAIM  Bennu is the most hazardous known asteroid on the Palermo scale
+       (−1.4), with a cumulative impact probability of about 1 in 1,750
+       between 2178 and 2290, and 1 in 2,700 on the single most significant
+       date, 24 September 2182.
+SOURCE  Farnocchia et al. 2021 (Icarus), as summarised by the OSIRIS-APEX
+        paper (PSJ, 2023) and NASA/UArizona outreach material
+
+CLAIM  The spacecraft is now OSIRIS-APEX and will study Apophis, which passes
+       about 32,000 km from Earth on 13 April 2029; the spacecraft meets it in
+       2029.
+SOURCE  OSIRIS-APEX mission paper (PSJ 2023); NASA NSSDCA.
+        NOTE: published rendezvous dates differ (April / June / July 2029) —
+        the episode deliberately says only "2029".
+
+--------------------------------------------------------------------------------
+3. THINGS WE DELIBERATELY DID NOT SAY
+--------------------------------------------------------------------------------
+- That life existed on Bennu. The episode says the opposite, twice.
+- That ATP was found. It was not; only its three components.
+- That asteroids "brought life to Earth" — the narrow, sourced claim is that
+  prebiotic chemistry can happen without life.
+- We did not give a % of the sample reserved for the future because NASA has
+  not published a single figure; the episode says a large part is still
+  unopened and stored at Johnson Space Center.
+- We did not pick a single Apophis rendezvous month (sources disagree).
+- No artist's concepts: every visual is real spacecraft imagery, real sample
+  photography from JSC/GSFC, real recovery and launch photography.
+
+--------------------------------------------------------------------------------
+4. IMAGE CREDITS (full list in CREDITS_AND_LICENSES)
+--------------------------------------------------------------------------------
+Bennu surface (MapCam) — NASA/Goddard/University of Arizona
+TAGSAM head flip, canister — NASA/Johnson Space Center (Erika Blumenfeld &
+Joseph Aebersold for the canister frame)
+Sample vial, sample slide, sample arrival, team portraits — NASA/Goddard
+(Molly Wasser)
+Capsule recovery, canister transport — NASA/Keegan Barber
+Atlas V liftoff — NASA/Sandy Joseph & Tim Terry (KSC)
+Spacecraft thermal-vacuum lift — NASA/Marina Behabetz
+NanoSIMS lab, 2025 — NASA/JSC/James Blair
