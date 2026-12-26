@@ -1,59 +1,60 @@
 #!/usr/bin/env python3
-"""EP85 spec — 'Bennu: Zindagi Ka Kaccha Maal'. 4K master + vertical shorts."""
+"""EP86 spec — 'The Rock Mars Kept' (Perseverance / Jezero).
+English on-screen text, Hinglish voice-over, 4K."""
 import json, subprocess
 from pathlib import Path
 
-W = Path('/home/user/.cache/ep85')
-AU = W / 'audio'
-PL = W / 'plate'
+W = Path('/home/user/.cache/ep86')
+AU, PL = W / 'audio', W / 'plate'
 AU.mkdir(exist_ok=True)
 
 for i in (1, 2, 3, 4):
     f = AU / f'X{i}.mp3'
     if not f.exists():
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo',
-                        '-t', '68.0', '-c:a', 'libmp3lame', '-b:a', '96k', str(f)], check=True)
+                        '-t', '55.0', '-c:a', 'libmp3lame', '-b:a', '96k', str(f)], check=True)
 
 CR = {
-    'bennusurf': 'NASA/Goddard/Univ. of Arizona',
-    'tagflip': 'NASA/Johnson Space Center',
-    'canister': 'NASA/JSC · Blumenfeld & Aebersold',
-    'vial': 'NASA/Goddard',
-    'gravel': 'NASA/Goddard · Molly Wasser',
-    'arrives': 'NASA/Goddard · Molly Wasser',
-    'team': 'NASA/Goddard · Molly Wasser',
-    'capsule1': 'NASA/Keegan Barber',
-    'capsule2': 'NASA/Keegan Barber',
-    'liftoff': 'NASA/Sandy Joseph & Tim Terry',
-    'tvac': 'NASA/Marina Behabetz',
-    'lab2025': 'NASA/JSC · James Blair',
+    'selfie_cheyava': 'NASA/JPL-Caltech/MSSS',
+    'cheyava_ws': 'NASA/JPL-Caltech/ASU/MSSS',
+    'tubes33': 'NASA/JPL-Caltech/MSSS',
+    'jezero_climb': 'NASA/JPL-Caltech/ASU/MSSS',
+    'delta': 'NASA/JPL-Caltech/ASU/MSSS',
+    'vanzyl': 'NASA/JPL-Caltech/ASU/MSSS',
+    'office': 'NASA/JPL-Caltech/ASU/MSSS',
+    'tubes_install': 'NASA/JPL-Caltech/KSC',
+    'tube241': 'NASA/JPL-Caltech',
+    'depot': 'NASA/JPL-Caltech/ASU/MSSS',
+    'selfie_tubes': 'NASA/JPL-Caltech/MSSS',
+    'dustdevil': 'NASA/JPL-Caltech/MSSS',
+    'team': 'NASA/JPL-Caltech',
+    'landing': 'NASA/Bill Ingalls',
+    'watson': 'NASA/JPL-Caltech/MSSS',
 }
 
 
-def hero(img, cap, note, stat=None, kicker=None, dim=None):
-    d = {'type': 'hero', 'img': str(PL / f'{img}.jpg'), 'caption': cap, 'credit': CR[img],
-         'note': note, 'stat': stat, 'dim': dim}
-    if kicker:
-        d['kicker'] = kicker
-    return d
+def hero(img, cap, note, stat=None, kicker=None, flash=False):
+    return {'type': 'hero', 'img': str(PL / f'{img}.jpg'), 'caption': cap, 'credit': CR[img],
+            'note': note, 'stat': stat, 'dim': None, 'kicker': kicker, 'flash': flash}
 
 
 TITLES = {
-    'S00': 'Ek Capsule, Utah Ke Registan Mein', 'S01': 'Bennu Kya Hai',
-    'X1': 'Malba, Patthar, Dhool', 'S02': '2016 Se 2018: Safar',
-    'S03': '20 October 2020: Sirf Chhoona', 'X2': 'Sample Ka Safar Lab Tak',
-    'S04': '121.6 Gram', 'S05': 'Sample Mein Kya Hai', 'X3': 'Microscope Ke Neeche',
-    'S06': 'Phosphorus: ATP Ka Dil', 'S07': 'Zindagi Nahi — Uska Kaccha Maal',
-    'S08': 'Khatra Aur Agla Mission', 'S09': 'Abhi Khola Nahi Gaya', 'X4': 'Aage Kya',
+    'S00': 'A Rock, and No Way Home', 'S01': 'The Rock: Cheyava Falls',
+    'X1': 'What the Instruments Saw', 'S02': 'Jezero: An Ancient River',
+    'S03': 'The Carbon Paper', 'X2': 'Spots Under the Lens',
+    'S04': 'Organics Are Not Life', 'S05': '43 Tubes, 30 Sealed',
+    'X3': 'Sealed for Earth', 'S06': 'The Mission That Was Cancelled',
+    'S07': 'The Rover Keeps Driving', 'X4': 'Still Working',
+    'S08': 'The Bigger Picture', 'S09': 'So, What Now?',
 }
 SUBS = {
-    'S00': '24 September 2023', 'S01': '500 m, 4.5 arab saal purana',
-    'X1': 'Carbonaceous rubble pile', 'S02': 'Atlas V se Bennu tak',
-    'S03': 'TAGSAM ka 5-second touch', 'X2': 'Utah se Houston se Goddard',
-    'S04': 'Requirement se do guna', 'S05': 'Amino acids, nucleobases, sugar',
-    'X3': 'NanoSIMS aur ion microprobe', 'S06': 'Nature, 2 December 2026',
-    'S07': 'Prebiotic chemistry', 'S08': '2182 aur Apophis 2029',
-    'S09': 'Sample JSC mein surakshit', 'X4': 'Sources description mein',
+    'S00': 'Mars, 2024-2026', 'S01': 'Iron phosphate, iron sulfide, one mystery',
+    'X1': 'SHERLOC, PIXL, Mastcam-Z', 'S02': '45 km wide, one river delta',
+    'S03': 'Science Advances, June 2026', 'X2': 'Microscopic, millimetre-scale',
+    'S04': 'What the rover cannot tell us', 'S05': 'Two worlds, one depot',
+    'X3': 'Sterile tubes, Martian rock', 'S06': 'The FY2026 budget',
+    'S07': 'A marathon on Mars', 'X4': 'Sol 2018 and counting',
+    'S08': 'Samples, stranded', 'S09': 'The question we should ask',
 }
 
 CH = []
@@ -65,112 +66,118 @@ def chap(cid, shots):
 
 
 chap('S00', [
-    hero('capsule1', 'Utah: capsule cleanroom mein.', 'Curation team, 24 Sept 2023 — capsule abhi garam tha.', ['24 Sep 2023', 'UTTR'], '01 · WAPSI'),
-    hero('bennusurf', 'Andar se aaya maal: patthar aur dhool.', 'Bennu ki satah, MapCam se — 500 m ka asteroid.', ['500 m', 'Bennu'], '01 · WAPSI'),
-    hero('canister', 'Aur canister khola — to andar yeh tha.', 'TAGSAM head, canister ke andar; upar fine dust ki coating.', ['121.6 g', 'sample'], '01 · WAPSI'),
+    hero('cheyava_ws', 'THIS ROCK.', 'A mudstone in Jezero crater, drilled on sol 1215.', ['sol 1215', '2024'], 'MARS · 2026', True),
+    hero('selfie_cheyava', 'THESE MOLECULES.', 'Complex carbon, detected hundreds of times on its surface.', ['SHERLOC', 'organics'], 'MARS · 2026', True),
+    hero('tubes33', 'AND NO WAY HOME.', 'The sample is sealed in a tube. Nothing is funded to fetch it.', ['0', 'return missions'], 'MARS · 2026', True),
+    hero('dustdevil', 'PERSEVERANCE.', 'Still driving. Still drilling. Still waiting.', ['since 2021', 'rover'], 'MARS · 2026'),
 ])
 
 chap('S01', [
-    hero('bennusurf', 'Bennu: thos pathar nahi, malbe ka dher.', 'Rubble pile — ek bade asteroid ke tootne ke baad juda.', ['rubble pile', 'C-type'], '02 · ASTEROID'),
-    hero('gravel', 'Har daana 4.5 arab saal purana.', 'Sample slide par — suraj ke banne ke waqt ka material.', ['4.5 Gyr', 'pristine'], '02 · ASTEROID'),
-    hero('vial', 'Yeh maal dharti ke liye khatra bhi hai.', 'Sabse zyada risk wala known asteroid (Palermo −1.4).', ['1 in 2,700', '24 Sep 2182'], '02 · ASTEROID'),
-    hero('capsule2', 'Isliye ise itni mehnat se laaya gaya.', 'Science canister recovery team ko saunpa ja raha hai.', ['OSIRIS-REx', 'NASA'], '02 · ASTEROID'),
+    hero('cheyava_ws', 'Cheyava Falls: red rock, pale rings.', 'The "leopard spots" are millimetre-scale reaction fronts.', ['leopard spots', 'mm-scale'], '01 · THE ROCK', True),
+    hero('office', 'Inside the rings: vivianite and greigite.', 'Iron phosphate and iron sulfide, side by side.', ['vivianite', 'greigite'], '01 · THE ROCK'),
+    hero('selfie_cheyava', 'On Earth, microbes can make that pattern.', 'Electron transfer between sediment and organic matter.', ['Earth analogue', 'microbes'], '01 · THE ROCK'),
+    hero('tube241', 'On Mars? Possible — not proven.', 'NASA calls it a potential biosignature, not evidence of life.', ['potential', 'biosignature'], '01 · THE ROCK'),
 ])
 
 chap('X1', [
-    hero('bennusurf', 'Satah par: boulders, craters, aur dhool.', 'MapCam wide view + close-ups, northern hemisphere.', ['MapCam', '2019'], 'DATA · 1'),
-    hero('canister', 'Sample ke saath canister ka dhakkan.', 'Fine dust ne poore andar ko dhak diya tha.', ['dust', 'TAGSAM'], 'DATA · 1'),
-    hero('team', 'Goddard: analysis team.', 'Sample 40 se zyada labs mein baanta gaya.', ['40+', 'labs'], 'DATA · 1'),
+    hero('cheyava_ws', 'SHERLOC: a laser on the arm.', 'Deep-UV Raman mapping of minerals and organics.', ['Raman', 'UV laser'], 'DATA · 1'),
+    hero('office', 'PIXL: X-rays at micrometre scale.', 'Element-by-element maps of the same rock.', ['XRF', 'elements'], 'DATA · 1'),
+    hero('selfie_cheyava', 'Mastcam-Z: the context.', 'Where the rover stood, and what it was looking at.', ['cameras', 'context'], 'DATA · 1'),
 ])
 
 chap('S02', [
-    hero('liftoff', '8 September 2016: Atlas V, Cape Canaveral.', 'Atlas V 411, SLC-41 se OSIRIS-REx rukha.', ['2016', 'Atlas V 411'], '03 · SAFAR'),
-    hero('tvac', 'Lockheed Martin: thermal vacuum test.', 'Launch se pehle spacecraft ko space jaisa thanda-garam kiya gaya.', ['TVAC', 'testing'], '03 · SAFAR'),
-    hero('bennusurf', 'December 2018: Bennu ke paas pahunch.', 'Do jhatke: bade patthar, aur asteroid se nikalta malba.', ['2018', 'arrival'], '03 · SAFAR'),
+    hero('delta', 'Jezero crater: 45 km across.', 'A lake once filled it; a river fed it.', ['45 km', 'palaeolake'], '02 · JEZERO', True),
+    hero('jezero_climb', 'Neretva Vallis carried the water.', 'Clay and sediment piled up in the delta, 3.5 billion years ago.', ['river delta', '3.5 Gyr'], '02 · JEZERO'),
+    hero('vanzyl', 'Water in, mud down, chemistry on.', 'That is why Perseverance landed here in 2021.', ['2021', 'landing site'], '02 · JEZERO'),
+    hero('office', 'Bright Angel: the outcrop.', 'Light-toned rock along the old river channel.', ['Bright Angel', 'outcrop'], '02 · JEZERO'),
 ])
 
 chap('S03', [
-    hero('tagflip', '20 October 2020: sirf paanch second.', 'TAGSAM head flip — andar kaala, bhurbhura malba.', ['5 s', 'touch'], '04 · TAG'),
-    hero('canister', 'Nitrogen ka jhatka, aur malba andar.', 'Gas ne dhool ko utha kar chamber mein bhar diya.', ['N2 burst', 'TAGSAM'], '04 · TAG'),
-    hero('gravel', 'Phir flap atka — sample leak hone laga.', 'Ek patthar ne flap khula rakha; aath din baad seal hua.', ['8 days', 'stow'], '04 · TAG'),
+    hero('cheyava_ws', 'June 2026: a new paper.', 'Science Advances, hundreds of organic detections.', ['2026', 'Science Advances'], '03 · THE CARBON', True),
+    hero('office', 'Macromolecular carbon: big carbon networks.', 'The D and G bands near 1350 and 1600 cm-1.', ['D + G', 'bands'], '03 · THE CARBON'),
+    hero('selfie_cheyava', 'Two rocks, two different histories.', 'One with clay; one with carbonate and sulfate.', ['2', 'histories'], '03 · THE CARBON'),
+    hero('delta', 'The strongest organic signal in Jezero.', 'Not a one-off delivery — organic chemistry recurred.', ['recurring', 'chemistry'], '03 · THE CARBON'),
 ])
 
 chap('X2', [
-    hero('vial', 'Utah se Houston, phir Goddard.', 'Sample ke tukde duniya ke labs mein baante gaye.', ['JSC', 'GSFC'], 'DATA · 2'),
-    hero('arrives', 'Nitrogen cabinet mein, hamesha.', 'Sample hawa aur paani se bachakar rakha jaata hai.', ['N2 cabinet', 'curation'], 'DATA · 2'),
-    hero('gravel', 'Microscope slide par ek daana.', 'Itna chhota, itna purana.', ['slide', 'grain'], 'DATA · 2'),
+    hero('cheyava_ws', 'Millimetre-scale rings.', 'Iron phosphate rims around iron sulfide cores.', ['mm', 'rings'], 'DATA · 2'),
+    hero('tube241', 'A core, sealed and logged.', 'Sample 25: "Sapphire Canyon".', ['sample 25', 'sealed'], 'DATA · 2'),
+    hero('office', 'Dust cleared, rock untouched.', 'The shallowest organic detection ever made on Mars.', ['shallowest', 'detection'], 'DATA · 2'),
 ])
 
 chap('S04', [
-    hero('capsule2', '24 September 2023: capsule wapas.', 'Chaar ghante mein atmosphere, parachute, Utah ka registan.', ['2023', 're-entry'], '05 · 121.6 g'),
-    hero('capsule1', 'Do din baad: capsule khula.', 'Andar se zyada nikal aaya — 121.6 gram.', ['121.6 g', '2x target'], '05 · 121.6 g'),
-    hero('arrives', 'Saat saal, chaar arab kilometer.', 'Mission chhoti thi, safar bada.', ['4 bn km', '7 yr'], '05 · 121.6 g'),
+    hero('tubes33', 'Read this carefully.', 'Organic carbon is not a fossil.', ['not', 'a fossil'], '04 · NOT LIFE', True),
+    hero('selfie_tubes', 'Meteorites, volcanoes, hot water.', 'All three can build the same molecules.', ['abiotic', 'routes'], '04 · NOT LIFE'),
+    hero('tube241', 'The rover cannot separate the two.', 'Biology and geology look identical to its instruments.', ['in situ', 'limits'], '04 · NOT LIFE'),
+    hero('team', 'NASA says it plainly: not evidence of life.', 'A potential biosignature needs Earth labs.', ['needs', 'Earth labs'], '04 · NOT LIFE'),
 ])
 
 chap('S05', [
-    hero('gravel', 'Carbon: paanch percent ke aas-paas.', 'Organic-rich — carbonaceous asteroid ka pehchaan.', ['~5%', 'carbon'], '06 · SAMPLE'),
-    hero('vial', 'Clay minerals: matlab wahan paani tha.', 'Parent body mein liquid paani, phir sookh gaya.', ['clays', 'water'], '06 · SAMPLE'),
-    hero('lab2025', 'Bees mein se chaudah amino acids.', 'Aur DNA-RNA ke paanchon nucleobases.', ['14/20', '5/5'], '06 · SAMPLE'),
-    hero('team', 'Ribose, glucose, ammonia, urea.', 'Zindagi ke building blocks, magar zindagi nahi.', ['sugars', 'urea'], '06 · SAMPLE'),
+    hero('tubes_install', '43 tubes went to Mars.', '38 for samples, 5 witness tubes.', ['43', 'tubes'], '05 · TUBES', True),
+    hero('tubes33', '30 are filled.', 'Rock, regolith, and one atmospheric sample.', ['30', 'filled'], '05 · TUBES'),
+    hero('depot', '10 lie on the ground at Three Forks.', 'The first sample depot on another world.', ['Three Forks', 'depot'], '05 · TUBES'),
+    hero('watson', 'Each tube has a serial number.', 'Logged, photographed, and left for a future mission.', ['serial', 'logged'], '05 · TUBES'),
 ])
 
 chap('X3', [
-    hero('canister', 'Sample ke andar ka namak.', 'Sodium-magnesium phosphate crust — sookhe paani ka nishan.', ['evaporite', 'salts'], 'DATA · 3'),
-    hero('tagflip', 'Malba jo ab lab mein hai.', 'Har daana alag kahani; mottled grains sabse ameer.', ['mottled', 'grains'], 'DATA · 3'),
-    hero('bennusurf', 'Aur jahan se yeh aaya.', 'Wahi satah, 320 million km door.', ['320 M km', 'Bennu'], 'DATA · 3'),
+    hero('selfie_tubes', 'A selfie with nine tubes.', 'The rover photographed its own depot.', ['nine', 'tubes'], 'DATA · 3'),
+    hero('tubes_install', 'Sterile before launch.', 'Tubes sealed in a clean room, then opened only on Mars.', ['cleanroom', 'sterile'], 'DATA · 3'),
+    hero('depot', 'Two worlds, one depot.', 'Backup copies in case the rover fails.', ['backup', 'depot'], 'DATA · 3'),
 ])
 
 chap('S06', [
-    hero('lab2025', 'December 2026: do papers.', 'Nature (2 Dec) aur Nature Astronomy (11 Dec 2026).', ['Nature', '2026'], '07 · PHOSPHORUS'),
-    hero('gravel', 'Diphosphate, triphosphate, saat tak.', 'Phosphate chains — ATP ka dil triphosphate hai.', ['triphosphate', '7 links'], '07 · PHOSPHORUS'),
-    hero('vial', 'Pehli baar: phosphoester bonds.', 'C-O-P bond — DNA aur RNA ki reedh.', ['C-O-P', 'first'], '07 · PHOSPHORUS'),
-    hero('arrives', 'Sabut: namkeen paani sookh gaya.', 'Carbonate 20-40 °C, chains 100 °C se neeche.', ['<100 °C', 'brine'], '07 · PHOSPHORUS'),
+    hero('landing', 'Mars Sample Return was the plan.', 'NASA and ESA: bring the tubes home.', ['NASA + ESA', 'plan'], '06 · CANCELLED', True),
+    hero('team', 'Cost grew to $8-11 billion.', 'The architecture stayed unaffordable.', ['$8-11B', 'cost'], '06 · CANCELLED'),
+    hero('selfie_tubes', 'January 2026: the budget ended it.', 'The FY2026 law did not support the programme.', ['FY2026', 'cancelled'], '06 · CANCELLED'),
+    hero('tubes33', '$110M kept the technology alive.', 'A new architecture team reports at the end of 2027.', ['2027', 'new plan'], '06 · CANCELLED'),
 ])
 
 chap('S07', [
-    hero('tagflip', 'ATP ke teen tukde ab poore.', 'Adenine, ribose, triphosphate — teeno sample mein.', ['A + R + P3', 'ATP parts'], '08 · MATLAB'),
-    hero('canister', 'Lekin ATP khud nahi mila.', 'Aur zindagi ka koi nishan nahi.', ['no ATP', 'no life'], '08 · MATLAB'),
-    hero('gravel', 'Sirf itna: chemistry bina zindagi bhi chalti hai.', 'Prebiotic chemistry — zindagi se pehle ka rasayan.', ['prebiotic', 'chemistry'], '08 · MATLAB'),
-])
-
-chap('S08', [
-    hero('bennusurf', 'Wohi asteroid, ek khatra bhi.', 'Bennu: sabse zyada risk wala known asteroid.', ['Palermo −1.4', 'risk'], '09 · AAGE'),
-    hero('capsule2', '24 September 2182.', 'Takkar ki sambhavna: ek in do hazaar saat sau.', ['1 in 2,700', '2182'], '09 · AAGE'),
-    hero('tvac', 'Spacecraft khaali nahi baitha.', 'Ab OSIRIS-APEX: 2029 mein Apophis ke paas.', ['OSIRIS-APEX', 'Apophis 2029'], '09 · AAGE'),
-])
-
-chap('S09', [
-    hero('vial', '121.6 gram — bada hissa abhi band.', 'Future instruments ke liye surakshit, JSC mein.', ['121.6 g', 'archive'], '10 · OUTRO'),
-    hero('team', 'Yeh sample abhi shuruat hai.', 'Nayi generation ke scientists isi par kaam karenge.', ['next gen', 'science'], '10 · OUTRO'),
-    hero('liftoff', 'Ek rocket, aur ek sawaal.', 'Zindagi ki chemistry kahaan se aayi?', ['2016', 'OSIRIS-REx'], '10 · OUTRO'),
+    hero('dustdevil', 'The rover did not stop.', 'A dust devil photobombed its 1,500th sol selfie.', ['sol 1500', 'dust devil'], '07 · STILL HERE', True),
+    hero('vanzyl', 'A marathon on Mars.', 'More than 42 km driven by June 2026.', ['42.2 km', 'driven'], '07 · STILL HERE'),
+    hero('cheyava_ws', 'October 2026: "Singita".', 'The first new sample in more than a year.', ['sol 2018', 'new core'], '07 · STILL HERE'),
+    hero('tube241', 'Five empty tubes left.', 'Room for the best rocks still to come.', ['5', 'empty tubes'], '07 · STILL HERE'),
 ])
 
 chap('X4', [
-    hero('bennusurf', 'Bennu: 500 meter, 4.5 arab saal.', 'Ek chhota asteroid, ek badi kahani.', ['Bennu', '101955'], 'DATA · 4'),
-    hero('capsule1', 'Utah, 2023.', 'Capsule ne sample dharti par utara.', ['2023', 'Utah'], 'DATA · 4'),
-    hero('canister', 'Aur ab woh lab mein hai.', 'Sources aur credits description mein.', ['121.6 g', 'JSC'], 'DATA · 4'),
+    hero('jezero_climb', 'The climb out of Jezero.', 'The crater rim, mapped metre by metre.', ['rim', 'mapped'], 'DATA · 4'),
+    hero('dustdevil', 'Wind, dust, and a working rover.', 'Four years past its prime mission.', ['4+ yr', 'extended'], 'DATA · 4'),
+    hero('delta', 'And the delta behind it.', 'Where the story started.', ['delta', 'Jezero'], 'DATA · 4'),
+])
+
+chap('S08', [
+    hero('tubes33', 'One side: samples that could answer it.', 'The best suite of Mars rocks ever collected.', ['best', 'samples'], '08 · PICTURE', True),
+    hero('selfie_tubes', 'Other side: no funded way home.', 'The tubes wait on the surface.', ['unfunded', 'return'], '08 · PICTURE'),
+    hero('delta', 'China may try in 2028.', 'Tianwen-3 targets its own samples, not these.', ['Tianwen-3', '2028'], '08 · PICTURE'),
+    hero('cheyava_ws', 'The rock stays.', 'Sealed, logged, and out of reach.', ['Mars', '2026'], '08 · PICTURE'),
+])
+
+chap('S09', [
+    hero('selfie_cheyava', 'So: what would you spend it on?', 'Earth problems, or a rock 225 million km away?', ['choice', 'question'], '09 · NOW', True),
+    hero('landing', 'Mission control, 18 February 2021.', 'They got the rover there. Getting samples back is harder.', ['2021', 'JPL'], '09 · NOW'),
+    hero('team', 'Sources and credits: description.', 'Every number in this episode is referenced.', ['sources', 'linked'], '09 · NOW'),
 ])
 
 SPEC = {
-    'ep': 85,
-    'title': 'Bennu: Zindagi Ka Kaccha Maal',
-    'tagline': 'Ek asteroid ka 121 gram malba, aur zindagi ki chemistry',
-    'cta': 'Bennu ka khatra, ya uske andar ki chemistry — aap kya jaanna chahenge?',
-    'outro_sub': 'Sources, image credits aur music attribution description mein.',
+    'ep': 86,
+    'title': 'The Rock Mars Kept',
+    'tagline': "Perseverance found the chemistry of life — and no way to bring it home",
+    'cta': 'Earth problems first, or a rock 225 million km away? Tell us below.',
+    'outro_sub': 'Sources, image credits and music attribution are in the description.',
     'chapter_cards': False,
     'motion': True,
     'workdir': str(W),
-    'music': '/home/user/.cache/ep83/music/bed.mp3',
+    'music': '/home/user/.cache/ep86/music/bed.mp3',
     'music_vol': 1.0,
     'duck': True,
     'lead': 11.0,
-    'outro': 34.0,
+    'outro': 30.0,
     'gap': 5.0,
-    'out': '/home/user/ep85_bennu_zindagi_ka_kaccha_maal.mp4',
-    'short_prefix': '/home/user/ep85_short',
-    'short_chapters': ['S02', 'S05', 'S06'],
+    'out': '/home/user/ep86_the_rock_mars_kept.mp4',
+    'short_prefix': '/home/user/ep86_short',
+    'short_chapters': ['S01', 'S04', 'S06'],
     'chapters': CH,
 }
 
-Path('/home/user/ur_studio/ep85_spec.json').write_text(json.dumps(SPEC, indent=1, ensure_ascii=False))
+Path('/home/user/ur_studio/ep86_spec.json').write_text(json.dumps(SPEC, indent=1, ensure_ascii=False))
 print('chapters', len(CH), 'shots', sum(len(c['shots']) for c in CH))

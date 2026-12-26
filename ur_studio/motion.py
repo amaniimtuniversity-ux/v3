@@ -317,7 +317,7 @@ def render_chapter_shot(layers, nframes, span, out, crf=None):
 
 # ------------------------------------------------------------------ hero shot
 def hero_layers(w, h, path, caption, credit, ep, note=None, crop=None, stat=None,
-                brand='UNSEEN REALITY', motion=0, tag=None, dim=None):
+                brand='UNSEEN REALITY', motion=0, tag=None, dim=None, flash=False):
     """Full-frame cinematic shot: the photograph fills the screen and moves."""
     src = Image.open(path).convert('RGB')
     if crop:
@@ -431,7 +431,7 @@ def hero_layers(w, h, path, caption, credit, ep, note=None, crop=None, stat=None
             ly += int(flb.size * 1.40)
 
     return {'hero': big, 'scrim': scrim, 'text': txt, 'static': st, 'rule': (ml, rule_y, int(w * 0.10)),
-            'size': (w, h), 'stat': stat_im}
+            'size': (w, h), 'stat': stat_im, 'flash': flash}
 
 
 def render_hero_shot(layers, nframes, span, out, motion=0, crf=None):
@@ -483,8 +483,12 @@ def render_hero_shot(layers, nframes, span, out, motion=0, crf=None):
             "[1:v]format=rgba,fade=t=in:st=0:d=0.45:alpha=1[ov]",
             "[h0][ov]overlay=0:0:shortest=1[h1]",
         ]
+        tail_in = '[h1]'
+        if layers.get('flash'):
+            parts.append('[h1]fade=t=in:st=0:d=0.18:color=0x0A1424[hf]')
+            tail_in = '[hf]'
         parts.append(
-            f"[h1]drawbox=x={rule_x}:y={rule_y}:w='max(0,min(1,(t-0.40)/0.42))*{rule_w}':h=4"
+            f"{tail_in}drawbox=x={rule_x}:y={rule_y}:w='max(0,min(1,(t-0.40)/0.42))*{rule_w}':h=4"
             f":color=0x89E7F2@0.95:t=fill,unsharp=5:5:0.22,"
             f"drawbox=x=0:y={h-bar_h}:w='{w}*min(1,t/{span:.2f})':h={bar_h}:color=0x89E7F2@0.5:t=fill,"
             f"format=yuv420p[v]")

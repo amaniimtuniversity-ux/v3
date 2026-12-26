@@ -56,7 +56,7 @@ def chapter_clip(spec, ch, span, w, h, out, crf):
                 L = M.hero_layers(w, h, img_path, s['caption'], s['credit'], spec['ep'],
                                   note=s.get('note'), crop=s.get('crop'), stat=s.get('stat'),
                                   motion=i, tag=s.get('kicker', spec.get('kicker')),
-                                  dim=s.get('dim'))
+                                  dim=s.get('dim'), flash=s.get('flash', False))
                 M.render_hero_shot(L, N, D, clip, motion=i)
             elif animate:
                 L = M.photo_layers(w, h, img_path,

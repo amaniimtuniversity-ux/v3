@@ -1,0 +1,107 @@
+UNSEEN REALITY — EPISODE 86
+CREDITS, LICENCES AND ATTRIBUTION
+Title: "The Rock Mars Kept" (NASA Perseverance, Jezero crater)
+
+--------------------------------------------------------------------------------
+1. IMAGERY — shot by shot
+--------------------------------------------------------------------------------
+Every still is real NASA data or NASA photography: Mastcam-Z and Navcam
+mosaics, rover selfies, sample-tube hardware, and mission photography. No
+artist's concepts, no AI-generated imagery, no stock, no ISRO or Chinese-agency
+imagery (Tianwen-3 is described in voice-over only).
+
+cheyava_ws — "Mastcam-Z Views the 'Cheyava Falls' Workspace" (PIA26401)
+  NASA/JPL-Caltech/ASU/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA26401
+
+selfie_cheyava — "Perseverance's Selfie With 'Cheyava Falls'" (PIA26344)
+  NASA/JPL-Caltech/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA26344
+
+tubes33 — "The 33 Sample Tubes Collected by Perseverance" (PIA26643)
+  NASA/JPL-Caltech/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA26643
+
+jezero_climb — "Perseverance's Mid-Climb View of Jezero Crater" (PIA26378)
+  NASA/JPL-Caltech/ASU/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA26378
+
+delta — "Jezero Crater's Delta Is Getting Closer" (PIA25212)
+  NASA/JPL-Caltech/ASU/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA25212
+
+vanzyl — "Mastcam-Z's 360-degree View of Van Zyl Overlook" (PIA24663)
+  NASA/JPL-Caltech/ASU/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA24663
+
+office — "Perseverance's Office on Mars" (PIA24765)
+  NASA/JPL-Caltech/ASU/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA24765
+
+tubes_install — "Installing Perseverance's Sample Tubes" (PIA24305)
+  NASA/JPL-Caltech/KSC
+  https://images-api.nasa.gov/search?nasa_id=PIA24305
+
+tube241 — "Sampling Mars 2020 Sample Tube 241" (PIA24294)
+  NASA/JPL-Caltech
+  https://images-api.nasa.gov/search?nasa_id=PIA24294
+
+depot — "Three of Perseverance's Depot Locations" (PIA25679)
+  NASA/JPL-Caltech/ASU/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA25679
+
+selfie_tubes — "Annotated Version of Perseverance Selfie With Sample Tubes"
+  (PIA25735) — NASA/JPL-Caltech/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA25735
+
+dustdevil — "Dust Devil Photobombs Perseverance's Selfie" (PIA26574)
+  NASA/JPL-Caltech/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA26574
+
+team — "The Team for Jezero Crater" (PIA23923)
+  NASA/JPL-Caltech
+  https://images-api.nasa.gov/search?nasa_id=PIA23923
+
+landing — "NASA Perseverance Rover Lands on Mars" (NHQ202102180045)
+  NASA/Bill Ingalls — mission control, JPL, 18 February 2021
+  https://images-api.nasa.gov/search?nasa_id=NHQ202102180045
+
+watson — "WATSON Documents First Sample on the Martian Surface" (PIA25663)
+  NASA/JPL-Caltech/MSSS
+  https://images-api.nasa.gov/search?nasa_id=PIA25663
+
+--------------------------------------------------------------------------------
+2. AUDIO — NOTE THE CHANGE
+--------------------------------------------------------------------------------
+Narration: original Hinglish script, synthetic voice-00 performance.
+
+Music: ORIGINAL bed composed for this episode inside the production pipeline
+(layered sine drones in A minor with brown-noise texture, slow tremolo,
+filtered and reverberated). It is not a library track, so there is no
+third-party music claim, no attribution requirement and no Content ID risk.
+
+Sound design: original, generated in-house.
+
+--------------------------------------------------------------------------------
+3. SCIENCE SOURCES
+--------------------------------------------------------------------------------
+Hurowitz et al., Nature (10 September 2025) — "leopard spot" mineralogy.
+Murphy et al., Science Advances 12(26) (24 June 2026),
+doi:10.1126/sciadv.adx0047 — macromolecular carbon at Bright Angel.
+NASA/JPL releases (Sep 2025, June 2026, Oct 2026, Dec 2026).
+Public Law 119-74 (FY2026) — Mars Sample Return language, page 54.
+Full table in ep86_fact_check_and_sources.txt.
+
+--------------------------------------------------------------------------------
+4. SOFTWARE AND ASSETS
+--------------------------------------------------------------------------------
+Original "Unseen Reality Studio" pipeline (Python + ffmpeg + Pillow),
+channel-owned. Fonts: DejaVu Sans (free licence, embedding permitted).
+Channel logo: channel-owned artwork.
+
+--------------------------------------------------------------------------------
+5. LICENCE SUMMARY
+--------------------------------------------------------------------------------
+NASA imagery is generally not copyrighted in the United States and may be used
+with credit; all partner and photographer credits are printed on screen and
+repeated here. Narration, script, music, graphics and edit: © Unseen Reality.

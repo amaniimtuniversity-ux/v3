@@ -1,0 +1,136 @@
+UNSEEN REALITY — EPISODE 86
+FACT CHECK AND SOURCES
+Title: "The Rock Mars Kept" — Perseverance, Cheyava Falls and the samples stuck on Mars
+Checked: 2026-12-26. Voice-over is Hinglish; all on-screen text is English.
+Every figure below is traceable to the source named beside it.
+
+--------------------------------------------------------------------------------
+1. THE ROCK
+--------------------------------------------------------------------------------
+CLAIM  "Cheyava Falls" is a mudstone in the Bright Angel formation, along
+       Neretva Vallis in Jezero crater. Perseverance cored it on sol 1215
+       (21 July 2024) and sealed the core as sample 25, "Sapphire Canyon".
+SOURCE  NASA/JPL mission summaries; Hurowitz et al., Nature
+        (10 September 2025); Science Advances (24 June 2026)
+
+CLAIM  The rock carries millimetre-scale pale-rimmed "leopard spot" features
+       containing vivianite (hydrated iron phosphate) and greigite (iron
+       sulfide), mapped by PIXL.
+SOURCE  Hurowitz et al., Nature (2025); NASA/JPL release (Sep 2025)
+
+CLAIM  On Earth, such mineral arrangements are often associated with
+       microbial energy transfer; on Mars the same textures can form
+       non-biologically. NASA calls the result a *potential biosignature* —
+       a feature that might be biological but needs more data.
+SOURCE  NASA definition, quoted in the September 2025 release and repeated
+        in NASA's 2026 materials
+
+--------------------------------------------------------------------------------
+2. THE ORGANICS (June 2026)
+--------------------------------------------------------------------------------
+CLAIM  A paper in Science Advances (24 June 2026), led by Ashley Murphy
+       (Planetary Science Institute) with Kyle Uckert (JPL, SHERLOC deputy PI),
+       reports hundreds of detections of macromolecular carbon across two
+       mudstones at Bright Angel — the most robust organic detection in Jezero
+       so far, and (per the authors) the only detection of macromolecular
+       carbon on a natural rock surface on Mars.
+SOURCE  Science Advances 12(26), 24 June 2026, doi:10.1126/sciadv.adx0047
+
+CLAIM  The signature is the D-band and G-band pair near 1350 and 1600 cm-1,
+       measured by SHERLOC's deep-UV Raman spectrometer on the robotic arm.
+SOURCE  same paper
+
+CLAIM  In one rock the organics sit with secondary carbonate and sulfate; in
+       the other with the primary silicate matrix — pointing to carbon
+       incorporated by at least two different processes at different times.
+SOURCE  same paper; NASA/JPL summary (June 2026)
+
+CLAIM  Macromolecular carbon can also form without biology (meteorite
+       delivery, volcanism, hot-water reactions), and the rover cannot
+       distinguish biotic from abiotic sources.
+SOURCE  the paper's own limitations section; Kyle Uckert quoted by
+        ScienceAlert/ZME Science (June 2026)
+
+--------------------------------------------------------------------------------
+3. THE SAMPLE TUBES
+--------------------------------------------------------------------------------
+CLAIM  Perseverance carried 43 tubes: 38 for samples and 5 "witness" tubes
+       that record the cleanliness of the sampling hardware.
+SOURCE  NASA Mars 2020 / Perseverance sample-tube documentation
+
+CLAIM  By NASA's December 2026 count, 30 of the 38 sample tubes are filled
+       (29 rock/regolith plus the atmospheric sample "Roubion"), three witness
+       tubes are sealed, and five sample tubes remain empty.
+SOURCE  NASA sample table as of 7 December 2026; NASA/JPL release
+        (12 October 2026); reporting summary of 14 December 2026
+
+CLAIM  Ten tubes were laid on the surface at "Three Forks" between
+       21 December 2022 and 28 January 2023, 5-15 m apart — the first sample
+       depot on another world; nine hold samples and one is a witness tube.
+SOURCE  NASA/JPL depot releases (Dec 2022 - Jan 2023)
+
+NOTE   Counts moved during 2026 (a new core, "Singita", was drilled on
+       sol 2018 / 24 October 2026 and was not yet in the published table).
+       The episode says "30 filled" and "five empty tubes left", which matches
+       the December 2026 public table.
+
+--------------------------------------------------------------------------------
+4. MARS SAMPLE RETURN
+--------------------------------------------------------------------------------
+CLAIM  The NASA-ESA Mars Sample Return programme was to bring the tubes home;
+       its cost estimate grew to $8-11 billion.
+SOURCE  NASA budget materials and reporting summarised December 2026
+
+CLAIM  The FY2026 spending law (Public Law 119-74, signed 23 January 2026)
+       does not support the existing Mars Sample Return programme; $110 million
+       was provided for a "Mars Future Missions" line including existing MSR
+       efforts (technology, not a retrieval mission).
+SOURCE  joint explanatory statement, page 54; NASA statements (2026)
+
+CLAIM  NASA's Mars Exploration Program set up a Perseverance Sample Retrieval
+       Architecture strategy team that begins in January 2027 and is due to
+       recommend an approach around the end of 2027.
+SOURCE  NASA Mars Exploration Program statement (November 2026)
+
+CLAIM  China's Tianwen-3 may attempt a Mars sample return as early as 2028,
+       but it targets its own landing site and will not collect
+       Perseverance's tubes.
+SOURCE  reporting on the Tianwen-3 mission timeline (2026)
+
+--------------------------------------------------------------------------------
+5. THE ROVER TODAY
+--------------------------------------------------------------------------------
+CLAIM  By June 2026 Perseverance had driven the equivalent of a marathon —
+       more than 42 km — since landing in February 2021.
+SOURCE  NASA/JPL (June 2026); mission traverse totals
+
+CLAIM  The rover's 1,500th-sol selfie (10 May 2025) caught a dust devil about
+       5 km away.
+SOURCE  NASA/JPL image caption PIA26574
+
+CLAIM  Jezero crater is about 45 km across and held an ancient lake fed by a
+       river (Neretva Vallis) roughly 3.5 billion years ago.
+SOURCE  NASA/JPL Jezero geology summaries; PIA25212 caption
+
+--------------------------------------------------------------------------------
+6. WHAT WE DID NOT SAY
+--------------------------------------------------------------------------------
+- We did not say life was found on Mars. The episode says the opposite twice,
+  in the voice-over and on screen ("Organics are not life").
+- We did not say the rover proved a biological origin for the leopard spots.
+- We did not say Mars Sample Return is restarted; it is not funded.
+- We gave the sample count as of the December 2026 public table and noted in
+  this file that it keeps moving.
+- No artist's concepts: every visual is Mastcam-Z/Navcam data or NASA
+  photography (JPL/KSC/HQ).
+
+--------------------------------------------------------------------------------
+7. IMAGE CREDITS (full list in CREDITS_AND_LICENSES)
+--------------------------------------------------------------------------------
+Mastcam-Z panoramas and mosaics — NASA/JPL-Caltech/ASU/MSSS
+Rover selfies and tube-depot selfie — NASA/JPL-Caltech/MSSS
+Cheyava Falls workspace mosaic — NASA/JPL-Caltech/ASU/MSSS
+Sample-tube installation — NASA/JPL-Caltech/KSC
+Tube 241 sampling — NASA/JPL-Caltech
+Mission team — NASA/JPL-Caltech
+Landing-night mission control — NASA/Bill Ingalls

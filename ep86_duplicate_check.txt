@@ -1,0 +1,64 @@
+UNSEEN REALITY — EPISODE 86
+DUPLICATE / OVERLAP CHECK
+Subject: NASA Perseverance, the Cheyava Falls rock, the 2026 organics paper,
+and the cancelled Mars Sample Return
+Checked against every published episode (37-85) on 2026-12-26.
+
+--------------------------------------------------------------------------------
+1. TOPIC-LEVEL CHECK
+--------------------------------------------------------------------------------
+Nearest neighbours:
+
+  EP41  Mars Sample Return          — the *plan* to return samples; EP86 is
+                                      about the samples already collected and
+                                      the programme being cancelled in 2026
+  EP64  2024 YR4                    — asteroid impact odds, unrelated
+  EP82  Hum Asteroid Rok Sakte Hain — planetary defence, unrelated
+  EP85  Bennu                       — asteroid sample chemistry; EP86 is a
+                                      different planet, different rover,
+                                      different instruments (no Bennu imagery)
+
+No episode has covered Perseverance, Jezero crater, Cheyava Falls, Mars
+astrobiology or the FY2026 MSR cancellation.
+
+Verdict: NEW TOPIC.
+
+--------------------------------------------------------------------------------
+2. SCRIPT / BEAT-LEVEL CHECK
+--------------------------------------------------------------------------------
+- EP85's hook was a capsule landing; EP86 opens on a rock and a problem
+  ("this rock, these molecules, and no way home"). Different structure.
+- The "sample return" idea appeared in EP41 as a future plan; here it is a
+  cancelled programme with a budget law and a 2027 study team — no repeated
+  wording, no reused stats.
+- EP85 used nucleobases/amino acids as its chemistry; EP86 uses
+  macromolecular carbon, D/G Raman bands, vivianite and greigite — different
+  instruments, different molecules.
+- Automated caption similarity against EP78-85: 0 exact duplicates,
+  0 pairs above 0.85.
+
+--------------------------------------------------------------------------------
+3. IMAGERY-LEVEL CHECK
+--------------------------------------------------------------------------------
+15 plates, none used before: Mastcam-Z panoramas (Jezero delta, Van Zyl
+Overlook, mid-climb, Bright Angel workspace), rover selfies (Cheyava Falls,
+1500th sol with dust devil, depot selfie), sample-tube hardware and tube 241,
+Three Forks depot frames, WATSON tube composite, KSC tube installation,
+mission team, and landing-night mission control.
+
+--------------------------------------------------------------------------------
+4. TITLE / THUMBNAIL CHECK
+--------------------------------------------------------------------------------
+Title: "The Rock Mars Kept" (English). Thumbnail: "MARS KEPT IT" +
+"AND CAN'T BRING IT HOME". No previous title or thumbnail uses "Mars kept",
+"rock", or the no-way-home framing. First episode with an English title and
+English on-screen text throughout.
+
+--------------------------------------------------------------------------------
+5. SHORTS CHECK
+--------------------------------------------------------------------------------
+Three Shorts: the rock (S01), organics are not life (S04), the cancelled
+mission (S06). New stat cards in the channel: "leopard spots", "vivianite +
+greigite", "30 of 38 tubes", "$8-11B", "2027 study team".
+
+VERDICT: EP86 is clear to publish.

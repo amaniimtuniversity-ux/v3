@@ -3,8 +3,8 @@
 import json, subprocess
 from pathlib import Path
 
-SPEC = json.load(open('/home/user/ur_studio/ep85_spec.json'))
-SEG = Path('/home/user/.cache/ep85/seg_master')
+SPEC = json.load(open('/home/user/ur_studio/ep86_spec.json'))
+SEG = Path('/home/user/.cache/ep86/seg_master')
 
 
 def dur(p):
@@ -36,5 +36,5 @@ for r in rows:
 print()
 for cid, st, d, title in out:
     print(cid, f'{int(st)//60}:{int(st) % 60:02d}', f'{d:.2f}s', title)
-Path('/home/user/.cache/ep85/chapters.txt').write_text(
+Path('/home/user/.cache/ep86/chapters.txt').write_text(
     '\n'.join(f'{a} {b}' for a, b in rows) + f'\nTOTAL {tot:.2f}\n')
