@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""EP82 duplicate gate: on-screen text vs. every archived spec, both trees."""
+"""EP83 duplicate gate: on-screen text vs. every archived spec, both trees."""
 import json, glob, re, unicodedata
+
 
 def norm(s):
     s = unicodedata.normalize('NFKD', s or '').lower()
     return re.sub(r'[^a-z0-9 ]', '', s).strip()
 
+
 corpus = {}
-for p in glob.glob('/home/user/ur_studio/ep*_spec.json') + glob.glob('/home/user/ur_repo/ur_studio/ep*_spec.json'):
+files = glob.glob('/home/user/ur_studio/ep*_spec.json') + glob.glob('/home/user/ur_repo/ur_studio/ep*_spec.json')
+for p in files:
     ep = re.search(r'ep(\d+)', p).group(1)
-    if ep in ('82',):
+    if ep in ('83',):
         continue
     try:
         d = json.load(open(p))
@@ -31,10 +34,8 @@ for p in glob.glob('/home/user/ur_studio/ep*_spec.json') + glob.glob('/home/user
         corpus.setdefault(norm(s), set()).add('EP' + ep)
 N = len(corpus)
 
-spec = json.load(open('/home/user/ur_studio/ep82_spec.json'))
-mine = []
-for k in ('title', 'tagline', 'cta', 'outro_sub'):
-    mine.append((k, spec[k]))
+spec = json.load(open('/home/user/ur_studio/ep83_spec.json'))
+mine = [(k, spec[k]) for k in ('title', 'tagline', 'cta', 'outro_sub')]
 for c in spec['chapters']:
     for i, s in enumerate(c['shots'], 1):
         mine.append((f"{c['id']}.{i}", s['caption']))
@@ -54,7 +55,7 @@ for tag, txt in mine:
     seen[n] = tag
 
 print(f'corpus strings: {N}')
-print(f'EP82 strings:   {len(mine)}')
+print(f'EP83 strings:   {len(mine)}')
 print(f'exact: {len(exact)}')
 for e in exact:
     print('  EXACT', e)

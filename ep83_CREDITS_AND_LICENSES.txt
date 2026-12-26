@@ -1,0 +1,125 @@
+UNSEEN REALITY — EPISODE 83
+CREDITS AND LICENSES
+"Psyche: Ek Grah Ka Dil" (English: "Psyche: The Heart of a Planet")
+
+====================================================================
+1. WHAT THIS EPISODE IS
+====================================================================
+Original production by Unseen Reality Studio. Narration written for this
+episode and spoken by a synthetic studio voice (Hinglish, voice-00). Every
+still frame is NASA-owned imagery — NASA/JPL-Caltech, NASA/JSC, NASA/Aubrey
+Gemignani, NASA/Ben Smegelsky and ASU — pulled from the NASA Image and Video
+Library and from NASA's planetary photojournal on 2026-11-24, then cropped to
+16:9 at 2800x1575. No artist's concepts, no AI-generated imagery, no stock
+footage, no third-party broadcaster material, and no ESA/JAXA/ISRO-owned
+frames are used anywhere in the episode.
+
+====================================================================
+2. IMAGE CREDITS (in order of first appearance)
+====================================================================
+S00.1  Iron meteorite on Mars, found by Curiosity (PIA18387)
+       NASA/JPL-Caltech/MSSS
+S00.2  Psyche Launch, 13 Oct 2023 (NHQ202310130021)
+       NASA/Aubrey Gemignani
+S00.3  Ceres in Color (PIA21079) · NASA/JPL-Caltech/UCLA/MPS/DLR/IDA (Dawn)
+S01.1  NASA's Psyche: Picking up Launch Prep for 2023 (PIA25664)
+       NASA/Ben Smegelsky
+S01.2  Iron meteorite on Mars (PIA18387) · NASA/JPL-Caltech/MSSS
+S01.3  Ceres in Color (PIA21079) · NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+X1.1   Psyche's Imager in Progress (PIA24894) · NASA/JPL-Caltech/ASU/MSSS
+X1.2   Psyche's Magnetometer Integration (PIA24893) · NASA/JPL-Caltech
+X1.3   DSN's Experimental Hybrid Antenna Tracks DSOC's Laser Downlink
+       (PIA26148) · NASA/JPL-Caltech
+S02.1  Iron meteorite on Mars (PIA18387) · NASA/JPL-Caltech/MSSS
+S02.2  Psyche's Gamma Ray and Neutron Spectrometer in the Works (PIA24891)
+       · NASA/JPL-Caltech
+S02.3  Ceres in Color (PIA21079) · NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+S03.1  Iron meteorite on Mars (PIA18387) · NASA/JPL-Caltech/MSSS
+S03.2  Psyche's GRNS in the Works (PIA24891) · NASA/JPL-Caltech
+S03.3  Psyche Launch (NHQ202310130021) · NASA/Aubrey Gemignani
+X2.1   DSOC's Flight Laser Transceiver (PIA24569) · NASA/JPL-Caltech
+X2.2   Psyche's Imager in Progress (PIA24894) · NASA/JPL-Caltech/ASU/MSSS
+X2.3   Psyche launch prep (PIA25664) · NASA/Ben Smegelsky
+S04.1  Psyche's Hall Thruster (PIA24030) · NASA/JPL-Caltech
+S04.2  Psyche Launch (NHQ202310130021) · NASA/Aubrey Gemignani
+S04.3  Psyche Thrusters: Integration Complete (PIA24790) · NASA/JPL-Caltech
+S05.1  Psyche Imager Mars Mosaic, 15 May 2026 (PIA26749)
+       NASA/JPL-Caltech/ASU
+S05.2  Psyche's Imager in Progress (PIA24894) · NASA/JPL-Caltech/ASU/MSSS
+S05.3  DSN hybrid antenna (PIA26148) · NASA/JPL-Caltech
+X3.1   Psyche Thrusters: Integration Complete (PIA24790) · NASA/JPL-Caltech
+X3.2   Psyche's Magnetometer Integration (PIA24893) · NASA/JPL-Caltech
+X3.3   DSN hybrid antenna (PIA26148) · NASA/JPL-Caltech
+S06.1  Iron meteorite on Mars (PIA18387) · NASA/JPL-Caltech/MSSS
+S06.2  Psyche's GRNS in the Works (PIA24891) · NASA/JPL-Caltech
+S06.3  Psyche's Hall Thruster (PIA24030) · NASA/JPL-Caltech
+S07.1  Psyche's Imager in Progress (PIA24894) · NASA/JPL-Caltech/ASU/MSSS
+S07.2  Psyche's Magnetometer Integration (PIA24893) · NASA/JPL-Caltech
+S07.3  Psyche's GRNS in the Works (PIA24891) · NASA/JPL-Caltech
+S08.1  DSOC's Flight Laser Transceiver (PIA24569) · NASA/JPL-Caltech
+S08.2  DSN hybrid antenna (PIA26148) · NASA/JPL-Caltech
+S08.3  Table Mountain Facility Sends DSOC Laser Beacon to Psyche, infrared
+       image (PIA26661) · NASA/JPL-Caltech
+S09.1  Psyche Launch (NHQ202310130021) · NASA/Aubrey Gemignani
+S09.2  Iron meteorite on Mars (PIA18387) · NASA/JPL-Caltech/MSSS
+S09.3  Psyche launch prep (PIA25664) · NASA/Ben Smegelsky
+X4.1   DSN hybrid antenna (PIA26148) · NASA/JPL-Caltech
+X4.2   Psyche Imager Mars Mosaic (PIA26749) · NASA/JPL-Caltech/ASU
+X4.3   Ceres in Color (PIA21079) · NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+
+Thirteen source stills were used. NASA content is not copyrighted in the
+United States; it is credited here as a matter of policy and courtesy, with
+the instrument team credit preserved wherever NASA published one.
+
+One candidate image was rejected for licensing reasons: PIA12192 (a Texas
+iron-nickel meteorite) is a Smithsonian Institution photograph hosted in the
+NASA library, not a NASA-owned frame. It was replaced with PIA18387, an iron
+meteorite photographed on Mars by NASA's Curiosity rover.
+
+====================================================================
+3. THUMBNAIL AND SHORTS
+====================================================================
+Thumbnail: Psyche's Hall Thruster firing (PIA24030) · NASA/JPL-Caltech, with
+the iron meteorite inset (PIA18387) · NASA/JPL-Caltech/MSSS.
+Short 1 (S02, the money question): iron meteorite on Mars · NASA/JPL-Caltech/
+  MSSS; GRNS integration (PIA24891) · NASA/JPL-Caltech; Ceres (PIA21079)
+  · NASA/JPL-Caltech/UCLA/MPS/DLR/IDA.
+Short 2 (S04, the mission): Hall thruster (PIA24030); Psyche launch
+  (NHQ202310130021) · NASA/Aubrey Gemignani; thruster integration (PIA24790).
+Short 3 (S06, 2029): iron meteorite on Mars; GRNS (PIA24891); Hall thruster
+  (PIA24030).
+
+====================================================================
+4. MUSIC
+====================================================================
+Score: three royalty-free instrumental tracks by Kevin MacLeod
+(incompetech.com), licensed under Creative Commons Attribution 4.0
+(https://creativecommons.org/licenses/by/4.0/):
+  · "Crypto" — Kevin MacLeod (incompetech.com)
+  · "Fretless" — Kevin MacLeod (incompetech.com)
+  · "Snowdrop" — Kevin MacLeod (incompetech.com)
+Crossfaded into one continuous bed, ducked under the narration, and lifted
+slightly during the four wordless interludes. Attribution is reproduced in
+the video description.
+
+====================================================================
+5. VOICE
+====================================================================
+Narration performed by a synthetic Hinglish voice (studio voice-00) generated
+for this channel. No human voice actor's rights are involved. The script is
+original; sources are paraphrased, not quoted, except where the fact-check
+explicitly records a quotation.
+
+====================================================================
+6. FONTS, GRAPHICS AND MOTION
+====================================================================
+Channel identity, lower-third typography, caption cards, transitions and the
+Ken-Burns style camera moves are original Unseen Reality Studio productions,
+built with PIL and ffmpeg. No licensed footage, template or stock graphic is
+used anywhere in the episode.
+
+====================================================================
+7. TAKEDOWN / CONTACT
+====================================================================
+If any rights holder believes a frame is misattributed, write to the channel
+and the shot will be replaced or removed in the next upload revision.

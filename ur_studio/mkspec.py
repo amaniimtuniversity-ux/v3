@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""EP82 spec + music bed — Hum Asteroid Rok Sakte Hain."""
+"""EP83 spec + music bed — Psyche: Ek Grah Ka Dil."""
 import json, os, subprocess
-EP = 82
-W = '/home/user/.cache/ep82'
+EP = 83
+W = '/home/user/.cache/ep83'
 IMG = f'{W}/plate'
 FADE, GAP, LEAD, OUTRO = 0.45, 5.5, 11.0, 34.0
-INTER = 68.0
+INTER = 57.0
 FS = '/home/user/ur_studio/bin/ffprobe'
 
 
@@ -18,104 +18,105 @@ def shot(img, cap, stat=None):
             'stat': stat, 'dim': None}
 
 
-P1, P2, P3, P4 = 'meteorcrater', 'dartlaunch', 'dartctl', 'dartctl2'
-P5, P6, P7, P8 = 'qg', 'chelyabinsk', 'neosbus', 'neosbus2'
-P9, P10, P11, P12 = 'neosdetect', 'neossunshade', 'bennucan', 'vesta'
+MET, LAU, THR = 'meteorite', 'launch', 'thruster'
+CER, PRE, MOS = 'ceres', 'launchprep', 'marsmosaic'
+THR2, DSC, DSN = 'thrusters2', 'dsoc', 'dsnhybrid'
+MAG, GRN, IMGR, LSR = 'magnetometer', 'grns', 'imager', 'laserbeacon'
 
 chapters = [
  ('S00', [
-   shot(P5, 'Ek chhota asteroid: bas ek lakeer mein.', ['2020 QG', '~3 m']),
-   shot(P2, 'Ek mission jo jaan-boojh kar takraya.', ['DART', '26 Sep 2022']),
-   shot(P12, 'Aur ek kahani jo abhi baaki hai.', ['planetary defence', '2026']),
+   shot(MET, 'Ek pathar jo loha jaisa dikhta hai.', ['metal meteorite', 'analogue']),
+   shot(LAU, 'Ab ek spacecraft uski taraf ja raha hai.', ['Psyche', '2023']),
+   shot(CER, 'Belt mein — Mars aur Jupiter ke beech.', ['main belt', '2.5-3.3 AU']),
  ]),
  ('S01', [
-   shot(P6, 'Russia, do hazaar terah: aasman mein aag.', ['Chelyabinsk', '20 m']),
-   shot(P1, 'Zameen par nishaan: pachaas hazaar saal purana.', ['Meteor Crater', 'Arizona']),
-   shot(P12, 'Har crater ek kahani hai.', ['Vesta', 'Dawn image']),
+   shot(PRE, 'Athara sau bawan: pehli baar dekha.', ['17 Mar 1852', 'de Gasparis']),
+   shot(MET, 'Loha aur nickel: Mars par mila sample.', ['iron meteorite', 'Curiosity']),
+   shot(CER, 'Ek chakkar, chaar point do ghante.', ['4.2 h', 'rotation']),
  ]),
  ('X1', [
-   shot(P9, 'Ek detector.'),
-   shot(P10, 'Ek sunshade.'),
-   shot(P4, 'Ek control room.'),
+   shot(IMGR, 'Do aankhein.'),
+   shot(MAG, 'Ek mast.'),
+   shot(DSN, 'Ek dish.'),
  ]),
  ('S02', [
-   shot(P2, 'Chhabbis September: DART chala.', ['26 Sep 2022', 'impact']),
-   shot(P3, 'Takkar se pehle: control room.', ['DART team', 'APL']),
-   shot(P4, 'Bahtees minute: orbit badal gayi.', ['-32 min', 'orbit change']),
+   shot(MET, 'Das hazaar quadrillion: ek thought experiment.', ['2017', 'estimate']),
+   shot(GRN, 'Sirf tees se saath percent metal.', ['30-60%', 'by volume']),
+   shot(CER, 'Itna metal aaya to keemat zero.', ['supply', 'price']),
  ]),
  ('S03', [
-   shot(P1, 'Impact ke baad woh jagah khaali nahi hai.', ['Hera', 'Nov 2026']),
-   shot(P5, 'Ek chhota asteroid, ab detail mein.', ['Dimorphos', '151 m']),
-   shot(P6, 'Aur ek asli sawaal: mass kitna hai?', ['Juventas', 'radar']),
+   shot(MET, 'Core: do hazaar nau sau kilometer neeche.', ['2,900 km', '5,400 C']),
+   shot(GRN, 'Elements: yahi andar se aate hain.', ['spectrometer', 'gamma + neutron']),
+   shot(LAU, 'Jawab 2029 mein.', ['Psyche', 'arrival']),
  ]),
  ('X2', [
-   shot(P11, 'Ek sample, seal band.'),
-   shot(P7, 'Ek bus, cleanroom mein.'),
-   shot(P12, 'Ek pathar ka chehra.'),
+   shot(DSC, 'Ek laser.'),
+   shot(IMGR, 'Ek camera.'),
+   shot(PRE, 'Ek safed kamra.'),
  ]),
  ('S04', [
-   shot(P5, 'Sattais December: ek naya asteroid mila.', ['27 Dec 2024', '2024 YR4']),
-   shot(P1, 'Teen point ek percent: dharti ka khatra.', ['3.1%', 'Torino 3']),
-   shot(P12, 'Phir chaar percent: chaand ka khatra.', ['4.3%', 'Moon']),
+   shot(THR, 'Chaar Hall thrusters, ek samay ek.', ['SPT-140', 'Hall effect']),
+   shot(LAU, 'Terah October, do hazaar teis.', ['13 Oct 2023', 'Falcon Heavy']),
+   shot(THR2, 'Do sau pachaas millinewton.', ['250 mN', '≈ 1 AA battery']),
  ]),
  ('S05', [
-   shot(P9, 'Nange aankh se chaar arab guna dhundla.', ['V 30.5', 'faintest NEO']),
-   shot(P10, 'Isliye Webb ko kaam par lagaya.', ['JWST NIRCam', 'Feb 2026']),
-   shot(P11, 'Nateeja: chaand se teis hazaar km door.', ['22,900 km', 'miss distance']),
- ]),
- ('S06', [
-   shot(P7, 'Pachees hazaar asteroids, sirf chalees percent mile.', ['~40%', 'found']),
-   shot(P8, 'NEO Surveyor: September sattais.', ['Sep 2027', 'launch']),
-   shot(P9, 'Infrared: dhoop mein bhi dikhta hai.', ['L1 point', '1.5 M km']),
+   shot(MOS, 'Mars, Psyche ki camera se.', ['15 May 2026', 'flyby']),
+   shot(IMGR, 'Char hazaar chhe sau nau kilometer se.', ['4,609 km', 'closest']),
+   shot(DSN, 'Doppler: raasta sahi hai.', ['DSN', 'confirmed']),
  ]),
  ('X3', [
-   shot(P8, 'Ek cleanroom.'),
-   shot(P4, 'Ek screen.'),
-   shot(P10, 'Ek lens.'),
+   shot(THR2, 'Ek nozzle.'),
+   shot(MAG, 'Ek magnetometer.'),
+   shot(DSN, 'Ek bada antenna.'),
+ ]),
+ ('S06', [
+   shot(MET, 'Asteroid pehli baar: paanch sau pixel.', ['2029', 'first image']),
+   shot(GRN, 'Chhabbis mahine, paanch orbits.', ['Aug 2029', 'Nov 2031']),
+   shot(THR, 'July ke aakhir: capture.', ['Jul 2029', 'arrival']),
  ]),
  ('S07', [
-   shot(P12, 'Terah April, untees: ek mulaqat.', ['13 Apr 2029', 'Apophis']),
-   shot(P5, 'Sirf battis hazaar km upar se.', ['32,000 km', 'GEO se neeche']),
-   shot(P8, 'Ramses: takkar se pehle wahan.', ['Apr 2028', 'launch']),
+   shot(IMGR, 'Do imager, alag wavelength.', ['imager', 'pair']),
+   shot(MAG, 'Purana field? Dynamo ka nishaan.', ['magnetometer', 'dynamo']),
+   shot(GRN, 'Elements ki list, orbit se.', ['GRNS', 'composition']),
  ]),
  ('S08', [
-   shot(P9, 'Pehle dhoondho.', ['find', 'step 1']),
-   shot(P10, 'Phir naapo.', ['measure', 'step 2']),
-   shot(P7, 'Phir faisla.', ['decide', 'step 3']),
+   shot(DSC, 'DSOC: laser, radio ki jagah.', ['first light', 'Nov 2023']),
+   shot(DSN, 'Goldstone: hybrid antenna.', ['DSS-23', 'optical + radio']),
+   shot(LSR, 'Do sau sarsath megabit, deep space se.', ['Dec 2023', '267 Mbps']),
  ]),
  ('S09', [
-   shot(P2, 'Ek takkar, chaar saal pehle.', ['2022', 'DART']),
-   shot(P5, 'Ek mulaqat.', ['2029', 'Apophis']),
-   shot(P1, 'Aur ek sawaal aapke liye.', ['aapka', 'jawab?']),
+   shot(LAU, 'Ek pathar, ek sawaal.', ['2029', 'Psyche']),
+   shot(MET, 'Na khadaan, na sona.', ['science', 'not mining']),
+   shot(PRE, 'Aur ek dil, jo abhi bhi khula hai.', ['core?', '2029']),
  ]),
  ('X4', [
-   shot(P3, 'Ek team.'),
-   shot(P8, 'Ek saaf kamra.'),
-   shot(P10, 'Aur ek aankh.'),
+   shot(DSN, 'Ek dish, aasman ki taraf.'),
+   shot(MOS, 'Ek nazara.'),
+   shot(CER, 'Aur ek pathar.'),
  ]),
 ]
 ch = [{'id': cid, 'audio': f'{W}/audio/{cid}.mp3', 'shots': s} for cid, s in chapters]
 spec = {
  'ep': EP,
- 'title': 'Hum Asteroid Rok Sakte Hain',
- 'tagline': 'Ek takkar, ek crash site, aur do hazaar untees ki mulaqat',
- 'cta': 'Agar ek hi mauka ho — aap kya karte? Comments mein likhiye.',
+ 'title': 'Psyche: Ek Grah Ka Dil',
+ 'tagline': 'Ek pathar, 1852 se, jo shayad kisi duniya ka core hai',
+ 'cta': 'Agar woh sach mein core hai — aap kya jaanna chahenge? Comments mein likhiye.',
  'outro_sub': 'Sources and image credits: description.',
  'chapter_cards': False, 'motion': True,
  'workdir': W, 'music': f'{W}/music/bed.mp3', 'music_vol': 1.0, 'duck': True,
  'lead': LEAD, 'outro': OUTRO, 'gap': GAP,
- 'out': '/tmp/ep82_asteroid.mp4',
- 'short_prefix': '/home/user/ep82_short',
- 'short_chapters': ['S02', 'S04', 'S07'],
+ 'out': '/tmp/ep83_psyche.mp4',
+ 'short_prefix': '/home/user/ep83_short',
+ 'short_chapters': ['S02', 'S04', 'S06'],
  'chapters': ch,
 }
-json.dump(spec, open('/home/user/ur_studio/ep82_spec.json', 'w'), indent=1)
+json.dump(spec, open('/home/user/ur_studio/ep83_spec.json', 'w'), indent=1)
 
 ss = {k: v for k, v in spec.items() if k != 'chapters'}
-ss['chapters'] = [c for c in ch if c['id'] in ('S02', 'S04', 'S07')]
+ss['chapters'] = [c for c in ch if c['id'] in ('S02', 'S04', 'S06')]
 ss['lead'], ss['outro'], ss['gap'] = 2.0, 2.0, 1.2
-ss['out'] = '/tmp/ep82_short_master.mp4'
-json.dump(ss, open('/home/user/ur_studio/ep82_short_spec.json', 'w'), indent=1)
+ss['out'] = '/tmp/ep83_short_master.mp4'
+json.dump(ss, open('/home/user/ur_studio/ep83_short_spec.json', 'w'), indent=1)
 
 os.makedirs(f'{W}/audio', exist_ok=True)
 for cid in ('X1', 'X2', 'X3', 'X4'):

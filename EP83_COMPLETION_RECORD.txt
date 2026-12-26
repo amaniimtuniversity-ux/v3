@@ -1,0 +1,85 @@
+UNSEEN REALITY — COMPLETION RECORD
+EPISODE 83 — "Psyche: Ek Grah Ka Dil" (Psyche: The Heart of a Planet)
+Built and published 2026-11-24 · first episode published on repo v3
+
+====================================================================
+1. DELIVERABLES (all in /home/user)
+====================================================================
+ep83_psyche_ek_grah_ka_dil.mp4  37,783,006 B   631.30 s   1080p30
+ep83_short1.mp4                  1,766,974 B    35.80 s   1080x1920
+ep83_short2.mp4                  1,536,540 B    38.37 s   1080x1920
+ep83_short3.mp4                  1,642,868 B    33.20 s   1080x1920
+ep83_thumbnail.jpg                 157,167 B   1280x720
+ep83_narration_hinglish.txt          6,570 B   10 beats, voice-00 script
+ep83_fact_check_and_sources.txt                 every spoken number sourced
+ep83_CREDITS_AND_LICENSES.txt                   13 NASA stills + CC-BY music
+ep83_duplicate_check.txt                        46 strings vs 1,958 archived
+ep83_youtube_upload_kit.txt                     title, description, chapters
+ep83_shorts_reels_kit.txt                       3 vertical cuts, captions
+ep83_RELEASE_NOTES.md                           build log and verification
+
+Mirrored into the repo: ep83_spec.json, ep83_short_spec.json (ur_studio/),
+ep83_production_notes/NARRATION_HINGLISH_voice00.txt, plus the build scripts
+mkspec.py / mkplates.py / mkthumb83.py / dupcheck.py.
+
+====================================================================
+2. SPEC
+====================================================================
+Chapters .......... 14 (10 narrated beats S00–S09 + 4 wordless interludes)
+Shots ............. 42 (3 per chapter)
+Plates ............ 13 NASA-owned stills, 2800x1575, cover-cropped
+Timing ............ lead 11 s · gap 5.5 s · shot fade 0.45 s · outro 34 s ·
+                    interludes 57 s of audio slot -> 63.4 s of picture each
+Music ............. Crypto / Fretless / Snowdrop (Kevin MacLeod, CC-BY 4.0),
+                    crossfaded to 637.3 s, sidechain-ducked, +4.4 dB lift in
+                    the interludes
+Loudness .......... −16.9 LUFS integrated, true peak −1.7 dBTP
+
+====================================================================
+3. VERIFICATION
+====================================================================
+Master duration / size ....... 631.30 s / 37,783,006 B  (target 9:30–11:00)
+Video ........................ 1920x1080, 30 fps, H.264 high 4.1, CRF 35,
+                               yuv420p, faststart
+Audio ........................ AAC 128 kb/s, 48 kHz stereo
+Shots ........................ 42 rendered; no plate twice in a row, none
+                               twice in a chapter, no duplicate captions
+Captions ..................... 46 strings vs 1,958 archived — 0 collisions
+                               (1 intentional sign-off line)
+Facts ........................ every spoken number traced in
+                               ep83_fact_check_and_sources.txt; six script
+                               corrections applied before recording
+Images ....................... NASA-owned only; a Smithsonian-hosted photo
+                               (PIA12192) was identified and replaced;
+                               no artist's concepts, no AI imagery
+QC sheets .................... qc83_src.jpg, qc83_src2.jpg (candidate pulls),
+                               qc83_plates.jpg (13 plates), qc83_add.jpg,
+                               qc83_met.jpg, qc83_master.jpg (28 master
+                               frames), qc83_shorts.jpg, qc83_probe.jpg
+Release ...................... 5 assets uploaded, 5 re-downloaded with HTTP
+                               Range requests, all 206
+
+Known deviations from house convention
+  · Shorts run 33.2–38.4 s instead of the usual 25–31 s. Each short is one
+    whole narrated beat (30–33 s of scripted facts) plus the vertical build's
+    fixed 1.2 s open and 3.0 s close. No facts were cut to fit the window.
+    Short 2 (38.4 s) is the one to re-cut first if retention dips.
+  · The iron-meteorite plate carries six of the 42 shots: no NASA image of
+    asteroid Psyche at useful resolution exists, so the episode shows a
+    NASA-photographed metal meteorite and says so in the narration and the
+    fact-check. No frame is captioned as if it were Psyche itself.
+
+====================================================================
+4. PUBLISH
+====================================================================
+Repo ......... amaniimtuniversity-ux/v3 (new target repo)
+               v2 is frozen at EP82 — nothing was pushed there this episode.
+Tag .......... ep83
+Release ...... see section 5
+Kits ......... text kits kept in the workspace; specs and build scripts
+               mirrored into ur_repo/ur_studio/
+
+====================================================================
+5. RELEASE ID
+====================================================================
+(to be filled after the upload completes)

@@ -1,0 +1,78 @@
+UNSEEN REALITY — EPISODE 83
+SHORTS / REELS KIT
+Three vertical cuts lifted whole from the master, 1080×1920, 30 fps, CRF 38
+
+====================================================================
+SHORT 1 — "10,000 QUADRILLION" (chapter S02)
+====================================================================
+File ....... ep83_short1.mp4 · 35.80 s · 1,766,974 B (1.77 MB)
+Hook line .. "10,000 quadrillion dollar ka asteroid. Woh number kisne banaya?
+              Khud scientist ne — aur ab woh usse bematlab kehti hain."
+Story ...... Elkins-Tanton ka 2017 ka thought experiment · NASA: 30–60% metal
+             by volume · koi technology nahi · itna metal aaya to keemat zero.
+
+Caption (paste):
+"10,000 quadrillion dollar ka asteroid" — woh number mission ki head
+scientist ne khud banaya tha, samjhane ke liye. Aaj woh kehti hain: bematlab.
+NASA ka hisaab: sirf 30–60% metal. #Psyche #Asteroid #NASA #Hinglish
+
+On-screen text sequence: "Das hazaar quadrillion: ek thought experiment."
+(2017) → "Sirf tees se saath percent metal." (30–60%) → "Itna metal aaya to
+keemat zero." (supply / price)
+
+Posting slot: Day 1, 19:30 IST.
+
+====================================================================
+SHORT 2 — "HALL THRUSTER" (chapter S04)
+====================================================================
+File ....... ep83_short2.mp4 · 38.37 s · 1,536,540 B (1.54 MB)
+Hook line .. "Push itna hi ki ek AA battery ke wazan jaisa lage — par yeh
+              teen saal se chal raha hai."
+Story ...... launch 13 Oct 2023 · 4 Hall thrusters, one at a time · 250 mN ·
+              1,090 kg xenon in 7 tanks · 75 m² arrays · >100,000 km/h.
+
+Caption (paste):
+Chaar Hall thrusters, ek samay par sirf ek. Push: 250 millinewton — ek AA
+battery ke wazan jitna. Par yeh saalon chalte rehte hain. Isi liye Psyche
+2029 mein pahunchega. #NASA #HallThruster #Psyche #Hinglish
+
+On-screen text sequence: "Chaar Hall thrusters, ek samay ek." (SPT-140) →
+"Terah October, do hazaar teis." (13 Oct 2023) → "Do sau pachaas
+millinewton." (250 mN)
+
+Posting slot: Day 2, 19:30 IST.
+
+====================================================================
+SHORT 3 — "2029" (chapter S06)
+====================================================================
+File ....... ep83_short3.mp4 · 33.20 s · 1,642,868 B (1.64 MB)
+Hook line .. "2029 mein pehli baar hum dekh payenge ki ek pathar ke andar
+              kya hai — 500 pixel chaura."
+Story ...... capture late Jul 2029 · science Aug 2029–Nov 2031 (26 months) ·
+             five orbits A→B1→D→C→B2 · first resolved images ~500 px.
+
+Caption (paste):
+July 2029: gravity capture. Phir 26 mahine, paanch alag orbits, aur pehli
+baar woh pathar — sirf 500 pixel chaura. 1852 se intezaar khatam.
+#Psyche #NASA #Asteroid2029 #Hinglish
+
+On-screen text sequence: "Asteroid pehli baar: paanch sau pixel." (2029) →
+"Chhabbis mahine, paanch orbits." (Aug 2029) → "July ke aakhir: capture."
+(Jul 2029)
+
+Posting slot: Day 3, 19:30 IST.
+
+====================================================================
+NOTES
+====================================================================
+· Runtimes: 33.2 s, 35.8 s and 38.4 s. All three sit above the channel's
+  usual 25–31 s window because each short is one complete narrated beat
+  (30–33 s of scripted facts) plus the vertical build's fixed 1.2 s branded
+  open and 3.0 s close. Nothing was cut from the beats to hit a number.
+  Short 2 is the longest at 38.4 s — if a platform's retention dips, it is
+  the one to re-cut first (drop the xenon/array lines).
+· Every shot in all three shorts also appears in the master; no new captions
+  were written for vertical, so the master's duplicate check covers them.
+· Audio: same mix as the master (ducked music bed), −17 LUFS.
+· Cross-post order: YouTube Shorts → Instagram Reels (same file) → Facebook
+  Reels. Keep the hashtag block as written.

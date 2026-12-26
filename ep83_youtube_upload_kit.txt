@@ -1,0 +1,111 @@
+UNSEEN REALITY — EPISODE 83
+YOUTUBE UPLOAD KIT
+"Psyche: Ek Grah Ka Dil" (Psyche: The Heart of a Planet)
+Prepared 2026-11-24 · master: ep83_psyche_ek_grah_ka_dil.mp4
+Runtime 10:31 · 1920×1080 · 30 fps · −16.9 LUFS · 37.8 MB
+
+====================================================================
+1. TITLE (pick one — A is the default)
+====================================================================
+A. Psyche: Sone Ka Pathar Nahi, Ek Grah Ka Dil | NASA 2029
+B. 10,000 Quadrillion Dollar Ka Asteroid — Sach Kya Hai?
+C. Psyche: 1852 mein mila, 2029 mein pahunchenge
+
+Character counts: A 56, B 47, C 40 — all inside YouTube's 100 limit and the
+hook lands inside the first 40 characters on mobile.
+
+====================================================================
+2. DESCRIPTION (paste as-is)
+====================================================================
+NASA ka Psyche spacecraft ek dhaatu se bhare asteroid ki taraf ja raha hai —
+aur 2029 mein wahan pahunchega. Log kehte hain woh pathar 10,000 quadrillion
+dollar ka hai. Sach kuch aur hai: woh shayad kisi shuruati grah ka core hai.
+
+Is episode mein:
+· 1852 ki khoj — Annibale de Gasparis, aur 16th asteroid
+· Woh 10,000 quadrillion number kahan se aaya, aur uski scientist khud use
+  "bematlab" kyun kehti hain
+· NASA ka current hisaab: sirf 30–60% volume metal
+· Dharti ka core 2,900 km neeche — aur hum wahan kabhi drill nahi kar sakte
+· Chaar Hall thrusters, 250 millinewton — ek AA battery ke wazan jitna push
+· 15 May 2026 ka Mars flyby: 4,609 km, +1,000 mph, 1° turn, zero fuel
+· 2029 mein gravity capture, 26 mahine science, paanch alag orbits
+· DSOC: 267 Mbps laser link, aur 13.6 terabit data
+
+Chapters:
+0:00 Shuru
+0:11 Ek pathar, 1852 se
+0:36 Psyche kya hai
+2:14 Woh 10,000 quadrillion
+2:52 Asli sawaal: andar kya hai
+4:26 Hall thruster
+5:05 Mars ki practice
+6:43 2029
+7:17 Chaar aankhein
+7:49 Laser se baat
+8:26 Matlab
+
+Agar woh sach mein kisi grah ka core hai — aap kya jaanna chahenge?
+Comments mein likhiye.
+
+Sources: NASA/JPL Psyche mission pages aur 2026 ke mission updates, JPL
+Small-Body Database, NASA DSOC pages, Shepard et al. 2021 (radar shape),
+Cantillo et al. 2021 (spectral mixture), Elkins-Tanton interviews (2017–2026),
+NASA/USGS Earth-interior references. Poora fact-check repo ke release notes
+mein hai.
+
+Images: NASA/JPL-Caltech, NASA/JPL-Caltech/ASU, NASA/JSC, NASA/Aubrey
+Gemignani, NASA/Ben Smegelsky, NASA/JPL-Caltech/UCLA/MPS/DLR/IDA. NASA
+content is not copyrighted; credited as courtesy.
+Music: "Crypto", "Fretless", "Snowdrop" — Kevin MacLeod (incompetech.com),
+licensed under Creative Commons Attribution 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+
+#Psyche #Asteroid #NASA #MetalAsteroid #Hinglish #Space
+
+====================================================================
+3. TAGS (comma-separated, under 500 characters)
+====================================================================
+psyche, 16 psyche, psyche mission, nasa psyche, metal asteroid, asteroid
+mining, 10000 quadrillion, hall thruster, ion propulsion, mars gravity
+assist, dsoc, laser communication, psyche 2029, asteroid core, planetary
+core, nasa hindi, hinglish science, space explained hindi, unseen reality,
+asteroid belt, ceres, iron meteorite, deep space network, nasa 2026
+
+====================================================================
+4. THUMBNAIL
+====================================================================
+File: ep83_thumbnail.jpg — 1280×720, 157 KB.
+Composition: Psyche's Hall thruster firing in a vacuum chamber (NASA/JPL-
+Caltech, PIA24030) — the blue xenon ring on black; headline "SONE KA
+PATHAR?"; gold line "NAHI — YEH EK GRAH KA DIL HAI"; inset of an iron
+meteorite photographed on Mars, labelled "METAL · 226 KM · 2029".
+Alt text: "Neela Hall thruster ka ring, headline: Sone ka pathar? Nahi — yeh
+ek grah ka dil hai."
+
+====================================================================
+5. UPLOAD SETTINGS
+====================================================================
+Visibility ........... Public
+Category ............. Science & Technology
+Language ............. Hindi (audio: Hinglish)
+Captions ............. Upload ep83_narration_hinglish.txt as the subtitle
+                       source (auto-align), then publish
+End screen ........... Subscribe + EP82 (asteroid defence)
+Cards ................ At 2:40 → EP45 (DART), at 6:50 → EP71 (Europa Clipper)
+Playlist ............. "Space, explained in Hinglish"
+Comments ............. On, hold potentially inappropriate for review
+Premiere ............. Not used; scheduled upload at 19:30 IST
+
+====================================================================
+6. PRE-PUBLISH CHECKLIST
+====================================================================
+[x] Master 631.30 s, −16.9 LUFS measured, true peak −1.7 dBTP
+[x] 42 shots, 13 plates, four wordless interludes, no plate twice in a row
+[x] Captions duplicate-checked vs 1,958 archived strings (0 collisions)
+[x] Every spoken number traced in ep83_fact_check_and_sources.txt
+[x] Image credits in ep83_CREDITS_AND_LICENSES.txt and in the description
+[x] No artist's concepts anywhere — hardware, mission photos and real images
+    of Mars, Ceres and an iron meteorite only
+[ ] Content ID: expect a music claim on the MacLeod tracks — dispute with the
+    CC-BY link if it appears (same as EP78–EP82)

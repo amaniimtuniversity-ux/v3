@@ -1,29 +1,30 @@
 #!/usr/bin/env python3
-"""EP82: normalise the raw image pulls into 2800x1575 photo plates."""
+"""EP83: normalise the raw pulls into 2800x1575 plates."""
 import os
 from PIL import Image, ImageFilter
 
-RAW = '/home/user/.cache/ep82/raw'
-OUT = '/home/user/.cache/ep82/plate'
+RAW = '/home/user/.cache/ep83/raw'
+OUT = '/home/user/.cache/ep83/plate'
 TW, TH = 2800, 1575
-# (name, crop box in fractions (l,t,r,b) or None)
+MOSAIC = 'E2_PIA26749_Psyche_Imager_Mars_Mosaic1_F247E.jpg'
 SPEC = {
-    'meteorcrater': None,
-    'dartlaunch':   None,
-    'dartctl':      None,
-    'dartctl2':     None,
-    'qg':           (0.0, 0.10, 1.0, 1.0),     # trim the "2020 QG" caption band
-    'chelyabinsk':  None,
-    'neosbus':      None,
-    'neosbus2':     None,
-    'neosdetect':   None,
-    'neossunshade': (0.0, 0.14, 1.0, 0.86),
-    'bennucan':     (0.0, 0.16, 1.0, 0.84),
-    'vesta':        None,
+    'meteorite':    ('ironmet.jpg', None),
+    'launch':       ('launch.jpg', (0.0, 0.10, 1.0, 0.92)),
+    'thruster':     ('thruster.jpg', (0.0, 0.0, 0.70, 1.0)),
+    'ceres':        ('ceres.jpg', None),
+    'launchprep':   ('launchprep.jpg', None),
+    'marsmosaic':   (MOSAIC, (0.03, 0.09, 0.97, 0.97)),
+    'thrusters2':   ('thrusters2.jpg', None),
+    'laserbeacon':  ('laserbeacon.jpg', None),
+    'dsoc':         ('dsoc.jpg', None),
+    'dsnhybrid':    ('dsnhybrid.jpg', None),
+    'magnetometer': ('magnetometer.jpg', None),
+    'grns':         ('grns.jpg', None),
+    'imager':       ('imager.jpg', None),
 }
 os.makedirs(OUT, exist_ok=True)
-for name, box in SPEC.items():
-    src = Image.open(f'{RAW}/{name}.jpg').convert('RGB')
+for name, (fn, box) in SPEC.items():
+    src = Image.open(f'{RAW}/{fn}').convert('RGB')
     if box:
         src = src.crop((int(box[0] * src.width), int(box[1] * src.height),
                         int(box[2] * src.width), int(box[3] * src.height)))

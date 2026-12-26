@@ -1,0 +1,152 @@
+UNSEEN REALITY — EPISODE 83
+NARRATION — HINGLISH, voice-00
+Title: "Psyche: Ek Grah Ka Dil" (English: "Psyche: The Heart of a Planet")
+Hook: 1852 mein ek pathar discover hua. 2029 mein ek spacecraft usse milne
+      ja raha hai. Log kehte hain woh das hazaar quadrillion dollar ka hai.
+      Sach yeh hai ki woh shayad ek grah ka core hai.
+Rule: 10 spoken beats. Shorts use S02 (paisa), S04 (mission), S06 (arrival).
+
+====================================================================
+S00 — HOOK (target 22 s)
+====================================================================
+Athara sau bawan mein Itaali ke ek astronomer ne ek chhota sa pathar
+dekha. Uska naam rakha gaya: Psyche.
+
+Ab ek spacecraft usi ki taraf ja raha hai — aur 2029 mein wahan pahunchega.
+
+Log kehte hain woh pathar das hazaar quadrillion dollar ka hai. Sach yeh hai
+ki woh shayad kisi grah ka dil hai.
+
+====================================================================
+S01 — EK PATHAR, 1852 SE (target 28 s)
+====================================================================
+Sattrah March, athara sau bawan: Annibale de Gasparis ne naples se ise
+dekha. Yeh solahvaan asteroid tha jo insaan ne dhoondha.
+
+Aakar: takreeban do sau chhabbis kilometer. Iska ek "slice" do sau assi
+kilometer chaura aur do sau battis kilometer lamba hai.
+
+Yeh Mars aur Jupiter ke beech, main asteroid belt mein hai — suraj se teen
+sau ehattar se char sau sattanavan million kilometer door.
+
+Aur yeh ghoomta hai: ek chakkar, chaar point do ghante mein.
+
+====================================================================
+S02 — SHORT 1: DAS HAZAAR QUADRILLION (target 30 s)  [SHORT-SAFE]
+====================================================================
+Ab woh number jo har headline mein hai: das hazaar quadrillion dollar.
+
+Yeh number mission ki head scientist Lindy Elkins-Tanton ne khud banaya
+tha — sirf yeh samjhane ke liye ki is pathar mein kitna metal hai. Aaj woh
+khud kehti hain: yeh number "har tarah se bematlab hai".
+
+Kyun? Ek: ise yahan laane ki koi technology nahi hai. Do: itna metal aaya
+to sona, nickel, loha — sab ki keemat zero ho jayegi.
+
+Aur NASA ka aaj ka hisaab: iska sirf tees se saath percent volume metal hai.
+Baaki pathar.
+
+====================================================================
+S03 — ASLI SAWAAL: ANDAR KYA HAI (target 28 s)
+====================================================================
+Toh phir asli sawaal kya hai?
+
+Jab koi grah banta hai, bhaari dhaatu andar doob jaati hai aur halka pathar
+upar reh jaata hai. Dharti ka core do hazaar nau sau kilometer neeche hai —
+loha, nickel, paanch hazaar char sau degree.
+
+Hum wahan tak kabhi drill nahi kar sakte. Isliye scientists Psyche ki taraf
+dekh rahe hain: ho sakta hai yeh kisi purane planetesimal ka khula hua core
+ho, jo kabhi grah na ban paaya.
+
+====================================================================
+S04 — SHORT 2: HALL THRUSTER (target 30 s)  [SHORT-SAFE]
+====================================================================
+Yeh mission chal rahi hai ek aisi cheez par jo pehle kabhi interplanetary
+space mein itni der tak nahi chali.
+
+Terah October, do hazaar teis: Psyche Falcon Heavy par chala.
+
+Usme chaar Hall thrusters hain — ek samay par sirf ek chalta hai. Push?
+Do sau pachaas millinewton: ek double-A battery jo aapke haath mein hai, uske
+wazan jitna.
+
+Par yeh chalta rehta hai. Din, mahina, saal. Xenon gas, ek hazaar nabbe
+kilo, saat tanks mein. Solar panels: pachahtar square meter.
+
+Aur nateeja: ek lakh se zyada kilometer per hour.
+
+====================================================================
+S05 — MARS KI PRACTICE (target 28 s)
+====================================================================
+Pandrah May, do hazaar chhabbis: Psyche Mars ke bilkul paas se guzra —
+char hazaar chhe sau nau kilometer. Bina ek boond fuel ke.
+
+Mars ne usse ek hazaar mile per hour ki raftaar di, aur uski path ko ek
+degree ghumaya.
+
+Uske camera ne Mars ke crescent aur poore planet ka mosaic bheja. Yeh
+planetary science ke liye rehearsal tha: 2029 mein bilkul wahi karna hai.
+
+Aur September se thrusters lagataar chal rahe hain — cruise ka nabbe
+percent.
+
+====================================================================
+S06 — SHORT 3: 2029 (target 30 s)  [SHORT-SAFE]
+====================================================================
+Ab aage kya.
+
+July do hazaar untees ke aakhir mein Psyche asteroid ke ghere mein aa
+jayega. Science August do hazaar untees se shuru hogi — aur chhabbis mahine
+chalegi.
+
+Woh asteroid ke chaaron taraf ghoomega: pehle upar, phir neeche, phir
+wapaas upar — aise paanch alag orbits mein, taaki har angle se naap sake.
+
+Us waqt asteroid pehli baar dikhega — takreeban paanch sau pixel chaura.
+Aaj bhi, itne saal baad, humne ise itna paas se nahi dekha.
+
+====================================================================
+S07 — CHAAR AANKHEIN (target 26 s)
+====================================================================
+Psyche ke paas chaar tarah ki "aankhein" hain.
+
+Camera: do identical imagers, jo surface ko alag-alag wavelength mein
+dekhte hain.
+
+Spectrometer: gamma rays aur neutrons naap kar batata hai ki surface par
+kaun se elements hain.
+
+Magnetometer: agar Psyche par aaj bhi ek purana magnetic field ka nishaan
+hai, to andar kabhi ek dynamo chala tha.
+
+Aur radio: spacecraft ke signal se asteroid ki gravity naapi jayegi.
+
+====================================================================
+S08 — LASER SE BAAT (target 28 s)
+====================================================================
+Isi spacecraft par ek doosra experiment bhi hai — Deep Space Optical
+Communications.
+
+November do hazaar teis: pehli baar laser se signal aaya, solah million
+kilometer door se.
+
+December do hazaar teis: ek UHD video — ek billi ka — ektees million
+kilometer door se bheja gaya, do sau sarsath megabit per second
+par. Signal dharti tak pahunchne mein ek sau ek second lagaye.
+
+Do saal mein pausath passes, terah point chhe terabit data. Bhavishya ka
+internet, deep space ke liye.
+
+====================================================================
+S09 — OUTRO (target 24 s)
+====================================================================
+Toh 2029 mein hume ek pathar ka nahi, ek sawaal ka jawab milega: grah
+kaise bante hain.
+
+Na khadaan. Na sona. Bas ek duniya ka dil, jo ek sau sattar saal se
+telescope mein hai.
+
+Sawaal aapke liye: agar woh sach mein ek grah ka core hai, to aap kya
+jaanna chahenge? Comments mein likhiye. Sources aur image credits
+description mein.

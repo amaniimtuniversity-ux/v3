@@ -1,0 +1,198 @@
+UNSEEN REALITY — EPISODE 83
+FACT CHECK AND SOURCES
+"Psyche: Ek Grah Ka Dil" (English: "Psyche: The Heart of a Planet")
+Episode built 2026-11-24 · checked against
+ep83_production_notes/NARRATION_HINGLISH_voice00.txt (10 beats, S00–S09)
+
+====================================================================
+0. HOW TO READ THIS FILE
+====================================================================
+Every spoken claim is listed with the number as spoken, its source, and a
+verdict. "Spoken" quotes paraphrase the Hinglish line. Anything we could not
+source was cut — removals are listed in section 8.
+
+====================================================================
+1. THE OBJECT (beats S00, S01)
+====================================================================
+Spoken: discovered in 1852 by an Italian astronomer; the 16th asteroid ever
+found; about 226 km across; its equatorial "slice" is 280 km by 232 km; it
+orbits between Mars and Jupiter, 378–497 million km from the Sun; one turn
+every 4.2 hours.
+
+  · Discovery: 17 March 1852 by Annibale de Gasparis, Naples. VERDICT:
+    correct. Source: NASA JPL Small-Body Database; Minor Planet Center.
+  · "16th asteroid discovered": Psyche carries the number 16 in the catalogue
+    order of discovery. VERDICT: correct. Source: MPC numbering.
+  · Mean diameter ~226 km; NASA's published equatorial slice 280 × 232 km,
+    widest point ~280 km (173 miles). VERDICT: correct.
+    Source: NASA Psyche mission page ("Asteroid Psyche").
+  · Orbit 2.53–3.32 AU → 378–497 million km; main asteroid belt. VERDICT:
+    correct. Source: JPL SBDB.
+  · Rotation period 4.1955 h. Spoken "chaar point do ghante". VERDICT:
+    correct. Source: JPL SBDB light-curve solution.
+
+====================================================================
+2. THE $10,000 QUADRILLION NUMBER (beat S02, short 1)
+====================================================================
+Spoken: the number in every headline is $10,000 quadrillion; the mission's
+lead scientist Lindy Elkins-Tanton produced it herself as a way of explaining
+how much metal is there; she now calls it "meaningless in every way"; there
+is no technology to bring it back, and that much metal would collapse the
+price of gold, nickel and iron to zero; NASA's current best analysis puts
+metal at 30–60% of the volume, the rest is rock.
+
+  · Figure origin: Elkins-Tanton's 2017 back-of-envelope iron/nickel value.
+    VERDICT: correct. Source: Elkins-Tanton interviews (Space.com,
+    HowStuffWorks, ASU), NASA Psyche communications.
+  · Her own description — "meaningless in every way", no available technology,
+    abundance would render the metals valueless. VERDICT: direct quote,
+    paraphrased in Hinglish. Source: Elkins-Tanton, quoted 2023–2026.
+  · Metal 30–60% by volume. VERDICT: correct as NASA's current published
+    statement. Source: NASA Psyche mission FAQ (2026).
+  · Density ~3.78 g/cm³, well below the ~7.9 g/cm³ of solid iron-nickel —
+    which is exactly why the "solid metal ball" reading fails. VERDICT:
+    correct; used as the logic behind the spoken line "baaki pathar".
+    Source: JPL SBDB physical parameters; Shepard et al. 2021 (radar shape).
+
+====================================================================
+3. WHY A CORE MATTERS (beat S03)
+====================================================================
+Spoken: when a planet forms, heavy metal sinks and light rock floats;
+Earth's core is 2,900 km down — iron, nickel, 5,400 °C; we can never drill
+there; Psyche may be the exposed core of an old planetesimal that never became
+a planet.
+
+  · Core–mantle boundary at ~2,900 km depth; core radius ~3,480 km; mostly
+    iron-nickel; temperatures of order 5,400 °C at the boundary/inner core.
+    VERDICT: correct (standard textbook figures). Source: USGS/NASA Earth
+    interior references; NASA "Earth's Interior" fact pages.
+  · Differentiation (heavy siderophile metal sinks) is the standard model for
+    terrestrial planet formation. VERDICT: correct.
+  · "Psyche may be the exposed core of a planetesimal" — this is a
+    HYPOTHESIS, and the episode says so ("ho sakta hai"). NASA's own 2026
+    language is "thought to be the partial core of a planetesimal". VERDICT:
+    correctly hedged. Source: NASA Psyche mission page, 2026.
+  · Deliberately NOT claimed: that Psyche is definitely a core, or that it is
+    pure metal. Both are open questions that the 2029 orbital data must answer.
+
+====================================================================
+4. THE SPACECRAFT AND ITS PROPULSION (beat S04, short 2)
+====================================================================
+Spoken: launched 13 October 2023 on Falcon Heavy; four Hall thrusters, one
+running at a time; 250 millinewtons — about the weight of one AA battery in
+your hand; runs for years; 1,090 kg of xenon in seven tanks; 75 m² of solar
+array; final cruise speed more than 100,000 km/h.
+
+  · Launch: 13 Oct 2023, 14:19 UTC, Falcon Heavy, Kennedy LC-39A. VERDICT:
+    correct. Source: NASA launch blog; JPL.
+  · Four SPT-140 Hall-effect thrusters, operated one at a time; first
+    interplanetary mission to use Hall thrusters. VERDICT: correct.
+    Source: NASA/JPL Psyche propulsion release, 22 Oct 2026.
+  · Thrust up to 250 mN ≈ the force you feel holding one AA battery.
+    VERDICT: correct (NASA's own comparison). Same source.
+  · Xenon: ~1,090 kg (2,400 lb) in seven tanks; about one third used by late
+    2026. VERDICT: correct. Same source.
+  · Solar arrays: two five-panel cross-shaped wings, 75 m² (800 sq ft).
+    VERDICT: correct. Same source.
+  · Cruise speed "more than 100,000 mph (160,900 km/h)" — the spoken line
+    says "ek lakh se zyada kilometer per hour", i.e. the km/h figure, which
+    is 160,900. VERDICT: correct.
+  · Propulsion runs ~90% of the remaining cruise since 28 Sep 2026. VERDICT:
+    correct. Same source.
+
+====================================================================
+5. THE MARS FLYBY (beat S05)
+====================================================================
+Spoken: 15 May 2026, Psyche passed 4,609 km from Mars without using fuel;
+Mars added 1,000 mph and tilted the trajectory by about 1°; the camera sent
+back a crescent and a full-planet mosaic; since September the thrusters run
+continuously — 90% of cruise.
+
+  · Closest approach 15 May 2026, 4,609 km (2,864 miles). VERDICT: correct.
+    Source: NASA "Psyche Aces Mars Flyby", 19 May 2026.
+  · Gravity assist added ~1,000 mph and shifted the orbital plane ~1°.
+    VERDICT: correct, DSN Doppler confirmation quoted by navigation lead
+    Don Han. Same source.
+  · Imager returned Mars images, including the enhanced-colour mosaic
+    PIA26749 used in this episode. VERDICT: correct.
+    Source: NASA/JPL planetary photojournal, 2026.
+  · Sustained thrusting began 28 Sep 2026. VERDICT: correct.
+    Source: NASA/JPL "Pedal to the Metal", 22 Oct 2026.
+
+====================================================================
+6. ARRIVAL AND INSTRUMENTS (beats S06, S07, short 3)
+====================================================================
+Spoken: gravity capture in late July 2029; science Aug 2029 to Nov 2031,
+26 months; five different orbits — higher, lower, higher again; the asteroid
+will be about 500 pixels across in the first close-up; four kinds of "eyes":
+a pair of imagers, a gamma-ray/neutron spectrometer, a magnetometer, and
+radio tracking for gravity.
+
+  · Arrival: approach sequence from May 2029, gravity capture late July 2029,
+    prime mission Aug 2029 – Nov 2031 (26 months). VERDICT: correct.
+    Source: NASA Psyche mission page (2026); Wikipedia mission timeline
+    cross-checked against JPL releases.
+  · Orbit sequence A → B1 → D → C → B2. Spoken as "pehle upar, phir neeche,
+    phir wapaas upar". VERDICT: correct in substance. Same source.
+  · First resolved images ~500 pixels across. VERDICT: correct.
+    Source: NASA Psyche mission page.
+  · Instruments: multispectral imager (two identical cameras), gamma-ray and
+    neutron spectrometer, magnetometer, X-band radio science. VERDICT:
+    correct. Source: NASA Psyche instruments page.
+  · Magnetometer logic — a remanent field would imply an ancient dynamo.
+    VERDICT: correct as the mission's stated test. Same source.
+
+====================================================================
+7. DSOC — LASER COMMUNICATIONS (beat S08)
+====================================================================
+Spoken: a second experiment rides on the same spacecraft; first laser link
+Nov 2023 from 16 million km; Dec 2023 an ultra-HD video (a cat) from
+31 million km at 267 Mbps, taking 101 seconds to reach Earth; 65 passes over
+two years, 13.6 terabits of data.
+
+  · First light 14 Nov 2023 at ~16 million km (10 million miles). VERDICT:
+    correct. Source: NASA DSOC mission page.
+  · 11 Dec 2023: first UHD video from deep space ("Taters" the cat), 31
+    million km (19 million miles), 267 Mbps, 101 s one-way. VERDICT: correct.
+    Same source.
+  · 65 passes total; ~13.6 Tb received; final pass Sep 2025 from 218 million
+    miles. VERDICT: correct. Source: NASA/JPL DSOC wrap-up release, 2025.
+  · Not spoken but true: the demonstration also set a downlink distance
+    record on 3 Dec 2024 at 307 million miles.
+
+====================================================================
+8. CLAIMS REMOVED OR SOFTENED DURING THE BUILD
+====================================================================
+· "Psyche is a solid ball of iron and nickel" — cut. NASA's 2026 position is
+  30–60% metal by volume, with a density far below solid iron.
+· "$27 quintillion" (a 2026 re-estimate in circulation) — cut. The episode
+  uses the original $10,000 quadrillion figure and immediately dismantles it,
+  which is the point of the beat.
+· "Psyche contains 1% of all the mass in the asteroid belt" — cut, poorly
+  sourced (Ceres alone is ~25% of the belt's mass).
+· Any suggestion that Psyche could be mined — cut, and replaced with the
+  episode's own answer: no mining, no gold, just the science of how planets
+  form.
+· An earlier script draft said "1952" and "three hundred years" in the hook
+  and outro. Corrected to 1852 and 177 years (2029 − 1852 = 177).
+· An earlier draft said "50 millinewtons" and "100,000 kilometres per hour".
+  Corrected to 250 mN and >100,000 km/h (160,900 km/h).
+
+====================================================================
+9. SOURCE LIST (all accessed 2026-11-24)
+====================================================================
+NASA/JPL "Pedal to the Metal: NASA's Psyche Heads Toward Asteroid Belt",
+  22 Oct 2026.
+NASA "Psyche Mission Aces Mars Flyby, Targets Metal-Rich Asteroid",
+  19 May 2026; JPL follow-up on flyby data, 17 Jul 2026.
+NASA Psyche mission pages (mission, asteroid, instruments), 2026.
+NASA DSOC mission page and JPL "Deep Space Communications Demo Exceeds
+  Project Expectations", 2025.
+NASA/JPL Psyche propulsion and Hall-thruster materials, 2021–2026.
+JPL Small-Body Database: 16 Psyche (orbit, rotation, physical parameters).
+Shepard et al. (2021), Planetary Science Journal — radar shape model of
+  16 Psyche.
+Cantillo et al. (2021) — spectral mixture analysis (metal + pyroxene +
+  carbonaceous chondrite).
+Elkins-Tanton interviews on the $10,000 quadrillion estimate (2017–2026).
+NASA/USGS Earth interior references for core depth, radius and temperature.

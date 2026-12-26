@@ -1,0 +1,69 @@
+UNSEEN REALITY — EPISODE 83
+DUPLICATE CHECK
+"Psyche: Ek Grah Ka Dil" · run 2026-11-24
+
+====================================================================
+1. ON-SCREEN TEXT
+====================================================================
+Method: every string that appears on screen in ep83_spec.json — title,
+tagline, CTA, outro sub-line and all 42 shot captions — 46 strings — is
+normalised (lowercase, punctuation and digits stripped) and compared against
+1,958 unique normalised strings harvested from every archived spec file in
+both trees (ur_studio/ep*_spec.json and ur_repo/ur_studio/ep*_spec.json,
+EP37 onward): chapter titles, chapter sub-lines, shot captions, notes, openers,
+taglines and CTAs. The corpus is de-duplicated by normalised form.
+
+  corpus strings compared ......................... 1,958
+  EP83 strings checked ............................ 46
+  exact matches with an earlier episode ........... 1  (intentional boilerplate)
+  substring matches (len > 20 chars) .............. 0
+  duplicate captions inside EP83 .................. 0
+  same plate in two consecutive shots ............. 0
+  same plate twice in one chapter ................. 0
+
+The single exact match is the standing outro sub-line
+"Sources and image credits: description.", which appears in EP63–EP82 by
+design: it is the channel's fixed sign-off, not episode content. It is kept.
+
+Collisions found and fixed during the build (recorded so they are not
+reintroduced):
+  · "Ek cleanroom." — collided with EP82's interlude caption. → "Ek safed
+    kamra."
+  · "Ek antenna." — collided with EP72. → "Ek bada antenna."
+
+====================================================================
+2. PLATE REUSE INSIDE THE EPISODE
+====================================================================
+Thirteen plates carry 42 shots: meteorite (iron meteorite photographed on
+Mars) 6, dsnhybrid 5, launch 4, ceres 4, imager 4, grns 4, launchprep 3,
+magnetometer 3, dsoc 2, thruster 2, thrusters2 2, marsmosaic 2,
+laserbeacon 1.
+
+Why the iron-meteorite plate leads at six uses: it is the only NASA-owned
+frame that shows what a metal-rich surface physically looks like, and the
+episode is about a body nobody has photographed up close. Its captions are
+therefore abstract ("Ek pathar jo loha jaisa dikhta hai", "Core: do hazaar nau
+sau kilometer neeche") and never claim that the image IS Psyche. The plate
+never appears in two consecutive shots and never twice in one chapter.
+
+====================================================================
+3. TITLE AND TOPIC OVERLAP
+====================================================================
+  · No earlier Unseen Reality episode is about asteroid 16 Psyche, the Psyche
+    spacecraft, Hall-effect propulsion or DSOC. Topic-level overlap: none.
+  · Nearest neighbours, all checked for both string and subject overlap:
+    EP45 (DART — kinetic impact), EP64 (2024 YR4), EP82 (planetary defence):
+    all asteroid-defence stories, no shared subject with EP83.
+    EP71 (Europa Clipper — a cruise-stage NASA mission) shares the "still
+    travelling, arrives later" shape but no facts or captions.
+    EP59 (Lagrange points) and EP57/58 (black holes, lensing) — unrelated.
+  · The "1852 → 2029" framing, the $10,000 quadrillion debunk and the
+    Hall-thruster explanation appear in no earlier episode.
+
+====================================================================
+4. SHORTS
+====================================================================
+Short 1 = chapter S02 (the money question), Short 2 = S04 (Hall thrusters),
+Short 3 = S06 (2029 arrival). Each is a single chapter lifted whole, so no
+short contains a caption that is not already in the master, and no caption
+appears in two shorts (9 distinct captions across the three).
