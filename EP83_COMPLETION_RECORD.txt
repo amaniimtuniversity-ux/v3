@@ -82,4 +82,8 @@ Kits ......... text kits kept in the workspace; specs and build scripts
 ====================================================================
 5. RELEASE ID
 ====================================================================
-(to be filled after the upload completes)
+Release ...... 498147932
+URL .......... https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep83
+Commit ....... 6d78c9d (tag ep83)
+Assets ....... 5 (master, 3 shorts, thumbnail) — all uploaded, all verified
+               with a range GET: 206 x 5
