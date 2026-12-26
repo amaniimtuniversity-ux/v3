@@ -1,0 +1,194 @@
+EP87 — THE SPY GLASS
+Fact check and sources
+Written 26 December 2026. Every number that appears on screen or in the
+narration is listed here with the source it came from.
+
+------------------------------------------------------------------
+1. WHAT THE EPISODE CLAIMS, LINE BY LINE
+------------------------------------------------------------------
+
+[1] The National Reconnaissance Office offered NASA two unused 2.4-metre
+    telescope assemblies.
+    - NRO contacted NASA in January 2011; the transfer was announced
+      publicly on 4 June 2012.
+    - SOURCE: Scientific American, 13 Oct 2026, "How NASA turned a spy
+      satellite into the Nancy Grace Roman Space Telescope";
+      en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope (see also the
+      NRO donation article, updated Dec 2026).
+    - Wording check: NASA received optical assemblies (primary, secondary,
+      support structures, thermal control), not complete telescopes. The
+      episode says "assemblies", never "telescopes", after the first line.
+
+[2] The hardware came from a reconnaissance programme scrapped in 2005.
+    - Future Imagery Architecture, contracted to Boeing, ran far over
+      budget and was cancelled in 2005; some hardware was already built and
+      went into storage in Rochester, New York (ITT Exelis, later L3Harris).
+    - SOURCE: Scientific American, 13 Oct 2026.
+
+[3] It arrived with no camera, no spacecraft bus, no solar arrays, no rocket.
+    - The donated lot was optics, mirror supports, secondary mirror
+      structure and thermal-control equipment. Classified sensors and
+      electronics were removed before transfer.
+    - SOURCE: Wikipedia (NRO donation); spacedaily.com, 17 Sep 2026.
+
+[4] Storage cost $75,000–$100,000 a year.
+    - Figure from NASA's July 2012 astrophysics Science Committee minutes,
+      as reported by spacedaily (17 Sep 2026).
+
+[5] The mirror was reshaped and refigured, not just cleaned.
+    - L3Harris (formerly Harris/Exelis) in Rochester reshaped the optic and
+      built the Optical Telescope Assembly: primary mirror plus nine
+      additional mirrors.
+    - SOURCE: NASA "Building Roman" (science.nasa.gov, updated 16 Oct 2026).
+
+[6] Silver coating 400 nanometres thick; average surface bump 1.2 nm.
+    - Both from NASA's description of the finished mirror, as reported by
+      spacedaily (17 Sep 2026); NASA's own analogy: enlarged to Earth's
+      diameter, the average bump would be about 6 mm.
+
+[7] Mirror mass 186 kg, less than a quarter of Hubble's primary mirror.
+    - SOURCE: NASA, via spacedaily (17 Sep 2026).
+
+[8] The Wide Field Instrument is a 300-megapixel camera with 18 detectors,
+    each 4K and roughly the size of a saltine cracker.
+    - SOURCE: NASA release 26-071, 30 Aug 2026.
+
+[9] Field of view at least 100 times Hubble's, at comparable sharpness.
+    - SOURCE: NASA/JPL, 4 Dec 2025; NASA release 26-101, 7 Dec 2026.
+    - The "1,000 times faster" survey figure is NASA Administrator Jared
+      Isaacman's, repeated in NASA coverage of the first images
+      (Space.com, 7 Dec 2026). The episode says "a thousand times faster",
+      attributed to survey speed, not to exposure time.
+
+[10] Three FY budget requests proposed zero funding (FY2019, FY2020, FY2021).
+    - SOURCE: spacedaily, 30 Aug 2026 ("surviving three cancellation
+      proposals"); Wikipedia summary of the FY2019–FY2021 requests.
+
+[11] April 2025: listed for cancellation by the White House OMB; May 2025:
+    the revised budget kept it.
+    - SOURCE: Wikipedia (25 Apr 2025 OMB plan; 31 May 2025 revised budget).
+
+[12] Life-cycle cost $4.316 billion; Falcon Heavy launch contract ~$255 M.
+    - SOURCE: GAO replanned life-cycle cost, via ScienceBlog (Aug 2026) and
+      spacedaily; launch contract from NASA's July 2022 award, per Wikipedia.
+
+[13] Launch 30 August 2026, 07:26 EDT, Falcon Heavy, LC-39A, separation at
+     +31 minutes, destination L2 about 1.5 million km.
+    - SOURCE: NASA release 26-071, 30 Aug 2026 (also gives the 27 Merlin
+      engines and the 7-minute telemetry lock).
+
+[14] "Nine months early" (commitment: no later than May 2027).
+    - SOURCE: spacedaily, 30 Aug 2026. Note NASA has also described the
+      margin as eight months, depending on which end of the May 2027 window
+      is used. The episode uses nine, with the May 2027 commitment stated
+      on screen so the comparison is visible.
+
+[15] Seven first images released 7 December 2026 at AGU26 in San Francisco.
+    - Carina Nebula Complex: >1 billion pixels (NASA gives ~1.3 billion),
+      9 hours, ~19,000 square light-years, older telescopes would have
+      needed a month.
+    - Large Magellanic Cloud central bar: ~28 hours, all eight filters,
+      2.5 TB of data, 10–15 million stars.
+    - Milky Way core: 28 fields of view, ~10 billion pixels, ~300 million
+      stars.
+    - Orion Nebula: 8 fields, ~11 hours (NASA also quotes 10 hours).
+    - Fornax A + NGC 1317: one frame, 9 hours, ~65 million light-years.
+    - Abell 3128: cluster ~800 million light-years away, the only first
+      image released with spectra.
+    - Beta Carinae: coronagraph target, 113 light-years away, no known
+      planets.
+    - SOURCE: NASA release 26-101, 7 Dec 2026; science.nasa.gov Roman
+      "First Images" page; NPR and Astronomy coverage of the same briefing.
+
+[16] The coronagraph suppressed "99.9999%" of Beta Carinae's starlight.
+    - CAUTION: this specific percentage comes from coverage summarising the
+      7 December briefing (SciTechDaily, Dec 2026). NASA's own release
+      describes the "dark hole" process qualitatively. Roman's coronagraph
+      design requirement is a contrast of about 1e-8; 99.9999% is 1e-6, a
+      conservative mid-commissioning figure. The on-screen card therefore
+      reads as the team's reported result, not as a mission guarantee.
+
+[17] Roman is expected to find close to 100,000 exoplanets.
+    - SOURCE: NPR, 7 Dec 2026, summarising NASA's microlensing survey
+      projections.
+
+[18] Science operations begin 1 January 2027; first-image data released
+     publicly as it is processed, with no proprietary period on the first
+     observations.
+    - SOURCE: NASA release 26-101 (science operations "by Friday, Jan. 1,
+      2027"); astronomy.com, Dec 2026 (data public on the Roman archive the
+      following day; every commissioning transient released).
+
+[19] Six solar panels, four of which deploy; the array also acts as a
+     thermal shield; 1,350,144 names on a memory card bonded to the
+     spacecraft in July 2026.
+    - SOURCE: NASA "Building Roman"; Wikipedia launch-integration summary.
+
+[20] No servicing at L2; five-year primary mission with fuel for more.
+    - SOURCE: NASA/JPL, 4 Dec 2025; Space.com, 29 Jul 2026 (project
+      manager: fuel for five years and more).
+
+------------------------------------------------------------------
+2. WHAT THE EPISODE DOES NOT CLAIM
+------------------------------------------------------------------
+
+- It does not claim the mirror was "a spy satellite that was repurposed".
+  The mirror hardware was surplus, never flown, and was substantially
+  rebuilt. The episode says this explicitly ("they did not just clean it").
+- It does not speculate about the classified programme or its capabilities.
+  NASA never disclosed it; the episode does not either.
+- It does not claim the first images are science results. NASA called them
+  a demonstration of survey capability; science operations had not started.
+- It does not claim Roman has imaged an exoplanet. The coronagraph
+  cancelled a star; planet imaging is the future goal.
+- It does not claim the second donated telescope went anywhere in
+  particular. Reporting in 2026 says the NRO asked for it back; the episode
+  leaves it out rather than guess.
+
+------------------------------------------------------------------
+3. SOURCE LIST
+------------------------------------------------------------------
+
+1.  NASA, "Building Roman", science.nasa.gov/missions/roman-space-telescope/
+    building-roman/ (updated 16 Oct 2026).
+2.  NASA/JPL, "NASA Completes Nancy Grace Roman Space Telescope
+    Construction", 4 Dec 2025.
+3.  NASA, release 26-071, "NASA's Dark Universe-Seeking Nancy Grace Roman
+    Space Telescope Launches", 30 Aug 2026.
+4.  NASA, release 26-101, "NASA Releases First Images From Nancy Grace
+    Roman Space Telescope", 7 Dec 2026.
+5.  NASA Science, "Roman's First Images",
+    science.nasa.gov/mission/roman-space-telescope/first-images/.
+6.  Scientific American, "How NASA turned a spy satellite into the Nancy
+    Grace Roman Space Telescope", 13 Oct 2026.
+7.  spacedaily.com, "In 2012, a US spy agency handed NASA two unused
+    Hubble-sized telescope systems…", 17 Sep 2026.
+8.  spacedaily.com, "Roman launched nine months early, three
+    cancellations, L2", 30 Aug 2026.
+9.  ScienceBlog.com, "$4.3 billion Roman Space Telescope was built around a
+    mirror the US intelligence community no longer needed", Aug 2026.
+10. Wikipedia, "Nancy Grace Roman Space Telescope" (status through Dec
+    2026) and "2012 National Reconnaissance Office space telescope donation
+    to NASA".
+11. NPR, "First images from NASA's Roman Space Telescope capture the
+    universe like never before", 7 Dec 2026.
+12. Astronomy.com, "NASA releases first images from Nancy Grace Roman
+    Space Telescope", Dec 2026.
+13. Space.com, "The Roman Space Telescope … is ready to launch Aug. 30",
+    29 Jul 2026; "NASA reveals 1st images from the Roman Space Telescope",
+    7 Dec 2026.
+14. SciTechDaily, "NASA's Powerful New Roman Space Telescope Unveils Its
+    First Stunning Images", Dec 2026 (source of the 99.9999% figure).
+
+------------------------------------------------------------------
+4. CORRECTIONS MADE DURING PRODUCTION
+------------------------------------------------------------------
+
+- Early draft said "two telescopes". Corrected to "two telescope
+  assemblies", because NASA did not receive complete observatories.
+- Early draft said the Milky Way mosaic was 1.3 billion pixels; that figure
+  belongs to Carina. Corrected: Carina 1.3 Gpx, galactic core 10 Gpx.
+- Early draft said Roman "found" 100,000 planets. Corrected to "is expected
+  to find", because the microlensing survey has not run yet.
+- Early draft implied the coronagraph imaged a planet. Corrected: it
+  cancelled a star's light, which is the technology test.

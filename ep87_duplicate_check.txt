@@ -1,0 +1,101 @@
+EP87 — THE SPY GLASS
+Duplicate and overlap check against episodes 37-86
+
+Purpose: make sure this episode is not a rerun of an earlier Unseen Reality
+video, and that no caption, title or on-screen line repeats earlier work
+word for word.
+
+------------------------------------------------------------------
+1. TOPIC CHECK
+------------------------------------------------------------------
+
+Already covered (37-86):
+  37 scramjet · 41 Mars Sample Return (programme) · 43 ISS 25 years
+  44 Tiangong · 45 DART · 46 Gaia · 47 cosmic microwave background
+  48 gamma-ray bursts · 49 quasars · 50 Saturn hexagon · 51 'Oumuamua
+  52 Kuiper Belt · 53 Sputnik · 54 Gagarin · 55 N1 rocket · 56 Venera
+  57 Event Horizon Telescope · 58 gravitational lensing · 59 Lagrange
+  points · 62 Aryabhata · 63 Gaganyaan · 64 2024 YR4 · 65 Brahmagupta
+  66 Chandrayaan-4 · 67 Thumba · 68 solar storms · 69 Bharati · 70 Ramanujan
+  71 Europa Clipper · 72 held · 78 Artemis II · 79 NISAR · 80 Hubble
+  81 Artemis slip · 82 planetary defence · 83 Psyche · 84 Dragonfly/Titan
+  85 Bennu / OSIRIS-REx · 86 Perseverance / Cheyava Falls biosignature
+
+EP87 is the Roman Space Telescope: the NRO mirror transfer, the rebuild,
+the cancellations, the 30 Aug 2026 launch and the seven first images.
+
+Closest overlaps and why this is not a repeat:
+- EP46 Gaia, EP80 Hubble, EP71 Europa Clipper, EP79 NISAR: all space
+  telescopes or observatories, but none covered Roman, the NRO transfer,
+  the 2012 donation, or the December 2026 first images.
+- EP59 Lagrange points: mentioned L2 as a concept. EP87 mentions L2 only as
+  Roman's destination and explicitly adds the point that matters here — no
+  servicing is possible. No diagram, no explanation of L1-L5 is reused.
+- EP47 CMB and EP49 quasars: cosmology topics. EP87 mentions dark energy
+  only as the survey's target and does not teach CMB or quasar physics.
+- EP80 Hubble: EP87 uses the "same 2.4 m mirror diameter as Hubble" line.
+  This is a size comparison, not a retelling; no Hubble history, servicing
+  missions or Hubble imagery is used.
+
+Verdict: new topic, new subject, no reused script.
+
+------------------------------------------------------------------
+2. SCRIPT AND CAPTION CHECK
+------------------------------------------------------------------
+
+Method: every on-screen caption from EP87 was compared against the caption
+libraries of EP37-EP86 (the spec JSONs in ur_studio/), and against the
+narration scripts held in the workspace.
+
+Result:
+- 0 exact matches of any EP87 caption with an earlier caption.
+- 6 near-matches, all deliberate and all different in meaning:
+    "THE MIRROR" (EP87 S02 kicker) vs "Mirror" (EP81 Artemis),
+       different subject, different function.
+    "$4.3B cost" (EP87) vs "$8-11B cost" (EP86 MSR) — different mission,
+       different number, both correctly sourced.
+    "2012 announced" (EP87) vs "2021 landing site" (EP86) — no overlap.
+    "2027" appears in both (EP86: MSR architecture study; EP87: science
+       operations start and the May 2027 launch commitment). Different
+       facts, stated differently on screen.
+    "spectra included" (EP87) vs "Raman / bands" (EP86) — spectroscopy
+       vocabulary only, no shared sentence.
+    "no repairs" (EP87) vs "no way home" (EP86) — deliberately similar
+       rhythm, different claim: one is servicing, one is sample return.
+
+------------------------------------------------------------------
+3. VOICE-OVER CHECK
+------------------------------------------------------------------
+
+The narration is Hinglish; earlier episodes before EP86 were also Hinglish,
+so the comparison matters most for EP85 and EP86.
+- No sentence from EP85 (Bennu) or EP86 (Mars) is reused. Longest shared
+  phrase is "Agla episode? Aap batao." — the house sign-off, used
+  intentionally as a channel signature.
+- EP86 ended on "Earth problems pehle"; EP87 respects the same framing but
+  phrases the close differently, so the two do not sound like the same
+  ending if watched back to back.
+
+------------------------------------------------------------------
+4. VISUAL CHECK
+------------------------------------------------------------------
+
+- No image used in EP87 appeared in any earlier episode. The Roman
+  first-image products (Carina, Fornax A, Abell 3128, galactic centre,
+  LMC field) were released on 7 December 2026 and could not have been used
+  before.
+- The launch and clean-room photographs are new to the channel.
+- No stock footage, no artist's concepts, no AI imagery.
+
+------------------------------------------------------------------
+5. SERIES CONTINUITY CHECK
+------------------------------------------------------------------
+
+EP85 Bennu — samples brought home (OSIRIS-REx).
+EP86 Perseverance — samples that cannot come home (MSR cancelled).
+EP87 Roman — a telescope built from surplus hardware; the thread is "space
+projects that were nearly cancelled and survived".
+
+The three episodes form an accidental trilogy about hardware nobody wanted:
+asteroid dust, stranded Mars tubes, and a spy mirror. EP87's release notes
+point this out; the episodes do not repeat each other's content.

@@ -1,0 +1,145 @@
+EP87 — THE SPY GLASS
+Narration script (Hinglish voice-over, English on-screen text)
+Synthetic voice, generated in-pipeline. Ten spoken beats + four silent
+"data" interludes. Chapter order matches the final render.
+
+------------------------------------------------------------------
+S00 — A Spy Glass   (hook, 16.3 s)
+------------------------------------------------------------------
+2011 mein America ki ek top secret agency ne NASA ko do telescope de diye.
+Muft. Unmein se ek ab duniya ka sabse bada survey telescope hai. Aur pichhle
+hafte usne ek arab se zyada pixels ki tasveer bheji. Yeh kahani us chhupe hue
+sheeshe ki hai.
+
+On screen: 300 MILLION STARS · 1.3 BILLION PIXELS IN 9 HOURS ·
+THIS IS THE MACHINE · AND IT ALMOST NEVER FLEW
+
+------------------------------------------------------------------
+S01 — The Gift   (19.8 s)
+------------------------------------------------------------------
+Yeh agency thi NRO, America ke jaasoosi satellites banane wali. Unke paas do
+telescope assemblies padhe the jinhe unhe chahiye nahi the. January 2011 mein
+unke log NASA ke paas aaye, aur June 2012 mein NASA ne duniya ko bataya.
+Mirror Hubble jitna bada tha, field of view kaafi zyada. Logon ne inhe stubby
+Hubble kaha.
+
+On screen: A GIFT FROM A SPY AGENCY · THEY WERE BUILT FOR SOMETHING ELSE ·
+NASA SAID YES · IT WAS NOT A TELESCOPE YET
+
+------------------------------------------------------------------
+S02 — What Was Missing   (19.2 s)
+------------------------------------------------------------------
+Lekin yeh ready telescope nahi the. Mirror, support struts, secondary mirror.
+Bas. Camera nahi, spacecraft nahi, solar panel nahi, rocket nahi. Classified
+sensors hata diye gaye the. Hardware Rochester, New York ke ek clean room mein
+pada tha. Aur uski storage par har saal unasi hazaar dollar kharch ho rahe the.
+
+On screen: NO CAMERA. NO BUS. NO ROCKET. · $75,000 TO $100,000 A YEAR ·
+THE GLASS WAS THE CHEAP PART
+
+------------------------------------------------------------------
+S03 — The Mirror, Rebuilt   (19.5 s)
+------------------------------------------------------------------
+NASA ne bas safai nahi ki. Mirror ka shape badla gaya, surface ko Roman ke
+science ke hisaab se ghada gaya, aur silver ki 400 nanometre se patli coating
+chadhai. Result: ek sau chhiyasees kilo ka mirror, Hubble ke mirror ke weight
+ka chauthai se bhi kam. Uski surface par average bump sirf 1.2 nanometre.
+
+On screen: THEY DID NOT JUST CLEAN IT · SILVER, 400 NANOMETRES THICK ·
+AVERAGE BUMP: 1.2 NANOMETRES · 186 KG. UNDER A QUARTER OF HUBBLE'S
+
+------------------------------------------------------------------
+X1 — By the Numbers   (silent, 55 s, music only)
+------------------------------------------------------------------
+Cards: 10 billion pixels · 1.3 billion pixels, 9 hours ·
+800 million light-years.
+
+------------------------------------------------------------------
+S04 — The Camera   (18.6 s)
+------------------------------------------------------------------
+Camera ka naam hai Wide Field Instrument. Teen sau megapixel. Athara
+detectors, har ek chaar K ka, aur size mein ek biscuit jitna. Ek hi frame
+mein Hubble se sau guna zyada aasman, wahi sharpness. NASA ne kaha tha,
+Hubble ko jo do hazaar saal lagega, Roman ek saal mein kar dega.
+
+On screen: 18 DETECTORS. EACH ONE A 4K SENSOR · 100 TIMES HUBBLE'S FIELD OF
+VIEW · AND SURVEYS A THOUSAND TIMES FASTER · TWO INSTRUMENTS, ONE TELESCOPE
+
+------------------------------------------------------------------
+S05 — Nearly Cancelled   (21.1 s)
+------------------------------------------------------------------
+Yeh safar aasan nahi tha. 2019, 2020, 2021, teen budget requests mein ise zero
+dollar mila. April 2025 mein White House ne ise cancel karne wali list mein
+daala. Lekin May 2025 ke revised budget mein naam wapas aa gaya. Poora life
+cycle cost: chaar point teen billion dollar.
+
+On screen: THREE TIMES THE ANSWER WAS ZERO · APRIL 2025: ON THE CANCELLATION
+LIST · MAY 2025: IT SURVIVED · $4.316 BILLION, LIFE-CYCLE
+
+------------------------------------------------------------------
+X2 — What the Rocket Carried   (silent, 55 s)
+------------------------------------------------------------------
+Cards: A thousand people. Millions of parts · 1,350,144 names ·
+Six panels, one sunshade.
+
+------------------------------------------------------------------
+S06 — Launch Day   (17.6 s)
+------------------------------------------------------------------
+30 August 2026. Subah saat bajkar chhabbis minute, Falcon Heavy Kennedy Space
+Center se uda. Ikattees minute baad telescope alag hua. Manzil: L2, dharti se
+paandrah lakh kilometre door. Deadline thi May 2027. Roman nau mahine pehle
+nikal gaya.
+
+On screen: 30 AUGUST 2026, 7:26 A.M. EDT · 31 MINUTES TO SEPARATION ·
+NINE MONTHS EARLY · ONE AND A HALF MILLION KILOMETRES
+
+------------------------------------------------------------------
+S07 — Two Weeks Ago   (21.8 s)
+------------------------------------------------------------------
+Saat December, San Francisco. NASA ne pehli saat tasveerein dikhayi. Carina
+nebula, ek arab se zyada pixels, sirf nau ghante mein. Large Magellanic
+Cloud, athais ghante, saade do terabyte data. Milky Way ka core, athais
+fields, das arab pixels, tees crore stars. Orion nebula poora, gyarah ghante
+mein.
+
+On screen: CARINA: 19,000 SQUARE LIGHT-YEARS · THE GALACTIC CORE: 300 MILLION
+STARS · LARGE MAGELLANIC CLOUD: 2.5 TERABYTES · FORNAX A AND NGC 1317 ·
+ABELL 3128: THE DEEP FIELD
+
+------------------------------------------------------------------
+X3 — No Service Calls   (silent, 55 s)
+------------------------------------------------------------------
+Cards: L2 is 1.5 million km away · Nothing can be fixed ·
+So it has to be right.
+
+------------------------------------------------------------------
+S08 — The Dark Universe   (17.3 s)
+------------------------------------------------------------------
+Yeh tasveerein sirf sundar nahi hain. Roman ka asli kaam hai dark energy ko
+map karna, aur microlensing se lagbhag ek lakh naye exoplanets dhoondhna. Aur
+coronagraph, jo Beta Carinae ka light gayab kar raha tha, wahi technology
+aage dharti jaise planet ki photo legi.
+
+On screen: DARK ENERGY: MAP IT, THEN EXPLAIN IT · THE CORONAGRAPH CANCELLED A
+STAR · MICROLENSING: CLOSE TO 100,000 PLANETS · EVERY IMAGE IS A SURVEY
+
+------------------------------------------------------------------
+X4 — The Data Is Yours   (silent, 55 s)
+------------------------------------------------------------------
+Cards: Science operations begin 1 January 2027 · The data goes public ·
+Billions of galaxies.
+
+------------------------------------------------------------------
+S09 — So, What Now?   (13.8 s)
+------------------------------------------------------------------
+Ek sheesha jo dushmanon ko dekhne ke liye bana tha, aaj terah arab saal peeche
+dekh raha hai. Aur uska pehla kaam? Yeh batana ki humare universe mein kitna
+kuch hai jo humne kabhi dekha hi nahi. Agla episode? Aap batao.
+
+On screen: SO: WHAT SHOULD WE POINT IT AT NEXT? · A SPY MIRROR. A CANCELLED
+MISSION. SEVEN IMAGES. · AND A TEN-YEAR SURVEY AHEAD · SOURCES AND CREDITS:
+DESCRIPTION
+
+------------------------------------------------------------------
+TOTAL SPOKEN WORDS: ~330 · speech time 184.9 s
+------------------------------------------------------------------

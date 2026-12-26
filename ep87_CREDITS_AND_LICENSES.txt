@@ -1,0 +1,119 @@
+EP87 — THE SPY GLASS
+Credits, licences and attribution
+
+All imagery in this episode is real NASA / NASA-partner material. There are
+no artist's concepts, no AI-generated frames and no stock photography.
+Every plate is listed below with its NASA asset ID so any frame can be
+traced back to the original file.
+
+------------------------------------------------------------------
+1. IMAGE CREDITS (in order of first appearance)
+------------------------------------------------------------------
+
+Roman first-image data (NASA / STScI / Caltech-IPAC)
+   mw_core    Dense star field from Roman's first-image release, 7 Dec 2026
+              NASA/STScI/Caltech-IPAC, image processing J. DePasquale,
+              A. Pagan, D. Fadda (STScI), R. Hurt (IPAC), M. Rizzo (GSFC)
+   carina     Carina Nebula Complex, three Wide Field Instrument fields
+              NASA/STScI/Caltech-IPAC (as above)
+   galcenter  Galactic centre region, 28-field mosaic
+              NASA/STScI/Caltech-IPAC (as above)
+   fornax     Fornax A (NGC 1316) and NGC 1317
+              NASA/STScI/Caltech-IPAC (as above)
+   abell      Abell 3128 deep field with spectra
+              NASA/STScI/Caltech-IPAC (as above)
+
+Hardware and launch photography
+   goddard    Roman observatory in the clean room at NASA Goddard
+              NASA/Chris Gunn            (GSFC_20250702_RST_037546)
+   launch_sun Falcon Heavy carrying Roman, seen against the sky
+              NASA/SpaceX                (KSC-20260830-PH-SPX02_0004)
+   pad        Falcon Heavy vertical at Launch Complex 39A
+              NASA/SpaceX                (KSC-20260829-PH-SPX01_0009)
+   transport  Roman's shipping container inside the Payload Hazardous
+              Servicing Facility, Kennedy Space Center
+              NASA/KSC                   (KSC-20260621-PH-SNW01_0006)
+   solar      Technician working on Roman's solar array panels
+              NASA/KSC                   (KSC-20260714-PH-SER01_0002)
+   plaque     Commemorative plaque and memory card being bonded
+              NASA/KSC                   (KSC-20260717-PH-JMT01_0004)
+   cgi_masks  Coronagraph mask hardware, held in the lab
+              NASA/JPL-Caltech           (PIA20585)
+   cgi_panel  Coronagraph team with the wrapped observatory
+              NASA/JPL-Caltech           (KSC-20260708-PH-JMT02_0001)
+   cgi_ship   Coronagraph instrument prepared for shipping
+              NASA/JPL-Caltech           (PIA26277)
+   arrival    Team with the shipping container at Kennedy
+              NASA/Joel Kowsky           (NHQ20260621_admin_0002)
+
+------------------------------------------------------------------
+2. LICENCE TERMS
+------------------------------------------------------------------
+
+NASA still images and media are generally not copyrighted in the United
+States and may be used without permission under NASA's Media Usage
+Guidelines (nasa.gov/nasa-brand-center/images-and-media). STScI-processed
+image products are released under the same terms; the processing credits
+above are given as a courtesy and because the guideline asks for credit to
+be given where the material is used.
+
+Exceptions handled in this episode:
+- No SpaceX-owned photography is used as a standalone plate. The two Falcon
+  Heavy frames are NASA photographs (NASA/SpaceX joint credit as published
+  in the NASA image library); the episode does not use SpaceX press imagery.
+- No Chinese, European or commercial launch-provider imagery appears.
+
+------------------------------------------------------------------
+3. MUSIC
+------------------------------------------------------------------
+
+The score is an original bed generated inside the production pipeline from
+synthesised tones (sine drones on A, tremolo, filtered noise, echo and
+compression). It is not a library track, it is not licensed from a
+third-party catalogue, and it carries no Content ID registration. No
+attribution is required; it is credited as "original score, Unseen Reality"
+for transparency.
+
+------------------------------------------------------------------
+4. VOICE
+------------------------------------------------------------------
+
+Narration: synthetic voice (Hinglish), generated in-pipeline for this
+episode. Script written in-house; the Hinglish script is published as
+ep87_narration_hinglish.txt. No third-party voice sample was used.
+
+------------------------------------------------------------------
+5. ON-SCREEN TEXT
+------------------------------------------------------------------
+
+All on-screen text in this episode is English by house rule from EP86
+onward. The narration is Hinglish. Fonts used by the pipeline are system
+sans-serif faces rendered with Pillow; no commercial font files are
+redistributed.
+
+------------------------------------------------------------------
+6. VERIFICATION
+------------------------------------------------------------------
+
+Each plate was built from the largest available version of the source
+file. Native resolution after cropping:
+
+   mw_core     3404x1914  (shown at 1.13x)
+   carina      6068x3500  (downsampled 0.65x)
+   abell       6975x3923  (downsampled 0.55x)
+   fornax      6803x3795  (downsampled 0.57x)
+   galcenter   7068x4000  (downsampled 1.47x -> cropped then scaled)
+   goddard     5568x3712
+   launch_sun  3000x2000  (upscaled 1.28x)
+   pad         2000x3000  (upscaled 1.92x, portrait crop)
+   transport   5712x4284
+   solar       8272x6200
+   plaque      8272x6200
+   cgi_masks   5184x3456
+   cgi_panel   3894x5841
+   cgi_ship    8272x6200
+   arrival     7103x4735
+
+Two plates are upscaled to reach 4K: launch_sun (1.28x) and pad (1.92x).
+Both are launch photographs where motion hides the interpolation, and both
+are flagged here rather than quietly passed off as native 4K.

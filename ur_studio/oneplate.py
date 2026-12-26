@@ -7,26 +7,26 @@ TW, TH = 3840, 2160
 
 # name: (file, crop box as fractions or None, brightness multiplier)
 SPEC = {
-    'selfie_cheyava': ('selfie_cheyava.jpg', None, 1.0),
-    'cheyava_ws':     ('cheyava_ws.jpg', None, 1.0),
-    'tubes33':        ('tubes33.jpg', None, 1.0),
-    'jezero_climb':   ('jezero_climb.jpg', None, 1.0),
-    'delta':          ('delta.jpg', (0.30, 0.0, 0.70, 1.0), 1.0),
-    'vanzyl':         ('vanzyl.jpg', (0.25, 0.0, 0.65, 1.0), 1.0),
-    'office':         ('office.jpg', None, 1.0),
-    'tubes_install':  ('tubes_install.jpg', None, 1.0),
-    'tube241':        ('tube241.jpg', None, 1.0),
-    'depot':          ('depot.jpg', None, 1.0),
-    'selfie_tubes':   ('selfie_tubes.jpg', None, 1.0),
-    'dustdevil':      ('dustdevil.jpg', None, 1.0),
-    'team':           ('team.jpg', None, 1.0),
-    'landing':        ('landing.jpg', None, 1.0),
-    'watson':         ('watson.jpg', None, 1.0),
+    'mw_core':    ('mw_core.png',            None, 1.0),
+    'carina':     ('01M912197P56F57W76FA1F75HH.jpg', (0.06, 0.26, 0.94, 0.76), 1.0),
+    'abell':      ('01M8YEM6DKGDVYNZAXYC0F3DBX.jpg', (0.05, 0.15, 0.95, 0.90), 1.0),
+    'fornax':     ('01M90ZZTSTZEH4SZN6SVCJZVN4.jpg', (0.05, 0.12, 0.95, 0.88), 1.0),
+    'galcenter':  ('01M91239P2E7R443PXVB8R7Y3H.jpg', (0.14, 0.0, 0.86, 1.0), 1.0),
+    'goddard':    ('goddard.jpg',            None, 1.0),
+    'launch_sun': ('launch_sun.jpg',         None, 1.0),
+    'pad':        ('pad.jpg',                None, 1.0),
+    'transport':  ('transport.jpg',          None, 1.0),
+    'solar':      ('solar.jpg',              None, 1.0),
+    'plaque':     ('plaque.jpg',             None, 1.0),
+    'cgi_masks':  ('cgi_masks.jpg',          None, 1.0),
+    'cgi_panel':  ('cgi_panel.jpg',          None, 1.0),
+    'arrival':    ('arrival.jpg',            None, 1.0),
+    'cgi_ship':   ('cgi_ship.jpg',           None, 1.0),
 }
 
 name = sys.argv[1]
 fn, box, gamma = SPEC[name]
-im = Image.open(f'/home/user/.cache/ep86/raw/{fn}')
+im = Image.open(f'/home/user/.cache/ep87/raw/{fn}')
 im.draft('RGB', (TW * 2, TH * 2))
 src = im.convert('RGB')
 if box:
@@ -41,6 +41,6 @@ l, t = (sw - TW) // 2, (sh - TH) // 2
 out = out.crop((l, t, l + TW, t + TH))
 out = out.filter(ImageFilter.UnsharpMask(radius=1.8 if sc > 1.0 else 1.4,
                                          percent=70 if sc > 1.0 else 45, threshold=3))
-os.makedirs('/home/user/.cache/ep86/plate', exist_ok=True)
-out.save(f'/home/user/.cache/ep86/plate/{name}.jpg', quality=93, subsampling=1)
+os.makedirs('/home/user/.cache/ep87/plate', exist_ok=True)
+out.save(f'/home/user/.cache/ep87/plate/{name}.jpg', quality=93, subsampling=1)
 print(f'{name}: {TW}x{TH} scale {sc:.2f}')

@@ -1,0 +1,114 @@
+EP87 — THE SPY GLASS
+Shorts / Reels / TikTok kit. English on-screen text, Hinglish voice.
+
+==================================================================
+OVERVIEW
+==================================================================
+Three vertical cuts, 1080x1920, each pulled from one chapter of the
+episode and re-timed with a 1.2 s lead and a 3 s outro so it loops.
+
+  short1  <- chapter S01 "The Gift"           duration 25.38 s
+  short2  <- chapter S04 "The Camera"         duration 24.07 s
+  short3  <- chapter S07 "Two Weeks Ago"      duration 27.70 s
+
+Posting order: Day 0 / Day 1 / Day 2, all at 19:30 IST, in that order.
+Reason: short1 sets up the story, short2 is the spec punch, short3 is the
+payoff with the new images. If short3 outperforms, repeat it on day 5.
+
+==================================================================
+SHORT 1 — "A spy agency gave NASA a telescope"
+==================================================================
+Files: ep87_short1.mp4
+
+Hook (first 2 s, on-screen): FREE. FROM A SPY AGENCY.
+Caption text (English, burned in):
+  A GIFT FROM A SPY AGENCY
+  THEY WERE BUILT FOR SOMETHING ELSE
+  NASA SAID YES
+  IT WAS NOT A TELESCOPE YET
+
+Platform copy:
+TikTok      In 2011 a spy agency offered NASA two free telescopes. Nobody
+            realised what it would become. 🔭
+Instagram   The mirror inside NASA's newest telescope came from a spy
+            satellite programme that was cancelled in 2005. Thread 👇
+YouTube     A US spy agency gave NASA two telescope assemblies for free.
+Shorts      This is what NASA built with them.
+
+Hashtags: #NASA #RomanSpaceTelescope #spy #space #astronomy
+#hindifacts #unseenreality #4k
+
+Thumbnail frame: the "A GIFT FROM A SPY AGENCY" card.
+
+==================================================================
+SHORT 2 — "The camera nobody could build in 1990"
+==================================================================
+Files: ep87_short2.mp4
+
+Hook (first 2 s, on-screen): 300 MEGAPIXELS. IN SPACE.
+Caption text (English, burned in):
+  18 DETECTORS. EACH ONE A 4K SENSOR
+  100 TIMES HUBBLE'S FIELD OF VIEW
+  AND SURVEYS A THOUSAND TIMES FASTER
+  TWO INSTRUMENTS, ONE TELESCOPE
+
+Platform copy:
+TikTok      Hubble's field of view, but 100 times wider and just as sharp.
+            One camera, 18 detectors. 📸
+Instagram   300 megapixels. Eighteen 4K sensors the size of a cracker.
+            This is what "wide field" actually means.
+YouTube      Roman's Wide Field Instrument: 300 MP, 18 detectors, 100x
+Shorts      Hubble's field of view.
+
+Hashtags: #NASA #camera #megapixels #spacetelescope #engineering
+#unseenreality #4k
+
+Thumbnail frame: the "300 MEGAPIXELS" stat card.
+
+==================================================================
+SHORT 3 — "The first pictures"
+==================================================================
+Files: ep87_short3.mp4
+
+Hook (first 2 s, on-screen): 7 DECEMBER 2026. SEVEN IMAGES.
+Caption text (English, burned in):
+  CARINA: 19,000 SQUARE LIGHT-YEARS
+  THE GALACTIC CORE: 300 MILLION STARS
+  LARGE MAGELLANIC CLOUD: 2.5 TERABYTES
+  FORNAX A AND NGC 1317
+  ABELL 3128: THE DEEP FIELD
+
+Platform copy:
+TikTok      NASA just released the first images from its newest telescope.
+            One of them is 10 billion pixels. 🌌
+Instagram   Seven images, one telescope, 300 million stars in a single
+            mosaic. Swipe for the numbers.
+YouTube     Roman's first seven images, explained in 30 seconds.
+Shorts      Roman's first images, in 30 seconds.
+
+Hashtags: #NASA #RomanSpaceTelescope #nebula #MilkyWay #firstimages
+#astronomy #unseenreality #4k
+
+Thumbnail frame: the Carina card.
+
+==================================================================
+TECHNICAL
+==================================================================
+Resolution   1080x1920, 30 fps
+Codec        H.264 High, CRF 28 (short mode), AAC 112 kbps 48 kHz
+Text safe   all captions inside the middle 70% so TikTok/Reels UI does not
+            cover them
+Loop        each short ends on the last caption card, music fades in the
+            final 0.6 s
+Captions    burned in English; upload .srt with the same lines for
+            accessibility and for search
+
+==================================================================
+CROSS-LINKING
+==================================================================
+- Every short description ends with "Full episode: The Spy Glass — link in
+  bio / pinned comment."
+- Pin the long-form link on each short within 10 minutes of posting.
+- Do not post the same short to both TikTok and Reels within the same hour;
+  stagger by 45 minutes so the algorithm does not treat it as a duplicate
+  upload from the same account pair.
