@@ -1,0 +1,141 @@
+UNSEEN REALITY — EPISODE 84
+FACT CHECK AND SOURCES
+Title: "Titan Par Helicopter" — NASA Dragonfly, the first rotorcraft on another world
+Checked: 2026-12-26 (all figures re-verified against the pages listed below)
+
+--------------------------------------------------------------------------------
+1. WHAT THE EPISODE CLAIMS (and where it comes from)
+--------------------------------------------------------------------------------
+CLAIM  Titan is Saturn's largest moon and is larger than the planet Mercury.
+       Titan radius 2,575 km vs Mercury 2,440 km.
+SOURCE  NASA Science, "Titan" — https://science.nasa.gov/saturn/moons/titan/
+
+CLAIM  Titan's atmosphere is ~95% nitrogen; surface pressure ~1.5 bar
+       (about 1.45x Earth).
+SOURCE  NASA Science, "Titan" (atmosphere: 95% N2, 5% methane; pressure 1.5 bar)
+
+CLAIM  Surface temperature about -179 °C (-290 °F).
+SOURCE  NASA/JPL Dragonfly mission pages; NASA fact sheet (Sep 2026);
+        Forbes, 18 Aug 2026 ("-290 °F")
+
+CLAIM  Water on Titan is rock-hard ice; the lakes, rivers and seas are liquid
+       methane and ethane; there are organic sand dunes.
+SOURCE  NASA Science, "Titan"; Cassini image captions PIA17655, PIA09102,
+        PIA22770 (images-api.nasa.gov)
+
+CLAIM  A subsurface liquid-water ocean is suspected beneath the ice shell.
+SOURCE  NASA Science, "Titan" (interior model: water ocean, possibly
+        ammonia-rich, below the ice shell)
+
+CLAIM  Huygens landed on 14 January 2005 after a descent of about
+       2 hours 27 minutes — the first landing in the outer solar system.
+SOURCE  ESA/NASA Huygens mission record; PIA08113 caption (images taken
+        14 Jan 2005 from 10 km altitude)
+
+CLAIM  A helicopter works on Titan because the air is ~4-4.5x denser than
+       Earth's and gravity is ~1/7 (14%) of Earth's, so hovering needs roughly
+       40x less power than on Earth.
+SOURCE  Penn State / NASA Langley rotor tests, reported Aug 2026
+        (spacedaily.com); NASA Dragonfly mission page
+
+CLAIM  Dragonfly has 8 rotors in 4 coaxial pairs, each rotor 1.35 m (53 in)
+       across; mass about 875 kg (NASA fact sheet: 2,100 lb / 953 kg);
+       dimensions 3.85 x 3.85 x 1.75 m.
+SOURCE  NASA Dragonfly mission page (https://science.nasa.gov/mission/dragonfly/);
+        Wikipedia "Dragonfly (Titan space probe)"; NASA fact sheet 09-2026
+
+CLAIM  Cruise speed about 10 m/s, ceiling about 4 km, flights of about
+       30 minutes covering roughly 8-10 km.
+SOURCE  Dragonfly mission overview (APL/NASA); Wikipedia summary of the
+        same figures
+
+CLAIM  Power: MMRTG — Pu-238 decay, ~110 W at launch, ~70-72 W at Titan,
+       ~2,000 W of heat, 8 GPHS modules, 768 thermocouples; a Li-ion battery
+       of about 134-147 Ah.
+SOURCE  NASA Dragonfly fact sheet (Sep 2026): 110 W / ~2,000 W thermal,
+        147 Ah; project reporting (thedefensenews.com, Mar 2026):
+        70-72 W at Titan, 8 GPHS; spacedaily Aug 2026: 134 Ah.
+        NOTE: the published sources differ between 134 and 147 Ah — the
+        episode says "about 134-147 Ah" rather than picking one figure.
+
+CLAIM  Launch window 5-25 July 2028 (NET July 2028) on a Falcon Heavy from
+       LC-39A, Kennedy Space Center; $256.6 M launch contract.
+SOURCE  NASA Science Dragonfly page ("launch no earlier than July 2028");
+        Wikipedia launch-window summary; NASA OIG report IG-25-011
+
+CLAIM  Cruise about 6.5 years with an Earth gravity assist; arrival in
+       late 2034 (project PI: December 2034); direct entry, no orbit.
+SOURCE  NASA Dragonfly page ("arrives in 2034"); OIG IG-25-011 (6.5-yr
+        cruise); spacedaily Aug 2026 (PI Elizabeth Turtle: Dec 2034,
+        direct entry)
+
+CLAIM  Entry, descent and landing: aeroshell, drogue and main parachute;
+       descent of roughly 90-120 minutes; the lander separates at about
+       900 m and lands autonomously on its rotors.
+SOURCE  OIG IG-25-011 (90-minute parachute descent); spacedaily Aug 2026
+        (backshell de-spin, lander separation ~900 m, autonomous landing);
+        thedefensenews Mar 2026 (~2 h descent)
+
+CLAIM  Surface mission 3.3 years, 20-30 landing sites, up to about 115 km
+       of total traverse; one flight per 1-2 Titan days (Tsol = 16 Earth days).
+SOURCE  NASA Dragonfly page (3.3 years, 20-30 sites, ~115 km, one flight
+        per 1-2 Tsols)
+
+CLAIM  Landing region: Ahmakiq Undae in Shangri-La (equatorial dune fields),
+       then east toward Selk crater, an impact crater where liquid water and
+       organics may once have mixed.
+SOURCE  Dragonfly mission overview / site-selection papers; Wikipedia
+        "Dragonfly (Titan space probe)"
+
+CLAIM  Communications: X-band, 100 W travelling-wave-tube amplifier,
+        Frontier radio, via the Deep Space Network.
+SOURCE  NASA Dragonfly page (X-band Frontier radio, DSN); APL mission
+        overview
+
+CLAIM  Cost: $3.35 B life-cycle baseline (2024), against the $850 M New
+       Frontiers cost cap; launch slipped from 2026-27 to July 2028.
+SOURCE  NASA OIG report IG-25-011 (Sep 2025)
+
+CLAIM  Hardware status 2026: critical design review passed April 2025;
+       heat-shield test at Sandia's Solar Tower 1 June 2026; 3.85 m fuselage
+       delivered 29 June 2026; MTE (multi-mission radioisotope thermoelectric
+       generator) integration began 1 July 2026.
+SOURCE  NASA Dragonfly blog (Apr 2025 CDR; 2026 integration entries);
+        Wikipedia summary; NASA images GSFC_20261020_DRAGONFLY_044216
+        (DRAMS mass-spectrometer work at Goddard, 20 Oct 2026)
+
+CLAIM  Principal investigator: Elizabeth "Zibi" Turtle (Johns Hopkins APL),
+       which manages the mission for NASA.
+SOURCE  NASA Dragonfly mission page
+
+CLAIM  Dragonfly is not a life-detection mission: it studies prebiotic
+       chemistry — the chemistry that precedes life.
+SOURCE  NASA Dragonfly mission overview (astrobiology objectives: habitability
+        and prebiotic chemistry, not biosignatures)
+
+--------------------------------------------------------------------------------
+2. THINGS WE DELIBERATELY DID NOT SAY
+--------------------------------------------------------------------------------
+- No claim that Dragonfly has already launched or flown on Titan.
+- No claim that Titan has life. The episode says explicitly that Dragonfly
+  looks for prebiotic chemistry, not life.
+- The MMRTG is not a nuclear reactor; it is a radioisotope power source
+  (decay heat, no fission). Said in VO as "nuclear battery".
+- The battery figure is given as a range (134-147 Ah) because public sources
+  disagree; we did not present a single number as certain.
+- The Falcon Heavy shown in the episode is the Psyche launch (13 Oct 2023),
+  and the caption says so. Dragonfly's own launch has not happened yet.
+- Artist's concepts were avoided; every visual is real mission imagery or a
+  real hardware photograph from 2025-2026.
+
+--------------------------------------------------------------------------------
+3. IMAGE CREDITS (also in the description and in CREDITS_AND_LICENSES)
+--------------------------------------------------------------------------------
+Cassini mosaics / radar maps: NASA/JPL-Caltech and partners (Univ. of Arizona,
+ASI, USGS, ASU, Space Science Institute) as credited per shot.
+Huygens descent mosaic: ESA/NASA/JPL/University of Arizona.
+Dragonfly hardware photographs: NASA/GSFC (Mike Guinto) and NASA/Johns
+Hopkins APL.
+Falcon Heavy launch photograph: NASA/Aubrey Gemignani.
+All imagery is public domain or NASA-released for public use; no third-party
+stock, no AI-generated photography, no ISRO or Chinese-agency imagery.

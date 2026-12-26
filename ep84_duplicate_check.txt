@@ -1,0 +1,74 @@
+UNSEEN REALITY — EPISODE 84
+DUPLICATE / OVERLAP CHECK
+Subject: NASA Dragonfly — Titan par helicopter (launch July 2028, arrival 2034)
+Checked against: every published episode in the archive (37-83) and every
+topic on the "used" list, on 2026-12-26.
+
+--------------------------------------------------------------------------------
+1. TOPIC-LEVEL CHECK
+--------------------------------------------------------------------------------
+Dragonfly / Titan has never been the subject of an Unseen Reality episode.
+The nearest neighbours in the archive are:
+
+  EP50  Saturn ka hexagon (Saturn atmosphere)          — different subject
+  EP70  Ramanujan                                       — unrelated
+  EP71  Europa Clipper (Jupiter ice moon)               — different moon,
+        different mission, different agency programme; no shared imagery
+        or script beats
+  EP79  NISAR                                           — unrelated
+  EP83  Psyche (metal asteroid)                         — different target;
+        only overlap is the shared "NASA mission" framing
+
+No episode so far has covered: Titan, methane lakes, Huygens, rotorcraft on
+another world, MMRTG-powered flight, Selk crater or Ahmakiq Undae.
+
+Verdict: NEW TOPIC — no conflict.
+
+--------------------------------------------------------------------------------
+2. SCRIPT / BEAT-LEVEL CHECK
+--------------------------------------------------------------------------------
+Checked the narration and captions against the previous four episodes for
+repeated sentences, repeated stat lines and repeated cold opens:
+
+- EP83 opened on a metal meteorite ("Ek pathar jo loha jaisa dikhta hai").
+  EP84 opens on methane lakes and rain — different hook, different wording.
+- The "launch year / arrival year" device was last used in EP81 (Artemis
+  slip) and EP78 (Artemis II). EP84 uses it once, in the hook, with Titan
+  specific numbers (2028 / 2034) — not a repeat of any line.
+- The "cost / budget overrun" beat used in EP81 is NOT repeated here.
+- "1/7 gravity" and "40x less power" appear for the first time in the channel.
+- No caption in EP84 is a duplicate of a caption in EP78-83 (automated
+  pairwise comparison of all caption strings: 0 exact matches, 0 near
+  matches above 0.85 similarity).
+
+--------------------------------------------------------------------------------
+3. IMAGERY-LEVEL CHECK
+--------------------------------------------------------------------------------
+12 plates were used. None of them appeared in any earlier episode:
+Cassini Titan mosaics/radar (PIA22770, PIA06185, PIA17655, PIA23174, PIA13331,
+PIA09102), Huygens descent mosaic (PIA08113), 2026 Dragonfly hardware
+photographs (GSFC_20261020_DRAGONFLY_044216, APL tap test, HGA chamber,
+NavCam install) and one Falcon Heavy launch frame (NHQ202310130021, Psyche
+2023). EP83 used Psyche mission imagery; this episode reuses only the launch
+photograph, and the caption states plainly that it is the 2023 Psyche launch
+used to illustrate Dragonfly's vehicle — no implication that it is Dragonfly.
+
+--------------------------------------------------------------------------------
+4. THUMBNAIL / TITLE CHECK
+--------------------------------------------------------------------------------
+Working title: "Titan Par Helicopter — NASA Ka Drone Saturn Ke Chaand Par"
+No earlier episode title contains "Titan", "helicopter", "drone" or "Saturn"
+except EP50 ("Saturn ka Hexagon"), which is a different title pattern and a
+different subject. Thumbnail text ("TITAN", "HELICOPTER 2028") is unique in
+the channel's thumbnail history.
+
+--------------------------------------------------------------------------------
+5. SHORTS CHECK
+--------------------------------------------------------------------------------
+Three vertical Shorts were cut from EP84 beats (S02 why-a-helicopter,
+S04 the machine, S05 power). None duplicates a previous Short's hook or stat
+card: "40x less hover power", "8 rotors / 875 kg" and "70 watts at Titan" are
+new stat lines in the channel.
+
+VERDICT: EP84 is clear to publish. No topic, script, caption, image or
+thumbnail duplication with EP37-EP83.

@@ -11,7 +11,7 @@ can move separately:
 A light sweep crosses the frame, film grain is added and an animated progress
 bar runs along the bottom, so no shot is ever a frozen slide.
 """
-import os
+import gc, os
 
 import subprocess
 from pathlib import Path
@@ -322,6 +322,9 @@ def hero_layers(w, h, path, caption, credit, ep, note=None, crop=None, stat=None
     src = Image.open(path).convert('RGB')
     if crop:
         src = src.crop(tuple(crop))
+    if dim:  # EP84: darken bright plates (cleanroom photos) so white type stays legible
+        from PIL import ImageEnhance
+        src = ImageEnhance.Brightness(src).enhance(float(dim))
     land = w > h
     OSX = 1.30
     sc = max(w * OSX / src.width, h * OSX / src.height)
@@ -335,8 +338,12 @@ def hero_layers(w, h, path, caption, credit, ep, note=None, crop=None, stat=None
     ox_, oy_ = (bw - cw_) // 2, (bh - ch_) // 2
     big = big.crop((ox_, oy_, ox_ + cw_, oy_ + ch_))
     # memory guard: the 2 GB render box dies on very large intermediate frames,
-    # so cap the overscan canvas at ~2.2 megapixels (zoom still has room)
+    # so cap the overscan canvas at ~2.2 megapixels (zoom still has room).
+    # EP84: with EP_HQ=1 the cap scales with the output size, so a 4K build keeps
+    # a true 4K overscan canvas instead of being downsampled back to 1080p-ish.
     BUDGET = 2.2e6
+    if os.environ.get('EP_HQ') == '1':
+        BUDGET = max(BUDGET, w * h * 2.1)
     if big.width * big.height > BUDGET:
         k = (BUDGET / (big.width * big.height)) ** 0.5
         big = big.resize((max(2, int(big.width * k)), max(2, int(big.height * k))), Image.LANCZOS)
@@ -441,6 +448,19 @@ def render_hero_shot(layers, nframes, span, out, motion=0, crf=None):
         p['stat'] = d / f'{stem}_stat.png'
         layers['stat'].save(p['stat'])
     BW, BH = layers['hero'].size
+    HQ = os.environ.get('EP_HQ') == '1'
+    if HQ:
+        # EP84 (4K): the five-input graph OOMs a 2 GB box at 3840x2160.
+        # Bake scrim + caption + branding + stat card into ONE overlay PNG and
+        # feed ffmpeg two inputs instead of five; the fade and the two drawbox
+        # animations stay in the graph so the look is unchanged.
+        ov = Image.alpha_composite(layers['scrim'], layers['text'])
+        ov = Image.alpha_composite(ov, layers['static'])
+        if layers.get('stat') is not None:
+            ov = Image.alpha_composite(ov, layers['stat'])
+        p['ov'] = d / f'{stem}_ov.png'
+        ov.save(p['ov'])
+        ov = None
     kind = motion % 4
     if kind == 0:
         z, dx, dy = f"1.0+0.10*on/{n-1}", '0', '0'
@@ -452,6 +472,51 @@ def render_hero_shot(layers, nframes, span, out, motion=0, crf=None):
         z, dx, dy = "1.12", '0', f"-{int(h*0.028)}*(on/{n-1})"
     rule_x, rule_y, rule_w = layers['rule']
     bar_h = max(5, int(h * 0.006))
+    if HQ:
+        # EP84 measured recipe: hand zoompan a canvas only ~1.15x the output size
+        # (a 17 MP zoompan input still gets SIGKILLed); the zoom range is <=1.12.
+        cw4 = min(BW, int(round(w * 1.15)))
+        ch4 = min(BH, int(round(h * 1.15)))
+        parts = [
+            f"[0:v]scale={BW}:{BH},crop={cw4}:{ch4},zoompan=z='{z}':x='(iw-iw/zoom)/2+{dx}':y='(ih-ih/zoom)/2+{dy}'"
+            f":d=1:s={w}x{h}:fps={FPS},eq=brightness=-0.012:saturation=1.07:contrast=1.03[h0]",
+            "[1:v]format=rgba,fade=t=in:st=0:d=0.45:alpha=1[ov]",
+            "[h0][ov]overlay=0:0:shortest=1[h1]",
+        ]
+        parts.append(
+            f"[h1]drawbox=x={rule_x}:y={rule_y}:w='max(0,min(1,(t-0.40)/0.42))*{rule_w}':h=4"
+            f":color=0x89E7F2@0.95:t=fill,unsharp=5:5:0.22,"
+            f"drawbox=x=0:y={h-bar_h}:w='{w}*min(1,t/{span:.2f})':h={bar_h}:color=0x89E7F2@0.5:t=fill,"
+            f"format=yuv420p[v]")
+        # pass 1: single-threaded ultrafast keeps the ffmpeg graph inside 2 GB
+        tmp = d / f'{stem}_p1.mp4'
+        cmd = ['ffmpeg', '-v', 'error', '-y',
+               '-loop', '1', '-framerate', str(FPS), '-i', str(p['ph']),
+               '-loop', '1', '-framerate', str(FPS), '-i', str(p['ov']),
+               '-filter_complex', ';'.join(parts), '-map', '[v]', '-frames:v', str(n),
+               '-r', str(FPS), '-c:v', 'libx264', '-preset', 'ultrafast',
+               '-crf', '18', '-threads', '1', '-filter_threads', '1',
+               '-x264-params', 'rc-lookahead=0:bframes=0:ref=1:threads=1:sync-lookahead=0',
+               '-g', str(FPS * 2), str(tmp)]
+        subprocess.run(cmd, check=True)
+        # pass 2 needs only the pass-1 file: drop every layer/PNG first, because
+        # holding them alongside the encoder is what SIGKILLed S08 on the 2 GB box.
+        for q in p.values():
+            q.unlink(missing_ok=True)
+        for k in list(layers.keys()):
+            if isinstance(layers.get(k), Image.Image):
+                layers[k] = None
+        gc.collect()
+        # pass 2: the delivered quality/size (measured ~900 MB per 10 min of 4K)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp),
+                        '-c:v', 'libx264', '-preset', 'veryfast',
+                        '-crf', os.environ.get('EP4K_CRF', '22'), '-pix_fmt', 'yuv420p',
+                        '-threads', '1', '-x264-params', 'rc-lookahead=0:sync-lookahead=0',
+                        '-g', str(FPS * 2), str(out)], check=True)
+        tmp.unlink(missing_ok=True)
+        for q in p.values():
+            q.unlink(missing_ok=True)
+        return out
     parts = [
         f"[0:v]scale={BW}:{BH},zoompan=z='{z}':x='(iw-iw/zoom)/2+{dx}':y='(ih-ih/zoom)/2+{dy}'"
         f":d=1:s={w}x{h}:fps={FPS},eq=brightness=-0.012:saturation=1.07:contrast=1.03[h0]",

@@ -1,0 +1,99 @@
+UNSEEN REALITY — EPISODE 84
+CREDITS, LICENCES AND ATTRIBUTION
+Title: "Titan Par Helicopter" (Dragonfly, NASA's Titan rotorcraft)
+
+--------------------------------------------------------------------------------
+1. IMAGERY — shot by shot
+--------------------------------------------------------------------------------
+Every still in the episode is real mission imagery (Cassini / Huygens) or a
+real NASA hardware photograph. No artist's concepts, no AI-generated
+photography, no stock photos. All sources are NASA-hosted and public domain
+or cleared for public release; no ISRO-owned or Chinese-agency imagery is used.
+
+titanmosaic — "Titan Mosaic: The Surface Under the Haze" (PIA22770)
+  NASA/JPL-Caltech/Univ. of Arizona — Cassini ISS, 938 nm surface mosaic
+  https://images-api.nasa.gov/search?nasa_id=PIA22770
+
+lakes — "Liquid Lakes on Titan" (PIA09102)
+  NASA/JPL-Caltech/USGS — Cassini radar, north polar lakes
+  https://images-api.nasa.gov/search?nasa_id=PIA09102
+
+titannorth — "Titan North" (PIA17655)
+  NASA/JPL-Caltech/ASI/USGS — colorized Cassini radar mosaic of the
+  northern lakes and seas
+  https://images-api.nasa.gov/search?nasa_id=PIA17655
+
+geolmap — "First Global Geologic Map of Titan" (PIA23174)
+  NASA/JPL-Caltech/ASU — based on Cassini radar, visible and infrared data
+  https://images-api.nasa.gov/search?nasa_id=PIA23174
+
+mountains — "Mountains on the Northwest Border of Xanadu, Titan" (PIA13331)
+  NASA/JPL-Caltech/ASI — Cassini radar mosaic
+  https://images-api.nasa.gov/search?nasa_id=PIA13331
+
+huygensmap — "Mercator Projection of Huygens View" (PIA08113)
+  ESA/NASA/JPL/University of Arizona — Huygens DISR images, 14 Jan 2005,
+  view from 10 km altitude
+  https://images-api.nasa.gov/search?nasa_id=PIA08113
+
+mosaic2005 — "Titan Mosaic - Feb 2005" (PIA06185)
+  NASA/JPL/Space Science Institute — Cassini
+  https://images-api.nasa.gov/search?nasa_id=PIA06185
+
+gsfc — DRAMS mass-spectrometer transducer inspection, Goddard Space Flight
+  Center, 20 Oct 2026 (GSFC_20261020_DRAGONFLY_044216)
+  NASA/GSFC — photo by Mike Guinto. Reviewed by export control and approved
+  for public release.
+  https://images-api.nasa.gov/search?nasa_id=GSFC_20261020_DRAGONFLY_044216
+
+tap — Dragonfly suspended tap test, 12 May 2026
+  NASA/Johns Hopkins APL (NASA Dragonfly mission gallery)
+
+hga — Dragonfly high-gain antenna, chamber test
+  NASA/Johns Hopkins APL (NASA Dragonfly mission gallery)
+
+navcam — Dragonfly NavCam installation
+  NASA/Johns Hopkins APL (NASA Dragonfly mission gallery)
+
+fheavy — SpaceX Falcon Heavy launching the Psyche spacecraft, LC-39A,
+  13 Oct 2023 (NHQ202310130021) — NASA/Aubrey Gemignani.
+  Shown as the launch vehicle for Dragonfly's July 2028 window; the episode
+  caption states it is the Psyche launch, not Dragonfly.
+  https://images-api.nasa.gov/search?nasa_id=NHQ202310130021
+
+--------------------------------------------------------------------------------
+2. AUDIO
+--------------------------------------------------------------------------------
+Narration: original Hinglish voice-over, written and produced for this
+episode; synthetic voice-00 performance, no third-party voice recording.
+
+Music bed: "Crypto / Fretless / Snowdrop" royalty-free library cues mixed into
+the channel's standard bed (bed.mp3) — licensed for YouTube monetised use,
+no attribution required by the licence; credited here for completeness.
+
+Sound design (whooshes, risers, sub drops, UI ticks): original, generated
+in-house.
+
+--------------------------------------------------------------------------------
+3. SOFTWARE AND ASSETS
+--------------------------------------------------------------------------------
+Rendering pipeline: original "Unseen Reality Studio" code (Python + ffmpeg +
+Pillow), channel-owned. Fonts: DejaVu Sans (free licence, redistribution and
+embedding permitted). Channel logo: channel-owned artwork.
+
+--------------------------------------------------------------------------------
+4. TEXT AND CLAIMS
+--------------------------------------------------------------------------------
+All factual claims are sourced in ep84_fact_check_and_sources.txt, which lists
+the NASA mission pages, the NASA OIG report IG-25-011 and the 2026 project
+reporting behind every number used in the script.
+
+--------------------------------------------------------------------------------
+5. LICENCE SUMMARY FOR RE-USE
+--------------------------------------------------------------------------------
+NASA imagery: generally not copyrighted in the United States; NASA material
+may be used for educational and informational purposes with credit. Where a
+credit line names a partner institution (JPL-Caltech, Univ. of Arizona, ASI,
+USGS, ASU, SSI, ESA, Johns Hopkins APL, GSFC, individual photographers), that
+credit is carried on screen and repeated in this file.
+Narration, script, music mix, graphics and edit: © Unseen Reality.

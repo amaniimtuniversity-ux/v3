@@ -4,7 +4,7 @@ Reusable for every episode: pass a spec dict (see ep37_spec.json) and get a
 1080p master plus 1080x1920 Shorts, all with the channel logo animating at the
 opening and closing, English on-screen text and external narration audio.
 """
-import json, math, random, subprocess, sys
+import json, math, os, random, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
@@ -395,11 +395,15 @@ def outro_frames(w, h, ep, cta, sub, n_frames, brand='UNSEEN REALITY'):
 
 
 def frames_to_video(frames, out, w, h, crf='20'):
+    # EP84 (4K): 'medium' at 3840x2160 OOMs the 2 GB render box; EP_HQ=1 switches
+    # to a single-threaded veryfast encode, which measured ~0.1 s/frame here.
+    hq = os.environ.get('EP_HQ') == '1'
     proc = subprocess.Popen(
         ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
          '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-',
-         '-c:v', 'libx264', '-preset', 'medium', '-crf', crf, '-pix_fmt', 'yuv420p',
-         '-threads', '2', '-g', str(FPS * 2), str(out)], stdin=subprocess.PIPE)
+         '-c:v', 'libx264', '-preset', 'veryfast' if hq else 'medium',
+         '-crf', crf if not hq else '20', '-pix_fmt', 'yuv420p',
+         '-threads', '1' if hq else '2', '-g', str(FPS * 2), str(out)], stdin=subprocess.PIPE)
     for f in frames:
         proc.stdin.write(f.tobytes())
     proc.stdin.close()

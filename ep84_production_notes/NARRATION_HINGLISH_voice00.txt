@@ -1,0 +1,133 @@
+UNSEEN REALITY — EPISODE 84
+NARRATION — HINGLISH, voice-00
+Title: "Titan Par Helicopter" (English: "A Helicopter on Titan")
+Hook: Saturn ke chaand Titan par paani nahi, methane ki barish hoti hai. NASA
+      wahan ek helicopter bhej raha hai — launch 2028, pahunch 2034.
+Rule: 10 spoken beats. Shorts use S02 (kyun helicopter), S04 (machine),
+      S05 (power).
+
+====================================================================
+S00 — HOOK (target 22 s)
+====================================================================
+Saturn ke ek chaand par paani ki nahi, methane ki barish hoti hai. Jheelon
+mein methane bhara hai, aur hawa mein dhundh itni ki suraj dikhta hi nahi.
+
+Us chaand ka naam Titan hai. Aur uski zameen par jaane ke liye NASA ek
+helicopter bhej raha hai: launch do hazaar atthais, pahunch do hazaar
+chauntis.
+
+====================================================================
+S01 — TITAN KYA HAI (target 28 s)
+====================================================================
+Titan Saturn ka sabse bada chaand hai — Mercury grah se bhi bada.
+
+Iska atmosphere paanch navbe percent nitrogen hai, aur surface par pressure
+dharti se dedh guna zyada. Tapmaan: minus ek sau unhattar degree Celsius.
+
+Yahan paani barf jaisa pathar hai, aur methane-ethane ki nadiyan, jheelon
+aur samundar hain. Hawa mein organic dhool ke teele hain.
+
+Aur barf ki gehrai mein ek paani ka samundar hone ka shak hai.
+
+====================================================================
+S02 — SHORT 1: KYUN HELICOPTER (target 30 s)  [SHORT-SAFE]
+====================================================================
+Sawaal yeh hai: Titan par gaadi kyun nahi, helicopter kyun?
+
+Do wajahein. Pehli: Titan ki hawa dharti se takreeban chaar guna ghani hai —
+matlab rotor ko dhakalne ke liye zyada hawa milti hai. Doosri: wahan ki
+gravity dharti ka sirf saatva hissa hai.
+
+Dono milkar: hover karne ke liye takreeban chalees guna kam power chahiye.
+
+Isliye Dragonfly ek jagah baith kar intezaar nahi karega. Woh udega — bees se
+tees alag sites par, har baar naya sample lene.
+
+====================================================================
+S03 — TITAN PAR UTARNE KI PEHLI KOSHISH (target 26 s)
+====================================================================
+Yeh pehli baar nahi hai ki hum Titan par kuch bhej rahe hain.
+
+Chaudah January, do hazaar paanch: ESA ka Huygens probe Titan ki hawa mein
+utra. Do ghante sattais minute ki descent, parachute ke saath — aur phir
+outer solar system ki pehli landing.
+
+Usne orange dhundh ke neeche barf ke gol pathar ki tasveer bheji. Do hazaar
+pandrah minute baad signal band. Titan ne apna pehla mehmaan vida kar diya.
+
+====================================================================
+S04 — SHORT 2: MACHINE (target 30 s)  [SHORT-SAFE]
+====================================================================
+Ab machine ko dekhiye: Dragonfly.
+
+Aath rotors, chaar coaxial jode mein — har rotor ek point teen paanch meter
+ka. Wazan: takreeban aath sau pachahtar kilo. Chaurai: teen point aath
+paanch meter. Gaadi jitna bada.
+
+Speed: das meter per second. Upar: chaar kilometer tak. Ek flight: takreeban
+tees minute, aur aath kilometer tak door.
+
+Ek rotor ya motor chala jaye, to bhi ud sakega — redundancy ke liye.
+
+====================================================================
+S05 — SHORT 3: POWER (target 30 s)  [SHORT-SAFE]
+====================================================================
+Aur yeh sab — bijli se.
+
+Titan par dhoop itni kam hai ki solar panel bekaar hai. Isliye Dragonfly ke
+paas ek nuclear battery hai: MMRTG.
+
+Plutonium-238 ke decay se garmi, aur garmi se bijli. Launch par takreeban
+ek sau das watt, Titan par pahunchne tak sirf sattar watt.
+
+Do hazaar watt garmi bhi milti hai — jo electronics ko minus ek sau unhattar
+degree mein zinda rakhti hai. Battery: takreeban ek sau paintis ampere-hour.
+
+====================================================================
+S06 — SAFAR (target 28 s)
+====================================================================
+Launch: paanch se pachees July, do hazaar atthais. Falcon Heavy, Kennedy
+Space Center se.
+
+Raaste mein ek Earth gravity assist, aur takreeban chhe point paanch saal ka
+safar. Arrival: December do hazaar chauntis.
+
+Phir entry — Titan ka atmosphere itna gehra hai ki descent takreeban do
+ghante lega, parachute par. Nau sau meter upar lander alag hoga, aur apne
+rotors par neeche utrega.
+
+====================================================================
+S07 — ZAMEEN PAR TEEN SAAL (target 26 s)
+====================================================================
+Zameen par mission chalega teen point teen saal.
+
+Is dauran Dragonfly bees se tees sites par utrega, aur takreeban ek sau
+pandrah kilometer ka safar karega.
+
+Yaad rakhiye: Titan ka ek din — ek Tsol — dharti ke solah din ke barabar hai.
+Isliye flights ke beech ek-do Titan din ka waqt milta hai: battery charge
+karne ke liye, data bhejne ke liye, aur agla raasta sochne ke liye.
+
+====================================================================
+S08 — KAHAN UTREGA (target 26 s)
+====================================================================
+Pehli landing: Ahmakiq Undae — Shangri-La ke teelon ka ilaka, jahan organic
+dhool jami hai.
+
+Phir woh Selk crater ki taraf badhega. Selk ek impact crater hai, jahan
+shayad kabhi liquid paani aur organic cheezein mili hongi — theek wahi
+rasayan jo dharti par zindagi se pehle chali thi.
+
+Yeh raasta helicopter se hi mumkin hai.
+
+====================================================================
+S09 — OUTRO (target 24 s)
+====================================================================
+Ek baat saaf kar dein: Dragonfly zindagi nahi dhoondh raha. Woh us rasayan ko
+dhoondh raha hai jo zindagi se pehle aata hai.
+
+Titan dharti ka ek purana, thanda, orange version hai. Aur do hazaar chauntis
+mein wahan pehli baar ek helicopter udega.
+
+Aap kya jaanna chahenge? Comments mein likhiye. Sources aur image credits
+description mein.

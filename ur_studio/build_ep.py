@@ -87,7 +87,8 @@ def chapter_clip(spec, ch, span, w, h, out, crf):
 
 
 def build(spec, vertical=False):
-    w, h = (1080, 1920) if vertical else (1920, 1080)
+    w, h = ((1080, 1920) if vertical
+            else (int(os.environ.get('EP_W', '1920')), int(os.environ.get('EP_H', '1080'))))
     tag = 'short' if vertical else 'master'
     crf = os.environ.get('SHORT_CRF', '28') if vertical else os.environ.get('MASTER_CRF', '27')
     segdir = Path(spec['workdir']) / f'seg_{tag}'

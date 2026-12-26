@@ -1,0 +1,124 @@
+UNSEEN REALITY — EPISODE 84 — YOUTUBE UPLOAD KIT
+File: ep84_titan_par_helicopter.mp4  (3840x2160, 30 fps, H.264 + AAC)
+Title: Titan Par Helicopter — NASA Ka Drone Saturn Ke Chaand Par (Dragonfly)
+
+--------------------------------------------------------------------------------
+TITLE OPTIONS (pick one; A is the upload title)
+--------------------------------------------------------------------------------
+A) Titan Par Helicopter — NASA Ka Drone Saturn Ke Chaand Par | Dragonfly 2028
+B) Titan Par Udega Ek Drone — Jahan Methane Ki Barish Hoti Hai | Dragonfly
+C) Saturn Ka Chaand Titan: Wahan Ek Helicopter Kyun Bhej Rahe Hain?
+
+--------------------------------------------------------------------------------
+DESCRIPTION (copy-paste)
+--------------------------------------------------------------------------------
+Saturn ke chaand Titan par paani ki nahi, methane ki barish hoti hai. Jheelon
+mein methane bhara hai, hawa mein dhundh itni ki suraj dikhta hi nahi. NASA
+wahan ek helicopter bhej raha hai — Dragonfly. Launch July 2028, landing 2034.
+
+Is episode mein: Titan kaisa hai, wahan helicopter kyun kaam karega (aur gaadi
+kyun nahi), 2005 mein Huygens ne kya dekha, Dragonfly ka hardware, uska
+plutonium-powered MMRTG, 6.5 saal ka safar, aur 2034 mein Ahmakiq Undae se
+Selk crater tak ka plan.
+
+CHAPTERS:
+00:00 Opening
+00:11 Ek Chaand, Methane Ki Barish
+00:36 Titan Kya Hai
+01:09 Titan Ki Zameen
+02:15 Gaadi Kyun Nahi, Helicopter Kyun
+02:50 Huygens: Pehla Mehmaan
+03:19 Neeli Jheelein, Barfeele Pathar
+04:25 Machine: Dragonfly
+04:58 Bijli: Plutonium Ki Garmi
+05:32 Hardware, Haath Mein
+06:38 2028 Se 2034 Tak Ka Safar
+07:08 Teen Saal Titan Par
+07:39 Kahan Utregi
+08:05 Zindagi Nahi, Uska Rasayan
+08:31 Aage Kya
+09:36 Closing
+
+Sources, image credits aur music attribution neeche.
+
+SOURCES (primary):
+NASA Science — Dragonfly mission page (launch NET July 2028, arrival 2034,
+3.3-year surface mission, 20-30 sites, ~115 km)
+NASA OIG report IG-25-011 (Sep 2025) — $3.35B life-cycle cost, $850M New
+Frontiers cap, 6.5-year cruise, 90-minute parachute descent, top project risks
+NASA Dragonfly fact sheet (Sep 2026) — 2,100 lb, 147 Ah battery, 110 W MMRTG,
+~2,000 W thermal
+NASA/JPL — Cassini and Huygens image captions (PIA22770, PIA06185, PIA17655,
+PIA23174, PIA13331, PIA09102, PIA08113)
+NASA/GSFC — Dragonfly DRAMS hardware photograph, 20 Oct 2026 (Mike Guinto)
+NASA/Johns Hopkins APL — Dragonfly structure, antenna and NavCam photographs
+NASA/Aubrey Gemignani — Falcon Heavy launch (Psyche, 13 Oct 2023)
+
+IMAGE CREDITS:
+Cassini mosaics — NASA/JPL-Caltech (Univ. of Arizona, ASI, USGS, ASU, Space
+Science Institute, per shot caption)
+Huygens descent mosaic — ESA/NASA/JPL/University of Arizona
+Dragonfly hardware — NASA/GSFC (Mike Guinto), NASA/Johns Hopkins APL
+Falcon Heavy launch — NASA/Aubrey Gemignani (Psyche launch, 2023 — shown as
+Dragonfly's launch vehicle, not as a Dragonfly flight)
+No artist's concepts, no AI-generated photography, no stock imagery.
+
+MUSIC: Unseen Reality channel bed (royalty-free library cues, licensed for
+monetised YouTube use).
+
+Narration: Hinglish. All figures sourced; nothing here is speculation except
+where the script explicitly says "shak hai" / "shayad".
+
+--------------------------------------------------------------------------------
+TAGS (paste into the tags field, comma separated)
+--------------------------------------------------------------------------------
+nasa dragonfly, titan, saturn ka chaand, dragonfly mission, titan helicopter,
+nasa helicopter titan, methane lakes titan, huygens probe, cassini, mmrtg,
+plutonium 238, selk crater, ahmakiq undae, falcon heavy 2028, space in hindi,
+nasa in hindi, unseen reality, sci-tech hindi, 4k space documentary
+
+--------------------------------------------------------------------------------
+UPLOAD SETTINGS
+--------------------------------------------------------------------------------
+Category: Science & Technology
+Language: Hindi (audio: Hindi/Hinglish) · Captions: upload ep84 narration as
+  the Hindi track; English auto-caption review recommended before publishing
+Visibility: Public, scheduled 19:30 IST
+Audience: not made for kids
+Comments: on, hold potentially inappropriate for review
+End screen: subscribe + "EP83 Psyche" + "EP82 planetary defence"
+Cards: 04:00 subscribe, 08:30 EP83 Psyche
+Playlist: "NASA missions explained (Hinglish)"
+Monetisation: on (no third-party claims — all imagery NASA/public domain,
+  music licensed, voice original)
+Shorts: link ep84_short1/2/3 as related videos after 24 h
+Quality note: upload the 4K file as-is; YouTube will offer 2160p. Do not
+  re-encode, do not upload the 1080p version as the primary file.
+
+--------------------------------------------------------------------------------
+PINNED COMMENT
+--------------------------------------------------------------------------------
+Correction/context thread:
+1) MMRTG reactor nahi hai — plutonium-238 ka decay heat, koi fission nahi.
+   Isliye ~70 W bijli aur ~2,000 W garmi milti hai.
+2) Battery figure public sources mein 134 Ah aur 147 Ah dono milta hai —
+   episode mein range bola gaya hai.
+3) Falcon Heavy ki jo tasveer dikhi woh 2023 ki Psyche launch hai. Dragonfly
+   usi rocket se July 2028 mein jayega.
+4) Landing site: Ahmakiq Undae (Shangri-La dunes), phir Selk crater.
+
+--------------------------------------------------------------------------------
+THUMBNAIL
+--------------------------------------------------------------------------------
+File: ep84_thumbnail.jpg  (3840x2160 — YouTube will downscale)
+Text on image: "TITAN PAR HELICOPTER" + "2028 LAUNCH · 2034 LANDING"
+Inset: NASA Dragonfly structure photo, labelled "NASA DRAGONFLY · 8 ROTORS ·
+875 KG". Kicker: "NASA DRAGONFLY · EPISODE 84".
+
+--------------------------------------------------------------------------------
+FIRST 24 HOURS
+--------------------------------------------------------------------------------
+- Reply to the first 20 comments within 2 hours; ask "kaunsa beat sabse useful
+  laga?" to feed the next episode.
+- Pin the correction thread above.
+- Post Short 1 at 19:30 the next day with the master linked.

@@ -1,0 +1,73 @@
+UNSEEN REALITY — EPISODE 84 — SHORTS / REELS KIT
+Source: EP84 "Titan Par Helicopter" (Dragonfly)
+Format: 1080x1920 vertical, H.264 + AAC, ~16:9 crop re-framed for hands
+
+--------------------------------------------------------------------------------
+SHORT 1 — ep84_short1.mp4   34.20 s   (from beat S02: gaadi kyun nahi, helicopter kyun)
+--------------------------------------------------------------------------------
+HOOK (first 2 s, already in the audio):
+  "Sawaal yeh hai: Titan par gaadi kyun nahi, helicopter kyun?"
+
+ON-SCREEN TITLE CARD (add in the editor):
+  TITAN PAR GAADI KYUN NAHI?
+  (small) Dragonfly, 2028
+
+CAPTION (YouTube Shorts / Reels / TikTok):
+  Titan par gaadi kyun nahi? Kyunki wahan hawa dharti se 4 guna ghani hai aur
+  gravity sirf 1/7. Hover ke liye ~40x kam power chahiye. Isliye NASA helicopter
+  bhej raha hai. #shorts #nasa #titan #dragonfly #space #scienceinhindi
+
+HASHTAGS: #shorts #nasa #titan #dragonfly #saturn #space #hindiscience
+THUMBNAIL FRAME: the "~40x less hover power" stat card
+PINNED COMMENT:
+  Full episode: Titan Par Helicopter — Dragonfly ka poora plan, 2028 launch se
+  2034 landing tak. Link channel par.
+
+--------------------------------------------------------------------------------
+SHORT 2 — ep84_short2.mp4   33.00 s   (from beat S04: the machine)
+--------------------------------------------------------------------------------
+ON-SCREEN TITLE CARD:
+  8 ROTORS. 875 KG. EK DRONE.
+
+CAPTION:
+  8 rotors, 4 coaxial pairs, har rotor 1.35 m. Wazan 875 kg — gaadi jitna bada.
+  Upar 4 km tak, speed 10 m/s, ek flight 30 minute. #shorts #nasa #dragonfly
+  #titan #engineering
+
+HASHTAGS: #shorts #nasa #dragonfly #titan #rotorcraft #engineering #hindiscience
+THUMBNAIL FRAME: the "8 rotors" stat card
+PINNED COMMENT:
+  Coaxial pair = do rotor ulte ghoomte hain, isliye tail rotor ki zaroorat nahi.
+
+--------------------------------------------------------------------------------
+SHORT 3 — ep84_short3.mp4   33.20 s   (from beat S05: power)
+--------------------------------------------------------------------------------
+ON-SCREEN TITLE CARD:
+  TITAN PAR BIJLI KAHAN SE?
+
+CAPTION:
+  Titan par dhoop ~1% — solar panel bekaar. Isliye MMRTG: plutonium-238 ka
+  decay se 110 W launch par, ~70 W Titan par, aur 2,000 W garmi jo electronics
+  ko -179 °C mein zinda rakhti hai. #shorts #nasa #titan #nuclear #dragonfly
+
+HASHTAGS: #shorts #nasa #titan #mmrtg #nuclear #dragonfly #hindiscience
+THUMBNAIL FRAME: the "110 W -> 70 W" stat card
+PINNED COMMENT:
+  MMRTG reactor nahi hai — koi fission nahi, sirf decay heat. Isliye ise
+  "nuclear battery" kehte hain.
+
+--------------------------------------------------------------------------------
+POSTING ORDER AND TIMING (IST)
+--------------------------------------------------------------------------------
+Day 0, 19:30  Short 1 (kyun helicopter) — strongest hook, widest appeal
+Day 1, 19:30  Short 3 (power) — best comment bait ("reactor hai kya?")
+Day 2, 19:30  Short 2 (machine) — hardware nerds, highest save rate
+Keep the master episode pinned in the channel's featured section for 3 days.
+
+--------------------------------------------------------------------------------
+TECH SPECS (all three files)
+--------------------------------------------------------------------------------
+1080x1920 · 30 fps · H.264 High · AAC 112 kbps 48 kHz stereo
+Loudness: mixed to the channel standard (about -16 LUFS integrated, -2 dBTP)
+Safe margins: captions sit inside the middle 80% (no overlap with UI chrome)
+No external music (the channel bed is already in the mix; no copyright risk)
