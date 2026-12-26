@@ -93,4 +93,17 @@ Several plates are wide Martian terrain, so a third of the shots read as
 spec-level crops per shot (zoom into hardware, drill holes, textures) and prefer
 sources with mixed subjects.
 
-@@VERIFY@@
+## Publish verification (checked after upload)
+
+| Asset | HTTP | Bytes |
+|---|---|---|
+| ep86_the_rock_mars_kept.mp4 | 206 | 1,933,740,136 |
+| ep86_short1.mp4 | 206 | 16,786,365 |
+| ep86_short2.mp4 | 206 | 9,982,573 |
+| ep86_short3.mp4 | 206 | 11,200,735 |
+| ep86_thumbnail.jpg | 206 | 2,171,734 |
+| ep86_RELEASE_NOTES.md | 206 | 4,229 |
+
+Range request `-r 0-1023` returned 206 on all six assets, and the release
+reports 6 assets on tag `ep86`. Commit `f4126fc` on `main`.
+
