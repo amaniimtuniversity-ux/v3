@@ -79,5 +79,10 @@ Commit ....... 6e7229e (tag ep82)
 Release ...... 498088149 — https://github.com/amaniimtuniversity-ux/v2/releases/tag/ep82
 Assets ....... 5 (master, 3 shorts, thumbnail) — all uploaded, all verified
                with a range GET: 206 x 5
+
+MIRROR (added after publish, on request)
+Repo ......... amaniimtuniversity-ux/v3 (new empty repo)
+Pushed ....... full history d765c43 to main, tags ep37–ep82
+Release ...... 498115120 — same 5 assets, re-uploaded and verified 206 x 5
 Kits ......... text kits kept in the workspace; spec JSON mirrored into
                ur_repo/ur_studio/
