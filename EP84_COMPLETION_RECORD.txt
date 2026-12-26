@@ -1,0 +1,84 @@
+UNSEEN REALITY — COMPLETION RECORD
+EPISODE 84 — "Titan Par Helicopter" (NASA Dragonfly, first rotorcraft on another world)
+===============================================================
+RELEASE ID   : 498285209
+RELEASE URL  : https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep84
+REPO         : amaniimtuniversity-ux/v3   (branch main)
+TAG          : ep84
+COMMIT       : 5d83ba7  (EP84: Titan Par Helicopter — 4K UHD master, kits, specs
+               and the EP_HQ render path)
+DATE         : 2026-12-26
+===============================================================
+
+1. MASTER
+   ep84_titan_par_helicopter.mp4
+   duration    610.50 s  (10:10)
+   resolution  3840 x 2160  (4K UHD — first 4K master in the archive)
+   fps / codec 30.000 fps, H.264 High, yuv420p
+   video rate  ~15.6 Mbps (two-pass per shot: ultrafast crf18 → veryfast crf20)
+   audio       AAC-LC 114 kbps, 48 kHz stereo
+   loudness    -17.2 LUFS integrated, -1.6 dBTP (measured with loudnorm)
+   size        1,273,131,538 B  (1.27 GB)
+   faststart   yes
+
+2. SHORTS (1080 x 1920, H.264 + AAC)
+   ep84_short1.mp4   34.20 s   "Gaadi kyun nahi, helicopter kyun"   18,594,361 B
+   ep84_short2.mp4   33.00 s   "8 rotors, 875 kg"                   7,928,877 B
+   ep84_short3.mp4   33.20 s   "Titan par bijli kahan se"           7,789,677 B
+
+3. THUMBNAIL
+   ep84_thumbnail.jpg   3840 x 2160, JPEG q92, 3,401,652 B
+   "TITAN PAR HELICOPTER · 2028 LAUNCH · 2034 LANDING"
+   inset: NASA Dragonfly structure photo (labelled 8 ROTORS · 875 KG)
+
+4. QUALITY WORK THIS EPISODE (the 4K brief)
+   - 12 plates rendered at a true 3840x2160 from source mosaics larger than the
+     output (5760x2880, 5000x4891, 6604x3746, 6344x4920, 14,997x10,830). EP83's
+     plates were 2800x1575 and would have upscaled.
+   - Only 4 plates are upscaled at all (2026 Dragonfly hardware photos 3x,
+     Falcon Heavy frame 2.45x), all with unsharp masking.
+   - Native 4K typography, scrims and stat cards (no upscaled text).
+   - New EP_HQ=1 render path in motion.py: one composited overlay instead of a
+     five-input graph, zoompan input pre-cropped to 1.15x output, single-thread
+     ultrafast pass then a veryfast delivery pass. This is what made 4K possible
+     on the 2 GB / 2-core render box.
+   - Legibility pass: bright cleanroom plates (GSFC, NavCam) darkened to 0.72
+     after the first QC sheet showed washed-out captions; S02 and S04 re-rendered.
+
+5. QC
+   qc84_plates.jpg   — all 12 plates reviewed (resolution, upscale factor, framing)
+   qc84_master.jpg   — 24-frame contact sheet across the master: clean, no ghosting
+   qc84_fix.jpg      — before/after of the darkened plates
+   qc84_shorts.jpg   — 3 x 4 vertical frames, captions inside safe margins
+   Chapters verified against rendered segment durations (14 chapters + opener).
+
+6. ASSETS UPLOADED (5) AND VERIFIED
+   ep84_titan_par_helicopter.mp4  206 (range GET 0-1023)
+   ep84_short1.mp4                206
+   ep84_short2.mp4                206
+   ep84_short3.mp4                206
+   ep84_thumbnail.jpg             206
+
+7. TEXT DELIVERABLES (workspace + repo)
+   ep84_fact_check_and_sources.txt   ep84_CREDITS_AND_LICENSES.txt
+   ep84_duplicate_check.txt          ep84_youtube_upload_kit.txt
+   ep84_shorts_reels_kit.txt         ep84_narration_hinglish.txt
+   ep84_RELEASE_NOTES.md             ep84_production_notes/NARRATION_HINGLISH_voice00.txt
+
+8. PIPELINE FILES COMMITTED
+   ur_studio/ep84_spec.json, ep84_short_spec.json, mkspec.py, mkplates.py,
+   mkshortspec.py, mkthumb84.py, mkchapters.py, motion.py, build_ep.py, brand.py
+
+9. ACCURACY NOTES
+   - MMRTG described as a nuclear battery (decay heat), explicitly not a reactor.
+   - Battery given as a 134-147 Ah range (public sources disagree).
+   - Falcon Heavy frame is the 2023 Psyche launch and the caption says so.
+   - No artist's concepts; every visual is Cassini/Huygens data or 2026 hardware.
+
+10. LOCAL COPIES
+   /home/user/ep84_titan_par_helicopter.mp4
+   /home/user/ep84_short1.mp4  /home/user/ep84_short2.mp4  /home/user/ep84_short3.mp4
+   /home/user/ep84_thumbnail.jpg
+   (all also live in release 498285209)
+===============================================================
+STATUS: COMPLETE — published to v3, verified.
