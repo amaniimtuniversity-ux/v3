@@ -1,0 +1,116 @@
+=========================================================
+UNSEEN REALITY — EPISODE 86 COMPLETION RECORD
+=========================================================
+Episode  : 86 — The Rock Mars Kept
+Topic    : Perseverance, Cheyava Falls & the samples stuck on Mars
+Published: 2026-12-26 (Asia/Kolkata)
+Repo     : github.com/amaniimtuniversity-ux/v3
+Release  : 498526125  https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep86
+Tag      : ep86 -> commit f4126fc, follow-up aa1959b (main)
+Assets   : 6 uploaded, all verified 206 with a 1 KiB range request
+
+---------------------------------------------------------
+1. MASTER
+---------------------------------------------------------
+File        : ep86_the_rock_mars_kept.mp4
+Size        : 1,933,740,136 bytes (1.80 GiB)
+Runtime     : 526.43 s (8:46)  — target was "about 8:45"
+Video       : H.264 High, 3840x2160 (4K UHD), 30 fps, yuv420p, ~29 Mbps
+Audio       : AAC-LC 114 kbps, 48 kHz stereo
+Loudness    : -16.2 LUFS integrated, -1.6 dBTP true peak, LRA 3.4 LU
+Structure   : 14 chapters / 51 shots, chapter cards off, motion on
+Voice       : 10 Hinglish beats (178.78 s of speech) + 4 silent interludes
+Score       : original, generated in-pipeline (no library, no Content ID risk)
+On-screen   : ALL TEXT ENGLISH (new rule from EP86 onward)
+
+Voice durations (s): S00 12.47  S01 23.03  S02 17.91  S03 22.39  S04 17.59
+                     S05 15.67  S06 24.95  S07 16.63  S08 14.39  S09 13.75
+
+Chapter starts: 00:00 00:11 00:30 00:59 02:00 02:24 02:53 03:54 04:18
+                04:40 05:41 06:12 06:35 07:36 07:57 08:16
+
+---------------------------------------------------------
+2. SHORTS (1080x1920)
+---------------------------------------------------------
+ep86_short1.mp4   28.58 s   from S01 "The Rock: Cheyava Falls"
+ep86_short2.mp4   23.13 s   from S04 "Organics Are Not Life"
+ep86_short3.mp4   30.47 s   from S06 "The Mission That Was Cancelled"
+Post plan: Day 0 / Day 1 / Day 2, 19:30 IST.
+
+---------------------------------------------------------
+3. THUMBNAIL
+---------------------------------------------------------
+ep86_thumbnail.jpg  3840x2160  2,171,734 bytes
+Text: "MARS KEPT IT / AND CAN'T BRING IT HOME"
+Background: Perseverance selfie at Cheyava Falls; inset: the drill-site
+mosaic with two visible cores. Kicker "NASA PERSEVERANCE - EPISODE 86".
+
+---------------------------------------------------------
+4. WHAT CHANGED FOR THIS EPISODE (audience problem)
+---------------------------------------------------------
+The user's brief was that the audience is not arriving, so EP86 is the first
+episode in a new format:
+- English on-screen text everywhere, Hinglish only in the voice (reverses the
+  previous rule).
+- Faster cut: 51 shots in 8:46 (~8 s/shot) instead of 45 shots in 10:14.
+- Tighter script: short sentences, a question at each beat, one stake
+  ("no way home") restated five times.
+- Flash-in effect (0.18 s) on hook and chapter-open shots — reads as a cut,
+  not a transition.
+- Original generated score replaces the library bed (no Content ID risk).
+
+---------------------------------------------------------
+5. SOURCES & ACCURACY
+---------------------------------------------------------
+Every on-screen number is traced in ep86_fact_check_and_sources.txt.
+Key sources: NASA/JPL Perseverance and Mars Sample Return pages (Dec 2026),
+Hurowitz et al., Nature, 10 Sep 2025 (potential biosignature, vivianite +
+greigite); Murphy, Uckert et al., Science Advances 12(26), 24 Jun 2026
+(macromolecular carbon, SHERLOC); FY2026 appropriations Public Law 119-74
+(signed 23 Jan 2026) ending Mars Sample Return.
+Stated plainly in voice and on screen: potential biosignature, not life;
+organic carbon can be abiotic; 30 of 38 tubes filled, 10 at Three Forks.
+Imagery: NASA/JPL-Caltech/MSSS and NASA/JPL-Caltech/ASU — no artist's concepts.
+
+---------------------------------------------------------
+6. QC
+---------------------------------------------------------
+qc86_master.jpg — 24 frames across all 14 chapters, reviewed: titles, kickers
+and captions are English, legible on a dark scrim, no clipping, no chapter
+cards, brand "UR" badge present on every shot.
+Thumbnail reviewed at 1280x720 after two background swaps; final version uses
+the rover selfie so no panorama seams show.
+Duplicate check vs EP37-85 recorded in ep86_duplicate_check.txt.
+
+Known limitation logged for EP87: several plates are wide Martian terrain, so
+about a third of the shots read as "brown ground". EP87 will use tighter
+spec-level crops per shot and prefer sources with mixed subjects.
+
+---------------------------------------------------------
+7. FILES
+---------------------------------------------------------
+Workspace root:
+  ep86_the_rock_mars_kept.mp4        master
+  ep86_short1/2/3.mp4                vertical shorts
+  ep86_thumbnail.jpg                 3840x2160
+  ep86_fact_check_and_sources.txt
+  ep86_CREDITS_AND_LICENSES.txt
+  ep86_duplicate_check.txt
+  ep86_youtube_upload_kit.txt        (chapters filled in)
+  ep86_shorts_reels_kit.txt          (durations filled in)
+  ep86_narration_hinglish.txt        narration script
+  ep86_RELEASE_NOTES.md
+  qc86_master.jpg                    QC contact sheet
+  ep86_production_notes/NARRATION_HINGLISH_voice00.txt
+Repo (v3):
+  ep86_*.txt, ep86_RELEASE_NOTES.md, ep86_production_notes/
+  ur_studio/ep86_spec.json, ep86_short_spec.json, mkspec.py,
+  oneplate.py, mkthumb86.py, mkchapters.py, motion.py (flash), build_ep.py
+
+---------------------------------------------------------
+8. STATE AFTER PUBLISH
+---------------------------------------------------------
+EP84 Titan (610.50 s, release 498285209)
+EP85 Bennu (614.53 s, release 498384690)
+EP86 Mars kept the rock (526.43 s, release 498526125)  <- current
+Next episode not started. Topic 86 used; 37-86 all consumed except 72 (held).
