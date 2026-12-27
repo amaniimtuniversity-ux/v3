@@ -1,0 +1,31 @@
+EP88 PUBLISH VERIFICATION
+Checked 27 December 2026
+
+Repository   https://github.com/amaniimtuniversity-ux/v3
+Commit       4837664  "EP88: Saturn's 293 Moons — 4K master, 3 shorts, kit,
+             fact check, credits, trend research"
+Tag          ep88 -> 4837664
+Release      499327540
+URL          https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep88
+
+Assets (7), each verified reachable via HTTP range request (expect 206):
+
+  ep88_saturn_293_moons.mp4        900,255,044 B   206 OK
+  ep88_thumbnail.jpg                   617,805 B   206 OK
+  ep88_spec.json                        21,958 B   206 OK
+  ep88_fact_check_and_sources.txt        9,107 B   206 OK
+  ep88_youtube_upload_kit.txt            6,294 B   206 OK
+  ep88_shorts_reels_kit.txt              3,950 B   206 OK
+  ep88_trend_research.txt                5,761 B   206 OK
+
+Shorts stay in the workspace (ep88_short1/2/3.mp4), not attached to the
+release, per the pattern used since EP84.
+
+Master integrity, read back from the downloaded range and from the local file:
+  duration 538.23 s, 3840x2160, 30 fps, H.264 High 13,262 kb/s
+  audio AAC LC 48 kHz stereo 111 kb/s
+  loudness -16.0 LUFS, -1.8 dBTP, LRA 2.7 LU
+
+Remote history note: the first push was rejected as non-fast-forward because
+the clone was behind origin. Rebased onto 4d272ca, resolved a duplicate
+mkbed87.sh add, then pushed 4837664 and force-updated the ep88 tag.
