@@ -1,0 +1,31 @@
+EP89 PUBLISH VERIFICATION
+Checked 27 December 2026
+
+Repository   https://github.com/amaniimtuniversity-ux/v3
+Commit       56d0e9a  "EP89: The Camera That Films the Sky — Rubin Observatory, 4K master, 3 shorts, kit, fact check, licence note"
+Tag          ep89 -> 56d0e9a
+Release      499412374
+URL          https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep89
+
+Assets (8), each verified with an HTTP range request (expect 206):
+
+  ep89_camera_that_films_the_sky.mp4   1,958,171,374 B   206 OK
+  ep89_thumbnail.jpg                       2,891,762 B   206 OK
+  ep89_spec.json                              22,204 B   206 OK
+  ep89_fact_check_and_sources.txt              7,957 B   206 OK
+  ep89_youtube_upload_kit.txt                  7,319 B   206 OK
+  ep89_CREDITS_AND_LICENSES.txt                6,039 B   206 OK
+  ep89_trend_research.txt                      4,382 B   206 OK
+  ep89_shorts_reels_kit.txt                    3,788 B   206 OK
+
+Shorts stay in the workspace: ep89_short1/2/3.mp4 (23.40 / 19.62 / 17.25 s).
+
+Master integrity:
+  duration 557.77 s, 3840x2160, 30 fps, H.264 High 27,965 kb/s
+  audio AAC LC 48 kHz stereo 111 kb/s
+  loudness -16.0 LUFS, -1.9 dBTP, LRA 2.9 LU
+  upload took 79 s (1.96 GB)
+
+Licence check: every asset is either original work or CC BY 4.0 Rubin/NOIRLab
+imagery, with the credit line present in the video, the description and
+ep89_CREDITS_AND_LICENSES.txt. No third-party footage.
