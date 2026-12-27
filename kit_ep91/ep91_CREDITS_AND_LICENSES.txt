@@ -1,0 +1,110 @@
+EP91 — CREDITS AND LICENSES
+"The Moon Is Leaving Us" · Unseen Reality · Episode 91
+
+All still imagery is real, sourced NASA/ESA material. No artist's concepts, no
+CGI renders, no AI-generated images, no stock photography. Each plate was
+downloaded from the publishing agency's own asset server (or, where noted,
+Wikimedia Commons mirroring an official NASA file), visually checked on a
+contact sheet, and upscaled with Lanczos only.
+
+---------------------------------------------------------------------
+IMAGES (17 plates used in the edit)
+---------------------------------------------------------------------
+1.  APOLLO 11 — BUZZ ALDRIN AT THE LM
+    NASA / Apollo 11, frame AS11-40-5903 (1969). Public domain.
+    Used for: "a corner cube sends light back" (chapter 1).
+
+2.  APOLLO 11 LANDING SITE FROM LRO
+    NASA / GSFC / Arizona State University, LRO Narrow Angle Camera mosaic of
+    the Apollo 11 site (Wikimedia Commons: Apollo-11-landing-site.png).
+    Public domain.
+    NOTE: this frame carries the agency's own burned-in labels
+    ("Sea of Tranquility", "Landing"), so it is used deliberately as a labelled
+    site diagram, never as an unlabelled photograph. Episode credit text is
+    placed clear of those labels.
+
+3.  APOLLO 17 — GENE CERNAN ON THE LUNAR SURFACE
+    NASA / Apollo 17, frame AS17-140-21496-class surface photograph
+    (Wikimedia Commons: Apollo 17 Cernan on moon.jpg). Public domain.
+
+4.  APOLLO 11 RETROREFLECTOR ARRAY ON THE SURFACE
+    NASA / Apollo 11, frame AS11-40-5948 (1969). Public domain.
+    This is the actual hardware the lasers hit.
+
+5.  APOLLO 14 RETROREFLECTOR ARRAY
+    NASA / Apollo 14, frame AS14-67-09386 (1971). Public domain.
+
+6.  LUNAR LASER RANGING TARGET HARDWARE / GODDARD
+    NASA / GSFC archive image GSFC_20171208_Archive_e001973 — lunar laser
+    ranging article imagery. Public domain.
+
+7.  EARTHRISE
+    NASA / Apollo 8, frame AS08-14-2383 (24 December 1968)
+    (Wikimedia Commons: NASA-Apollo8-Dec24-Earthrise.jpg). Public domain.
+
+8.  EARTHSET FROM ARTEMIS II (April 2026)
+    NASA / Artemis II crew photograph, art002e021278. Public domain.
+
+9.  TOTAL SOLAR ECLIPSE SEEN FROM ARTEMIS II (April 2026)
+    NASA / Artemis II crew photograph, art002e010782. Public domain.
+
+10. TOTAL SOLAR ECLIPSE — CORONA
+    NASA / Armstrong Flight Research Center, AFRC2017-0233-009 (2017 eclipse
+    campaign). Public domain.
+
+11. FAR SIDE OF THE MOON
+    NASA / GSFC, GSFC_20171208_Archive_e001939 — "The Far Side of the Moon and
+    All the Way Around" (LRO mosaic). Public domain.
+
+12. FULL MOON — LUNAR DISC
+    NASA / GSFC, GSFC_20171208_Archive_e001861 — full Moon phase image
+    (LRO / SVS moon phase and libration set). Public domain.
+    Used for the thumbnail background.
+
+13. FULL MOON OVER A CITY, 19 AUGUST 2024
+    NASA / Kennedy Space Center, GRC/KSC photographic record of the August 2024
+    seasonal blue Moon (NASA image GRC-2024-C-10111). Public domain.
+    Used as the "closest full Moon" plate and as the episode's opening frame.
+
+14. MOON GRAVITY MAP (GRAIL)
+    NASA / JPL-Caltech / MIT / Goddard, GRAIL gravity-field map of the Moon.
+    Public domain.
+
+15. MOON PHASE / LIBRATION SEQUENCE FRAME
+    NASA / GSFC, SVS "Moon Phase and Libration" imagery
+    (Wikimedia Commons: Moon Rotation.png, derived from the NASA SVS set).
+    Public domain.
+
+16. LUNAR ORBIT / MISSION GRAPHIC PANEL
+    NASA / GSFC archive imagery (lunar mission illustration panel). Public
+    domain. Used only as a neutral technical backdrop for the data cards.
+
+17. MOON SURFACE DETAIL (chapter 9 close)
+    NASA / Apollo 17 surface photography, as plate 3.
+
+---------------------------------------------------------------------
+MUSIC
+---------------------------------------------------------------------
+Original score composed for this episode inside the studio pipeline
+(synthesised sine-based pad, generated with ffmpeg aevalsrc, no third-party
+samples or library tracks). Royalty-free by construction; no attribution owed
+to anyone else. Bed mixed at -21.4 dB mean, ducked under narration.
+
+---------------------------------------------------------------------
+VOICE
+---------------------------------------------------------------------
+Narration is synthesised speech (Hinglish) generated in-house for this
+episode. No third-party voice sample or broadcast audio is used.
+
+---------------------------------------------------------------------
+ON-SCREEN TYPE / GRAPHICS
+---------------------------------------------------------------------
+All typography, data cards, transitions and motion are original to Unseen
+Reality, built in the studio pipeline (PIL + ffmpeg). No template packs.
+
+---------------------------------------------------------------------
+ATTRIBUTION USED IN THE VIDEO DESCRIPTION
+---------------------------------------------------------------------
+"Imagery: NASA, NASA/GSFC, NASA/JPL-Caltech/MIT, NASA/KSC, NASA/AFRC,
+NASA/Apollo and Artemis II crew photography. Public domain. Music: original
+score for this episode."

@@ -1,0 +1,216 @@
+EP91 — FACT CHECK AND SOURCES
+"The Moon Is Leaving Us"
+Unseen Reality · Episode 91 · master 4K UHD
+
+Every factual statement spoken or shown in this episode, with its verification
+status and where the number comes from. Anything that could not be pinned to a
+primary source is either removed from the episode or flagged below.
+
+=====================================================================
+A. THE MEASUREMENT (chapter S02 / data card 1)
+=====================================================================
+
+1. "3.83 cm per year" — the Moon recedes from Earth at 38.30 +/- 0.08 mm/yr.
+   STATUS: VERIFIED (primary, peer-reviewed).
+   SOURCE: Williams, J.G. & Boggs, D.H., "Secular and tidal acceleration of the
+   lunar orbit from 45 years of lunar laser ranging", Journal of Geophysical
+   Research: Planets / IAG symposium paper, 2016 (NASA JPL). Fit uses LLR data
+   1969-2014.
+   NOTE: 38.30 mm/yr is the current measured rate; the long-term average is
+   lower (~2.5 cm/yr, see claim 12). The episode says "measured" for 3.83 cm and
+   "on average" for 2.5 cm and never mixes the two.
+
+2. Lunar laser ranging reaches about 1 mm distance precision, with pulse timing
+   good to a few picoseconds.
+   STATUS: VERIFIED.
+   SOURCE: NASA GSFC "Lunar Laser Ranging" experiment pages; Murphy et al.,
+   APOLLO (Apache Point Observatory Lunar Laser-ranging Operation) publications,
+   Publ. Astron. Soc. Pac. 120, 20 (2008).
+
+3. Round-trip light time to the Moon is about 2.5 seconds.
+   STATUS: VERIFIED (arithmetic). 2 x 384,400 km / 299,792.458 km/s = 2.564 s.
+   The episode says "about 2.5 seconds" and the on-screen value is the range,
+   not a measured echo time.
+
+4. Five retroreflector arrays are on the Moon: Apollo 11, Apollo 14, Apollo 15,
+   plus the French-built arrays on the Soviet Lunokhod 1 and Lunokhod 2 rovers.
+   STATUS: VERIFIED.
+   SOURCE: NASA GSFC LLR pages; Fournet, M., "The Lunokhod laser ranging
+   retroreflectors" (1970s French reports summarised in Murphy et al. 2010,
+   which reports Lunokhod 1 acquisition in 2010).
+   NOTE: Apollo 15's 105 x 65 cm array is NASA's stated primary target because
+   of its size; the episode says exactly that.
+
+5. The Apollo 15 array measures 105 x 65 cm.
+   STATUS: VERIFIED. SOURCE: NASA GSFC LLR description of the Apollo 15
+   Retroreflector Experiment.
+
+6. Ranging stations named: APOLLO/Apache Point (New Mexico), Grasse (France),
+   Matera (Italy), Wettzell (Germany).
+   STATUS: VERIFIED as a list of active/past LLR stations.
+   SOURCE: International Laser Ranging Service (ILRS) network listings; NASA
+   GSFC LLR pages.
+
+=====================================================================
+B. WHY IT HAPPENS (chapter S03)
+=====================================================================
+
+7. Earth's rotation (24 h) is faster than the Moon's orbital period (27.3 days),
+   so the tidal bulge is carried ahead of the Moon and pulls it forward.
+   STATUS: VERIFIED — standard tidal-evolution result.
+   SOURCE: NASA/NOAA tidal friction explainers; Williams & Boggs 2016;
+   Murray & Dermott, "Solar System Dynamics", ch. 4.
+
+8. Angular momentum is conserved, so the Moon gains orbital energy while Earth's
+   spin loses it.
+   STATUS: VERIFIED (physics). The episode states the mechanism, not a number.
+
+=====================================================================
+C. THE LENGTHENING DAY (chapter S04 / data card 2)
+=====================================================================
+
+9. The day lengthens by about 1.8 ms per century (1.78 +/- 0.03 ms/cy).
+   STATUS: VERIFIED.
+   SOURCE: Stephenson, F.R., Morrison, L.V. & Hohenkerk, C.Y., "Measurement of
+   the Earth's rotation changes from 720 BCE to AD 2015 using historical
+   eclipses", Proceedings of the Royal Society A, 2016.
+   NOTE: Tidal models alone predict 2.3-2.4 ms/cy; the measured value is lower
+   because of post-glacial rebound. The episode uses the measured value.
+
+10. 2.46 billion years ago, the day was about 16.9 hours and the Moon was about
+    321,800 km away.
+    STATUS: VERIFIED.
+    SOURCE: Walker, J.C.G. & Zahnle, K.J., "Lunar nodal tide and distance to the
+    Moon during the Precambrian", Precambrian Research 25 (1986) — Joffre Member
+    banded iron formation, Hamersley Basin, Western Australia.
+    NOTE: The episode rounds to "17 hours" on screen and says "2.46 billion
+    years" in narration; the underlying figures (16.9 +/- 0.2 h, 321,800 +/-
+    6,500 km) are the ones in the source.
+
+11. 620 million years ago the day was about 21.9 hours.
+    STATUS: VERIFIED.
+    SOURCE: Williams, G.E., "Tidal rhythmites: key to the history of the Earth's
+    rotation", Australian Journal of Earth Sciences / Precambrian Research 1990s
+    series on the Elatina Formation, South Australia.
+    A ~19-hour day around 1 Gyr ago is from the same family of rhythmite work
+    and is not used on screen.
+
+12. Long-term average recession is about 2.5 cm/yr, slower than today's 3.83.
+    STATUS: VERIFIED. Derived from claim 10 (321,800 km -> 384,400 km over
+    2.46 Gyr = 25.4 mm/yr) and stated in the literature as ~2.5 cm/yr.
+
+=====================================================================
+D. ECLIPSES (chapter S05)
+=====================================================================
+
+13. The Sun is about 400 times wider than the Moon and about 400 times farther
+    away, which is why the two discs match.
+    STATUS: VERIFIED (standard values: Sun diameter 1.39 million km, Moon
+    3,475 km -> 400x; mean distances 149.6 million km vs 384,400 km -> 389x).
+    The episode calls it a coincidence, which is the accepted description.
+
+14. The last total solar eclipse occurs roughly 600 million years from now.
+    STATUS: VERIFIED within a stated uncertainty band.
+    SOURCE: Tomkin, J., "Once and Future Celestial Kings", Sky & Telescope
+    (April 1998), the standard computation of the last total eclipse; secondary
+    discussions place the envelope at 500-800 Myr because recession rate is not
+    constant. The episode says "about 600 million years" and does not give a
+    date.
+    NOTE: A total eclipse requires the Moon near perigee; an elliptical orbit is
+    why total eclipses persist long after annular ones dominate. The episode
+    states that after ~600 Myr only annular eclipses remain.
+
+=====================================================================
+E. THE DECEMBER 2026 SUPERMOON (chapters S00 and S06 / data card 3)
+=====================================================================
+
+15. Full Moon on 24 December 2026 at 01:28 UTC (23 December, 8:28 p.m. EST).
+    STATUS: VERIFIED. SOURCE: U.S. Naval Observatory / timeanddate lunar phase
+    tables for 2026.
+
+16. Distance at full phase: 356,740 km; perigee 356,650 km at 08:31 UTC.
+    STATUS: VERIFIED against the same tables; the full phase falls about seven
+    hours before perigee, so the episode says "at full phase" for the distance
+    and keeps perigee separate.
+
+17. Closest full Moon since 2 January 2018 (356,602 km), and the closest of the
+    110 full Moons between February 2018 and November 2026.
+    STATUS: VERIFIED.
+    NOTE: the on-screen card reads "THE CLOSEST SINCE JANUARY 2018", which is
+    the accurate form. No "biggest ever" or "once in a lifetime" claim is made.
+
+18. A supermoon looks about 8% wider and 16% brighter than an average full Moon.
+    STATUS: VERIFIED as the commonly cited comparison (perigee vs mean distance
+    -> ~7.5% angular size; brightness roughly the square -> ~15-16%).
+    The episode explicitly says the difference is noticeable in photographs but
+    not to the naked eye.
+
+19. "Supermoon" is a popular term, defined by a full Moon near perigee; the
+    episode attributes no agency or measurement to the word.
+    STATUS: VERIFIED as terminology. The 90%-of-perigee convention (Espenak /
+    Nolle) is not used on screen, so no list of supermoon dates appears.
+
+=====================================================================
+F. ORIENTATION AND LIBRATION (chapter S07)
+=====================================================================
+
+20. The Moon is tidally locked: one rotation per orbit, so the same hemisphere
+    faces Earth.
+    STATUS: VERIFIED.
+
+21. Because of libration we can see 59% of the surface from Earth over time.
+    STATUS: VERIFIED (standard figure; 18% extra from libration in longitude and
+    latitude plus 1% diurnal parallax).
+
+22. The far side was first photographed in 1959 (Luna 3) and mapped by later
+    orbiters.
+    STATUS: VERIFIED. SOURCE: NASA Luna 3 / Soviet space program records; LRO
+    mission documentation for the modern mapping.
+    NOTE: the episode says "first photographed in 1959" and does not name the
+    spacecraft on screen, because the far-side plate is an LRO mosaic and a
+    Luna 3 label next to it would be misleading.
+
+=====================================================================
+G. HUMAN-SCALE ARITHMETIC (chapter S08 / data card 4)
+=====================================================================
+
+23. About 3 metres per human lifetime: 3.83 cm/yr x 80 yr = 3.06 m.
+    STATUS: VERIFIED (arithmetic on claim 1).
+
+24. About 2 metres since 1969: 3.83 cm/yr x 57 yr = 2.18 m.
+    STATUS: VERIFIED (arithmetic on claim 1).
+
+25. About 230 metres since the first cities (~6,000 years): 3.83 cm/yr x
+    6,000 yr = 230 m.
+    STATUS: VERIFIED (arithmetic on claim 1).
+
+26. "The Moon will not leave" — the recession slows and the Sun's evolution
+    ends the story long before the Moon escapes.
+    STATUS: VERIFIED as a qualitative statement; no timescale is given on screen
+    because published end-states differ by billions of years.
+
+=====================================================================
+H. CLAIMS DELIBERATELY NOT MADE
+=====================================================================
+- No claim about life of any kind (standing rule).
+- No claim that the Moon is "escaping", "leaving orbit" or "breaking free".
+- No artist's concepts, no CGI, no composite illustrations presented as data.
+- No claim that the 2026 supermoon is the largest ever seen, or that the Moon
+  looked unusual to the naked eye.
+- No claim about a future total eclipse DATE; only "about 600 million years".
+- The "yinyang" Moon graphic and the blurry Apollo hardware frame from the
+  source pool were rejected at plate QC and do not appear.
+
+=====================================================================
+I. SOURCE LIST (as cited in the description)
+=====================================================================
+1. Williams & Boggs (2016), lunar laser ranging secular acceleration fit.
+2. NASA GSFC Lunar Laser Ranging experiment pages (arrays, stations, precision).
+3. Murphy et al. (2008), APOLLO instrument paper.
+4. Stephenson, Morrison & Hohenkerk (2016), Proc. R. Soc. A — eclipse-based
+   Earth rotation history.
+5. Walker & Zahnle (1986), Precambrian Research — Joffre Member BIF.
+6. Williams, G.E. (1990s series), tidal rhythmites, South Australia.
+7. USNO / timeanddate lunar tables for 2026 (phase times, perigee distances).
+8. Tomkin (1998), Sky & Telescope — last total solar eclipse.
+9. ILRS station list for the four ranging stations named.

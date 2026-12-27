@@ -1,0 +1,63 @@
+EP91 — RELEASE NOTES
+Tag: ep91 · Release: "EP91 — The Moon Is Leaving Us"
+Repository: amaniimtuniversity-ux/v3
+
+---------------------------------------------------------------------
+WHAT SHIPPED
+---------------------------------------------------------------------
+Master:      ep91_moon_is_leaving_us.mp4 — 4K UHD (3840x2160), 30 fps,
+             H.264 + AAC 48 kHz stereo, ~9 minutes
+Thumbnail:   ep91_thumbnail.jpg — 3840x2160
+Shorts:      ep91_short1.mp4, ep91_short2.mp4, ep91_short3.mp4 — 1080x1920
+Spec:        ur_studio/ep91_spec.json (10 speech clips, 14 chapters, 47 shots)
+Kits:        kit_ep91/ — upload kit, shorts kit, fact check, credits,
+             duplicate check, trend research, narration, completion record,
+             publish verification
+
+---------------------------------------------------------------------
+SUBJECT
+---------------------------------------------------------------------
+The Moon is receding at 38.30 +/- 0.08 mm per year, measured by laser ranging
+off retroreflector arrays left by Apollo 11, 14, 15 and the Lunokhod rovers.
+The episode builds from the December 2026 supermoon (closest full Moon since
+January 2018) into the physics and the consequences: a lengthening day, a
+17-hour Precambrian day recorded in 2.46-billion-year-old banded iron, and the
+end of total solar eclipses in roughly 600 million years.
+
+---------------------------------------------------------------------
+STRUCTURE
+---------------------------------------------------------------------
+Cold open (4 shots) -> Mirrors on the Moon -> The measurement -> DATA CARD 1
+-> Why it recedes -> The day gets longer -> DATA CARD 2 -> The last total
+eclipse -> What a supermoon is -> DATA CARD 3 -> One face only -> In your
+lifetime -> DATA CARD 4 -> Closing question.
+
+---------------------------------------------------------------------
+RETENTION / PACING CHANGES THIS EPISODE
+---------------------------------------------------------------------
+- First card lands inside 8 seconds and is the number, not a greeting.
+- Four data-card reels (3 shots each, no narration) at ~2/4/6/8 minutes.
+- Shorter spoken chapters (10-16 s each) with one claim per card.
+- Closing is a question to the audience, not a summary; no standard sign-off.
+
+---------------------------------------------------------------------
+VERIFICATION
+---------------------------------------------------------------------
+- Every on-screen number traced to a source (26 claims, 9 sources) in
+  kit_ep91/ep91_fact_check_and_sources.txt.
+- Plate QC contact sheet reviewed before spec write; two candidate images
+  rejected (blurry Apollo hardware frame, illustrative yin-yang Moon graphic).
+- No artist's concepts, no CGI, no stock imagery.
+- Duplicate check against EP37-EP90: no repeated topic, title, thumbnail
+  string, plate or narration line.
+- Master audio measured with loudnorm after render.
+
+---------------------------------------------------------------------
+KNOWN LIMITATIONS
+---------------------------------------------------------------------
+- The Apollo 11 landing-site plate carries the agency's own burned-in labels;
+  it is used as a labelled diagram, and the episode credit sits clear of it.
+- Far-side and GRAIL plates are upscaled from 1600 px; at 4K they are softer
+  than the Apollo frames but still real data.
+- The "600 million years" eclipse figure is a computed result with a
+  500-800 Myr envelope; the episode says "about 600 million" and gives no date.

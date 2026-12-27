@@ -1,0 +1,89 @@
+EP91 — TREND RESEARCH
+Window: the 24-27 December 2026 trending board, checked before topic lock.
+Purpose: choose a subject that is currently earning views, and borrow the
+PATTERN of what is working. No script, footage or edit is copied from any
+channel.
+
+---------------------------------------------------------------------
+1. WHAT IS TRENDING RIGHT NOW (space/shorts board)
+---------------------------------------------------------------------
+KreoGrid's space-shorts chart (refreshed 27 Dec 2026, 6:21 a.m. EST) shows a
+very clear shape this week:
+
+  36K views/hour - "If Planets Replaced the Moon"
+  22K/hour       - "How Fast Could You Run on Every Planet?"
+   9K/hour       - "Earth Next to Other Planets" (scale comparisons)
+   ~6-8K/hour    - the Christmas supermoon cluster: "THE MOON IS LEAVING US!",
+                   supermoon shorts, 23-24 December full Moon clips
+   4K/hour       - "How Long Would It Take to Reach Mercury?"
+
+Two patterns repeat across all of them:
+  (a) a single real object, then an unexpected number attached to it;
+  (b) scale and distance as the punchline — "bigger than you think",
+      "further than you think".
+
+---------------------------------------------------------------------
+2. WHY THIS TOPIC (and not the others)
+---------------------------------------------------------------------
+Picked: THE MOON IS RECEDING — 3.83 cm a year, measured by lasers bounced off
+mirrors astronauts left in 1969, and the December 2026 full Moon is the closest
+since 2018.
+
+Reasons:
+- It sits inside the two live trends at once: the Moon is the object with the
+  most views this week, and "3.83 cm a year" is exactly the "unexpected number
+  attached to a familiar object" hook that the top performers are using.
+- It has a hard measurement behind it (38.30 +/- 0.08 mm/yr, Williams & Boggs
+  2016), so the promise in the title can be paid off in the video.
+- It carries a built-in countdown that is not clickbait: total solar eclipses
+  end in roughly 600 million years. That is a genuine, sourced "the clock is
+  running" beat.
+- It is not on our covered list. The Moon has appeared as a location in earlier
+  episodes (Apollo, Artemis, Chandrayaan) but never as the subject.
+
+Rejected this round:
+- "Planets replacing the Moon" — the trend leader, but it is a hypothetical
+  visual, which means either CGI (against our imagery rule) or a talking-head
+  explainer with no new footage.
+- Mercury travel-time — trending, but it is a talking-points video with no
+  NASA imagery that we have not already used.
+- Christmas/Antares recap shorts — time-limited, dead by the weekend.
+- IMAP first results — strong candidate, held for a later episode.
+
+---------------------------------------------------------------------
+3. WHAT WE COPIED (pattern only)
+---------------------------------------------------------------------
+- Cold open with the number, not with a greeting. First on-screen card is
+  "3.83 CM A YEAR", spoken inside the first eight seconds.
+- Four "data card" reels (X1-X4) between chapters, each a 3-beat burst of
+  numbers with no narration. These are the retention resets: they land at
+  roughly 2, 4, 6 and 8 minutes.
+- Every claim is one sentence with one number. Nothing runs longer than ~9 s
+  on a single card.
+- A hard turn at the halfway point (from "it is moving" to "the day is
+  lengthening / eclipses will end"), so the second half is not a repeat of the
+  first.
+- End on a question, not a summary.
+
+What we did NOT copy: no borrowed script lines, no re-uploads, no reused
+thumbnails or channel-specific formatting, no re-narration of an existing
+video's structure beat for beat.
+
+---------------------------------------------------------------------
+4. OUR ANGLE / DIFFERENTIATOR
+---------------------------------------------------------------------
+Most 2026 supermoon coverage stops at "look up tonight". We use the same news
+moment as the door, then walk into the actual physics: the retroreflector
+arrays, the millimetre measurement, the lengthening day recorded in 2.46
+billion year old iron formations, and the finite lifetime of total eclipses.
+The supermoon is the hook; the recession is the story.
+
+---------------------------------------------------------------------
+5. TITLE / THUMBNAIL DECISION
+---------------------------------------------------------------------
+Chosen title: "The Moon Is Leaving Us — 3.83 cm Every Year, Measured by Lasers"
+Thumbnail: full lunar disc, "3.83 CM / A YEAR." in heavy type, "THE MOON IS
+LEAVING" underneath, with a real Apollo 11 surface frame inset labelled
+"MIRRORS LEFT IN 1969".
+Rationale: number-first text (matches the winning pattern), face-free (we have
+no presenter), one inset that promises evidence rather than drama.

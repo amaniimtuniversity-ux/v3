@@ -1,0 +1,73 @@
+EP91 — DUPLICATE / REPEAT CHECK
+Checked against all 55 previously published episodes before the topic was
+locked, and again against the finished script before render.
+
+---------------------------------------------------------------------
+1. TOPIC-LEVEL CHECK
+---------------------------------------------------------------------
+The Moon has appeared in earlier episodes only as a PLACE, never as the
+subject:
+  EP44 Tiangong / EP56 Venera / EP66 Chandrayaan-4 / EP71 Europa Clipper
+  (not lunar) / EP78 Artemis II / EP81 Artemis slip — Moon as destination,
+  programme news, or background object.
+  EP62 Aryabhata, EP63 Gaganyaan, EP67 Thumba, EP69 Bharati — Indian space
+  programme, lunar surface used incidentally.
+No earlier episode examines lunar recession, laser ranging, tidal evolution,
+libration, or the finite lifetime of total solar eclipses.
+
+Covered-topic list (excluded): 37 scramjet, 41 MSR, 43 ISS 25 yrs, 44 Tiangong,
+45 DART, 46 Gaia, 47 CMB, 48 GRB, 49 quasars, 50 Saturn hexagon, 51 'Oumuamua,
+52 Kuiper Belt, 53 Sputnik, 54 Gagarin, 55 N1, 56 Venera, 57 EHT, 58 lensing,
+59 Lagrange, 62 Aryabhata, 63 Gaganyaan, 64 2024 YR4, 65 Brahmagupta,
+66 Chandrayaan-4, 67 Thumba, 68 solar storms, 69 Bharati, 70 Ramanujan,
+71 Europa Clipper, 78 Artemis II, 79 NISAR, 80 Hubble, 81 Artemis slip,
+82 planetary defence, 83 Psyche, 84 Dragonfly/Titan, 85 Bennu,
+86 Perseverance, 87 Roman, 88 Saturn's 293 moons, 89 Rubin, 90 Voyager 1.
+EP91 does not overlap any of them.
+
+---------------------------------------------------------------------
+2. CLAIM-LEVEL CHECK (no repeated headline numbers)
+---------------------------------------------------------------------
+Numbers that have carried earlier episodes and are NOT the spine of EP91:
+  4.5-billion-year age figures (EP83), Bennu 4.5 Gyr / 121.9 g (EP85),
+  Voyager 24 light-hours (EP90), Rubin 3.2 Gpixel (EP89), Saturn 293 moons
+  (EP88), Roman 100x field (EP87), Perseverance 5,000 sols (EP86).
+EP91's spine — 38.30 mm/yr, 1.78 ms/cy, 321,800 km, 356,740 km, 600 Myr — has
+not appeared in any earlier episode.
+
+---------------------------------------------------------------------
+3. IMAGE-REUSE CHECK
+---------------------------------------------------------------------
+Plates are new downloads for this episode. Three subjects overlap with earlier
+episodes and are used differently:
+  - Apollo 11 surface photography: EP78 (Artemis II) used a launch/crew frame;
+    EP91 uses the retroreflector array itself (AS11-40-5948).
+  - Earthrise: not used in any previous episode.
+  - Total eclipse imagery: not used in any previous episode.
+No plate repeats a frame from EP84-EP90 (checked against the retained plate
+folders for those episodes).
+
+---------------------------------------------------------------------
+4. TITLE / THUMBNAIL CHECK
+---------------------------------------------------------------------
+No earlier title uses "leaving", "receding", "3.83", "centimetre" or "eclipse".
+No earlier thumbnail is type-on-lunar-disc; the last disc-based thumbnail was
+EP88 (Saturn moons), different object and different layout.
+Text on the EP91 thumbnail ("3.83 CM / A YEAR." / "THE MOON IS LEAVING" /
+"MIRRORS LEFT IN 1969") does not repeat any earlier thumbnail string.
+
+---------------------------------------------------------------------
+5. NARRATION CHECK
+---------------------------------------------------------------------
+Opening line ("December 2026 ki full moon...") and closing question ("Aap
+chaand se kya poochhna chahenge?") are new constructions. No sentence is
+reused from EP84-EP90; the standard sign-off is absent this episode — the
+close is a question instead.
+
+---------------------------------------------------------------------
+6. INTERNAL CONSISTENCY (numbers must not contradict each other on screen)
+---------------------------------------------------------------------
+3.83 cm/yr (measured) vs 2.5 cm/yr (long-term average) — stated separately and
+labelled. 16.9 h day at 2.46 Gyr and 21.9 h day at 620 Myr run in the correct
+direction (older = shorter day). 356,740 km at full phase vs 356,650 km at
+perigee vs 384,400 km mean — all three appear, each labelled.

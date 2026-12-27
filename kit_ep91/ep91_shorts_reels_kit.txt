@@ -1,0 +1,63 @@
+EP91 — SHORTS / REELS KIT
+Three vertical 1080x1920 cuts, published the same day as the master.
+
+=====================================================================
+SHORT 1 — "THE MOON IS LEAVING" (cold open)
+DURATION: 21.53 s
+=====================================================================
+HOOK (first 2 s on screen):
+  3.83 CM A YEAR.
+  THE MOON IS LEAVING.
+
+CAPTION / DESCRIPTION:
+The Moon moves 3.83 cm farther away every single year — and we know that to
+the millimetre. Astronauts left mirrors on it in 1969. We are still firing
+lasers at them. #moon #nasa #space #science
+
+HASHTAGS: #moon #nasa #space #science #astronomy #laser #supermoon
+POST TIME: 7:30 p.m. IST
+PINNED COMMENT: 3.83 cm a year is 3 metres in your lifetime. Worth a look up.
+
+=====================================================================
+SHORT 2 — "THE LAST TOTAL ECLIPSE"
+DURATION: 19.93 s
+=====================================================================
+HOOK (first 2 s on screen):
+  THE LAST TOTAL ECLIPSE
+  ~600 MILLION YEARS.
+
+CAPTION / DESCRIPTION:
+The Moon and Sun look the same size because the Sun is 400x wider and 400x
+farther away. As the Moon drifts out, that match breaks. After about 600
+million years, only annular eclipses remain — the ring, never the corona.
+#eclipse #moon #sun #space
+
+HASHTAGS: #eclipse #solareclipse #moon #space #astronomy #science
+POST TIME: 8:30 p.m. IST
+PINNED COMMENT: Total eclipses are a temporary feature of the solar system.
+
+=====================================================================
+SHORT 3 — "WHY THE MOON IS DRIFTING"
+DURATION: 19.27 s
+=====================================================================
+HOOK (first 2 s on screen):
+  THE MOON IS BEING
+  PUSHED AWAY.
+
+CAPTION / DESCRIPTION:
+Earth spins faster than the Moon orbits. That drags the tidal bulge ahead of
+the Moon, the bulge pulls it forward, and the Moon slowly climbs to a wider
+orbit. Angular momentum is conserved — the Moon gains, Earth's spin loses.
+#tides #moon #earth #physics
+
+HASHTAGS: #tides #moon #physics #earth #science #astronomy
+POST TIME: 9:30 p.m. IST
+PINNED COMMENT: The day is getting longer by 1.8 milliseconds per century.
+
+=====================================================================
+FILE / SPECS
+=====================================================================
+Resolution 1080x1920, 30 fps, H.264, AAC 48 kHz stereo.
+Files: ep91_short1.mp4, ep91_short2.mp4, ep91_short3.mp4
+Text overlays are already burned in; add captions in the app if desired.
+Keep the first 2 seconds untouched — the hook card must survive the feed crop.

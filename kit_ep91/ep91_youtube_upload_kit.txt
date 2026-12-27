@@ -1,0 +1,115 @@
+EP91 — YOUTUBE UPLOAD KIT
+"The Moon Is Leaving Us" · Unseen Reality · Episode 91
+
+=====================================================================
+1. TITLE (choose one)
+=====================================================================
+PRIMARY (recommended, fits 100 chars, number-first):
+The Moon Is Leaving Us — 3.83 cm Every Year, Measured by Lasers
+
+ALTERNATIVES:
+- The Moon Is Leaving. We Have 600 Million Years of Eclipses Left.
+- 3.83 cm a Year: The Moon Is Moving Away, and Lasers Prove It
+- The Moon Is Leaving Us (And Astronauts Left Mirrors to Measure It)
+
+=====================================================================
+2. DESCRIPTION (paste as-is, chapters are pre-filled)
+=====================================================================
+Every year the Moon moves 3.83 centimetres farther away — and we know that to
+the millimetre, because astronauts left mirrors on it in 1969 and we are still
+firing lasers at them.
+
+In this episode: how five retroreflector arrays work, why the Moon is receding
+in the first place (tides and angular momentum), why the day is getting longer
+by 1.8 milliseconds per century, what 2.46-billion-year-old rocks say about a
+17-hour day, and when the last total solar eclipse will happen. Plus: the
+full Moon of 23-24 December 2026 was the closest since January 2018 — what a
+"supermoon" actually is, and why it looks about 8% bigger.
+
+Chapters:
+00:00 Opening
+00:11 The Moon Came Closest
+00:33 Mirrors on the Moon
+00:54 Millimetres
+01:14 The Measurement
+02:30 Why It Recedes
+02:50 The Day Gets Longer
+03:07 Earth Slows Down
+04:22 The Last Total Eclipse
+04:43 What a Supermoon Is
+05:02 8% Bigger
+06:18 One Face Only
+06:35 In Your Lifetime
+06:52 Three Metres
+08:08 Still Measuring
+08:27 Closing
+
+Sources: Williams & Boggs (2016) lunar laser ranging fit; NASA GSFC Lunar
+Laser Ranging experiment pages; Stephenson, Morrison & Hohenkerk (2016),
+Proc. R. Soc. A; Walker & Zahnle (1986), Precambrian Research; USNO lunar
+tables for 2026; Tomkin (1998), Sky & Telescope.
+
+Imagery: NASA, NASA/GSFC, NASA/JPL-Caltech/MIT, NASA/KSC, NASA/AFRC, and
+Apollo / Artemis II crew photography. Public domain.
+Music: original score for this episode.
+Narration: Hinglish.
+
+#moon #supermoon #nasa #space #astronomy #laser #science
+
+=====================================================================
+3. TAGS (comma-separated, ~480 chars)
+=====================================================================
+moon leaving earth, moon receding, 3.83 cm per year, lunar laser ranging,
+retroreflector, apollo 11 mirrors, supermoon december 2026, closest full moon,
+why is the moon moving away, tides and moon, length of day increasing, total
+solar eclipse last, when will eclipses end, libration, far side of the moon,
+moon facts in hindi, nasa moon, lunar science, astronomy explained, unseen
+reality, space documentary hindi, moon distance
+
+=====================================================================
+4. CHAPTERS (also embedded above)
+=====================================================================
+00:00 Opening
+00:11 The Moon Came Closest
+00:33 Mirrors on the Moon
+00:54 Millimetres
+01:14 The Measurement
+02:30 Why It Recedes
+02:50 The Day Gets Longer
+03:07 Earth Slows Down
+04:22 The Last Total Eclipse
+04:43 What a Supermoon Is
+05:02 8% Bigger
+06:18 One Face Only
+06:35 In Your Lifetime
+06:52 Three Metres
+08:08 Still Measuring
+08:27 Closing
+
+---------------------------------------------------------------------
+5. SETTINGS
+---------------------------------------------------------------------
+Category: Science & Technology
+Language: Hindi (narration is Hinglish); title/description English
+Subtitles: upload the SRT generated from the narration file
+Visibility at publish: Public
+Comments: On (the episode ends on a question — pin a reply)
+Monetisation: standard, no third-party claims (all imagery public domain,
+music original)
+End screen: link EP88 (Saturn's moons) and EP90 (Voyager 1)
+Cards: at the data-card points (near 02:00, 04:00, 06:00, 08:00)
+Playlist: "Space, measured" or the main series playlist
+
+---------------------------------------------------------------------
+6. PINNED COMMENT
+---------------------------------------------------------------------
+3.83 cm a year sounds like nothing — and then you do the arithmetic for 6,000
+years and it is 230 metres. Which number in this one surprised you most?
+
+---------------------------------------------------------------------
+7. SHORTS TO PUBLISH ALONGSIDE
+---------------------------------------------------------------------
+short1 — "The Moon is leaving" (cold open, 3.83 cm)
+short2 — "The last total eclipse" (600 million years)
+short3 — "Why the Moon is drifting" (tides)
+See ep91_shorts_reels_kit.txt for captions and hook lines.

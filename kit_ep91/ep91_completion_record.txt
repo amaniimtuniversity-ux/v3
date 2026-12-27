@@ -1,0 +1,100 @@
+EP91 — COMPLETION RECORD
+"The Moon Is Leaving Us" · Unseen Reality · Episode 91
+Completed: 27 December 2026
+
+=====================================================================
+DELIVERABLE CHECKLIST
+=====================================================================
+[X] Master MP4 — ep91_moon_is_leaving_us.mp4 (4K UHD, 8:56)
+[X] Thumbnail — ep91_thumbnail.jpg (3840x2160)
+[X] Short 1 — ep91_short1.mp4 (21.53 s, 1080x1920)
+[X] Short 2 — ep91_short2.mp4 (19.93 s, 1080x1920)
+[X] Short 3 — ep91_short3.mp4 (19.27 s, 1080x1920)
+[X] YouTube upload kit — ep91_youtube_upload_kit.txt (chapters filled)
+[X] Shorts / Reels kit — ep91_shorts_reels_kit.txt (durations filled)
+[X] Fact check + sources — ep91_fact_check_and_sources.txt (26 claims, 9 sources)
+[X] Credits and licenses — ep91_CREDITS_AND_LICENSES.txt (17 plates, all PD)
+[X] Duplicate check — ep91_duplicate_check.txt
+[X] Trend research — ep91_trend_research.txt
+[X] Narration file — ep91_narration_hinglish.txt
+[X] Release notes — ep91_release_notes.txt
+[X] Spec JSON — ur_studio/ep91_spec.json
+[X] QC contact sheet — ep91_qc_master.jpg
+[ ] YouTube upload — owner action
+[ ] Shorts upload — owner action
+
+=====================================================================
+MASTER TECHNICALS (measured with ffprobe)
+=====================================================================
+Container            MP4, faststart
+Duration             536.63 s (8 min 56.63 s)
+Video                3840x2160, 30 fps, H.264 High, 16,540 kb/s
+Audio                AAC LC, 48 kHz, stereo, 111 kb/s
+File size            1,117,281,857 bytes (1,117.3 MB)
+Loudness             -16.0 LUFS integrated, LRA 2.9 LU, true peak at or
+                     below -2.0 dBTP (ebur128 measurement)
+Chapters             16 markers, first at 00:00, last at 08:27
+
+Chapter map:
+  00:00 Opening
+  00:11 The Moon Came Closest
+  00:33 Mirrors on the Moon
+  00:54 Millimetres
+  01:14 The Measurement
+  02:30 Why It Recedes
+  02:50 The Day Gets Longer
+  03:07 Earth Slows Down
+  04:22 The Last Total Eclipse
+  04:43 What a Supermoon Is
+  05:02 8% Bigger
+  06:18 One Face Only
+  06:35 In Your Lifetime
+  06:52 Three Metres
+  08:08 Still Measuring
+  08:27 Closing
+
+=====================================================================
+BUILD FACTS
+=====================================================================
+Spec               14 chapters, 47 shots, 10 narration clips
+Plates             17 plates at 3840x2160 (from 16 source files, 5 used twice)
+Pipeline           ur_studio/build_ep.py, EP_HQ=1 EP_W=3840 EP_H=2160
+                   EP4K_CRF=21, one plate per process, sequential segments
+A/V audit          every segment 0.85-1.40 s over target (house norm);
+                   chapter markers computed from rendered segment durations,
+                   not from the spec, so the offsets are true
+Music              original synth bed (E-minor pad, 4 harmonics), mean
+                   -21.4 dB before ducking, ducked -18 dB under voice
+Voice              Hinglish, 10 clips, 130.8 s of speech total
+
+=====================================================================
+QC PERFORMED
+=====================================================================
+1. Plate contact sheet reviewed before spec write (qc91_plates.jpg).
+   Rejected: blurry Apollo hardware frame, illustrative yin-yang Moon graphic,
+   a corrupt KSC full-Moon download (re-sourced as GRC-2024-C-10111).
+2. Master frame contact sheet at 12 timestamps reviewed (ep91_qc_master.jpg):
+   no blank frames, no clipping, credits legible, no overlapping text.
+3. Thumbnail reviewed at 1100x619 (feed size) after the initial version showed
+   a hard edge from an overlay bug — fixed, then re-checked.
+4. Chapters verified to start at 00:00 with every gap above 10 s.
+5. Loudness measured on the finished file with ebur128.
+
+=====================================================================
+KNOWN DEVIATIONS
+=====================================================================
+- 4 long data-card reels (X1-X4, 75.90 s each) carry music only. That is the
+  house format from EP88-EP90 and it is what pushes the runtime to 8:56; if
+  retention on this episode dips at 01:14-02:30, the fix is shortening the
+  reels, not changing the narration.
+- The Apollo 11 site plate keeps its agency labels (used as a diagram).
+- GRAIL and far-side plates are 2.4x upscales from 1600 px.
+
+=====================================================================
+PUBLISH
+=====================================================================
+Repository  amaniimtuniversity-ux/v3
+Tag         ep91
+Release     "EP91 — The Moon Is Leaving Us"
+Assets      master, thumbnail, spec JSON, upload kit, fact check, credits,
+            trend research, release notes, completion record, QC sheet
