@@ -1,0 +1,31 @@
+EP91 — PUBLISH VERIFICATION
+Tag: ep91 · Release id: 499571794
+Repo: amaniimtuniversity-ux/v3
+Commit at publish: 58d8440
+
+RELEASE
+  URL    https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep91
+  Assets 16, all state=uploaded
+
+ASSET SIZES (bytes)
+  ep91_moon_is_leaving_us.mp4      1,117,281,857
+  ep91_thumbnail.jpg               1,102,603
+  ep91_short1.mp4                  5,997,508
+  ep91_short2.mp4                  2,928,156
+  ep91_short3.mp4                  7,539,892
+  ep91_spec.json, fact check, upload kit, shorts kit, credits,
+  duplicate check, trend research, narration, completion record,
+  release notes, QC sheet            (see release page)
+
+RANGE CHECK (curl -r 0-1023 against the download URL)
+  ep91_moon_is_leaving_us.mp4      206
+  ep91_thumbnail.jpg               206
+  ep91_short1.mp4                  206
+  ep91_fact_check_and_sources.txt  206
+
+MASTER TECHNICALS
+  536.63 s, 3840x2160, 30 fps, H.264 High 16,540 kb/s,
+  AAC 48 kHz stereo 111 kb/s, -16.0 LUFS, LRA 2.9 LU
+
+STATUS: published. Master, thumbnail and shorts verified downloadable.
+Next episode opens EP92.
