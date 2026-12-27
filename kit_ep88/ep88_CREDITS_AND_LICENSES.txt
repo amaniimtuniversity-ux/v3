@@ -1,0 +1,110 @@
+EP88 — SATURN HAS 293 MOONS
+Credits, licences and attribution
+
+All imagery is real NASA/ESA Cassini–Huygens data or NASA/JPL processed
+imagery. No artist's concepts, no AI-generated frames, no stock photography,
+no stills lifted from other YouTube channels.
+
+------------------------------------------------------------------
+1. PLATES AND CREDITS
+------------------------------------------------------------------
+
+Cassini orbiter imagery (NASA/JPL/Space Science Institute)
+  saturn_equinox     Saturn at equinox, rings edge-on        (PIA-equivalent,
+                     Cassini ISS mosaic, Wikimedia Commons file
+                     "Saturn during Equinox.jpg")
+  saturn_rings       Ring close-up, Cassini ISS              (PIA18365)
+  ring_moons         Atlas, Daphnis and Pan                  (PIA21449)
+  dione_mosaic       Dione global colour mosaic, 2010        (Cassini ISS/LPI
+                     mosaic, Commons "20121023 dione global mosaic…")
+  rhea_globe         Rhea full globe                         (PIA07763)
+  mimas              Mimas and Herschel crater               (PIA20523)
+  iapetus_glob       Iapetus dichotomy, both hemispheres     ("Global View of
+                     Iapetus' Dichotomy", Cassini ISS)
+  hyperion_fc        Hyperion, false colour                  (Cassini ISS)
+  pan                Pan and its shadow in the Encke Gap     (PIA11529)
+  phoebe_close       Phoebe close-up, June 2004              (Cassini ISS)
+  enceladus          Enceladus plume against the Sun         (PIA17198)
+  enceladus_geysers  Enceladus plumes, backlit, 2009         (Cassini ISS)
+  enceladus_crescent Enceladus crescent, 12 March 2008       (Cassini ISS)
+  titan_haze         Titan's haze layers                     (PIA17151)
+
+Cassini radar / Huygens-era surface data
+  titan_lakes        Seas and lakes on Titan, radar mosaic    (PIA11147,
+                     NASA/JPL/ASI/University of Arizona)
+
+Image processing credit where applicable: NASA/JPL-Caltech/Space Science
+Institute. Individual frame credits are reproduced on screen in the lower
+third of every shot.
+
+------------------------------------------------------------------
+2. LICENCE TERMS
+------------------------------------------------------------------
+
+NASA imagery is generally not copyrighted in the United States and may be
+reused under NASA's Media Usage Guidelines (nasa.gov/nasa-brand-center/
+images-and-media). Cassini images released through the Cassini Imaging Central
+Laboratory for Operations (CICLOPS) carry the same NASA terms with an SSI
+credit line, which is given above and on screen.
+
+The two images sourced through Wikimedia Commons (Saturn at equinox, Dione
+mosaic, Iapetus dichotomy, Hyperion false colour, Phoebe close-up) are
+public-domain NASA files hosted there; the Commons file names are listed in
+section 4 for traceability.
+
+No ESA-only, JAXA, CNSA or commercial imagery is used.
+
+------------------------------------------------------------------
+3. MUSIC AND VOICE
+------------------------------------------------------------------
+
+Score: original bed generated in the production pipeline (G-based sine drones
+at 87.31 / 130.81 / 174.61 / 261.63 Hz, brown-noise texture, tremolo, echo,
+compression). Not a library track. No Content ID registration, nothing to
+attribute, credited as "original score, Unseen Reality".
+
+Voice: synthetic Hinglish narration generated in-pipeline. Script written
+in-house and published as ep88_narration_hinglish.txt.
+
+On-screen text: English (house rule from EP86). Fonts rendered with Pillow
+from system faces; no commercial font files are redistributed.
+
+------------------------------------------------------------------
+4. SOURCE FILES AND RESOLUTION
+------------------------------------------------------------------
+
+Plate            Source pixels      Treatment
+saturn_equinox   3840 x 1859        native
+saturn_rings     1016 x 1016        upscaled 3.76x
+ring_moons       1667 x 2500        cropped, upscaled 3.09x
+dione_mosaic     3840 x 3840        cropped to 16:9
+rhea_globe       3840 x 3840        cropped to 16:9
+mimas            1020 x 1020        upscaled 3.76x
+iapetus_glob     2448 x 1200        upscaled 1.80x
+hyperion_fc      2988 x 2953        cropped
+pan              1016 x 1016        upscaled 3.78x
+phoebe_close     2050 x 2900        cropped, upscaled 1.87x
+enceladus        1275 x 719         upscaled 3.01x
+enceladus_geysers 1580 x 977        upscaled 2.43x
+enceladus_crescent 2776 x 1262      upscaled 1.71x
+titan_haze       987 x 987          upscaled 3.89x
+titan_lakes      1950 x 1935        upscaled 1.97x
+
+Five plates are upscaled by more than 3x (saturn_rings, mimas, pan,
+titan_haze, enceladus). All five are small, bright objects on black space,
+where the interpolation is hidden by the background and by the motion. They
+are listed here rather than passed off as native 4K. Lesson recorded for
+EP89: check the Cassini Image Central Laboratory and PDS for full-frame
+products before accepting a 1020 px photojournal JPEG.
+
+Wikimedia Commons file names used:
+  Saturn during Equinox.jpg
+  20121023 dione global mosaic 20100407 canale.jpg
+  PIA07763 Rhea full globe5.jpg
+  Global View of Iapetus' Dichotomy.jpg
+  Hyperion false color.jpg
+  Phoebe closeup cassini NASA.jpg
+  Enceladus - March 12 2008 (54231021259).png
+
+NASA image library IDs used:
+  PIA18365, PIA21449, PIA20523, PIA11529, PIA17198, PIA17151, PIA11147

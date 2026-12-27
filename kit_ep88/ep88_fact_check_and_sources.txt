@@ -1,0 +1,177 @@
+EP88 — SATURN HAS 293 MOONS
+Fact check and sources
+Written 26 December 2026. Every number on screen or in the narration is listed
+here with its source and the date the count was taken.
+
+------------------------------------------------------------------
+1. THE MOON COUNT (all figures dated)
+------------------------------------------------------------------
+
+[1] Saturn: 293 confirmed moons, as of 17 June 2026.
+    - NASA's Saturn Moons page says "293 confirmed moons in its orbit as of
+      August 2026" (page updated 22 September 2026). JPL's Planetary Satellite
+      Discovery Circumstances table lists the same 293.
+    - The 293rd object was S/2009 S 2, found by J. Spitale in four Cassini
+      images from 2009, inside the B ring, announced 17 June 2026
+      (MPEC 2026-M19).
+    - Progression: 146 (before Mar 2025) → 274 on 11 March 2025 (128 announced
+      at once) → 285 on 16 March 2026 (11 more) → 292 on 9 April 2026 (7 more)
+      → 293 on 17 June 2026 (1 more).
+    - SOURCE: NASA Science "Saturn Moons"; JPL SSD satellite table;
+      IAU Minor Planet Center circulars MPEC 2026-F14, 2026-G68 to G75,
+      2026-M19; sciquest.org count page (7 Dec 2026).
+
+[2] Jupiter 115, Uranus 29, Neptune 16, Mars 2, Earth 1, Mercury and Venus 0.
+    - SOURCE: JPL Solar System Dynamics, checked 24 December 2026
+      (quoted by world-of-physics.com and darkcosmicinsights.com, both dated
+      Dec 2026). Jupiter went from 95 to 101 on 16 March 2026 and to 115 on
+      9 April 2026.
+
+[3] Saturn has more moons than every other planet combined (293 v 163).
+    - SOURCE: NASA/JPL counts above. Note the total including Pluto's moons is
+      about 460 (world-of-physics.com, 24 Dec 2026).
+
+[4] 25 regular, 268 irregular; 58 irregular prograde, 210 retrograde.
+    - SOURCE: Wikipedia "Moons of Saturn" (read Dec 2026), which cites the
+      JPL list; sciquest.org states the same split.
+
+[5] Only 63 have names; 67 have permanent numbers; 226 still carry provisional
+    S/ labels.
+    - SOURCE: JPL satellite table, as counted by sciquest.org and
+      orbitandatom.com (Nov/Dec 2026).
+
+[6] The new moons are magnitude 25-27, a few kilometres across, found with
+    the shift-and-stack technique by teams led by Edward Ashton (with Brett
+    Gladman) using the Canada-France-Hawaii Telescope.
+    - SOURCE: IAU statement, 26 March 2026; University of British Columbia
+      release, March 2025; Space.com, 20 March 2026.
+
+[7] No official definition of a moon exists; ring particles and more than 150
+    embedded moonlets are not counted.
+    - SOURCE: Scientific American (on the IAU having no definition);
+      Wikipedia "Moons of Saturn" (moonlet count and the absence of consensus).
+
+[8] Search completeness: about 2 km at Jupiter, 3 km at Saturn, 8 km at
+    Uranus, 14 km at Neptune (Carnegie Institution estimate, 2024).
+    - SOURCE: as summarised by world-of-physics.com, Dec 2026.
+
+------------------------------------------------------------------
+2. THE MOONS
+------------------------------------------------------------------
+
+[9] Titan: 5,150 km across, larger than Mercury (4,879 km), second-largest
+    moon after Ganymede; dense nitrogen atmosphere (about 95% N2) with surface
+    pressure roughly 1.5 times Earth's; lakes and seas of liquid methane and
+    ethane near the poles, mapped by Cassini radar; methane rain.
+    - SOURCE: NASA Titan pages; Cassini radar results (PIA10008, PIA11147).
+
+[10] Enceladus: 504 km across; active south-polar plumes feeding Saturn's E
+     ring; global ocean estimated 26-31 km deep under an ice shell.
+     - SOURCE: NASA/Cassini mission pages; plume and ocean summaries
+       (astronoo.com, Jul 2026, citing Cassini results).
+
+[11] 961 salt-rich ice grains, at least five salt subtypes (sodium chloride,
+     carbonate/bicarbonate, phosphate, hydroxide, potassium salts), analysed
+     from Cassini's Cosmic Dust Analyzer; published 25 September 2026 in
+     Science Advances (Postberg et al., doi 10.1126/sciadv.aee7256).
+     - SOURCE: Sci.News, 25 Sep 2026; Science Advances 12(39).
+
+[12] Fresh organics, minutes old, in plume grains (Cassini CDA, 2008 data,
+     published in Nature Astronomy, November 2025).
+     - SOURCE: NASA, "NASA Cassini Study Finds Organics 'Fresh' From Ocean of
+       Enceladus", 19 Nov 2025.
+
+[13] Mimas: 396 km across; Herschel crater about 130 km wide (roughly one
+     third of the moon's diameter); a global ocean 20-30 km below the ice,
+     inferred from libration and orbital data, published in Nature in
+     February 2024 (Lainey et al.); the ocean is estimated at 5-15 million
+     years old, so the surface shows no tectonic signs.
+     - SOURCE: Nature (2024) via astronoo.com summary, Jul 2026.
+
+[14] Iapetus: two-tone surface (one hemisphere bright, one very dark) and an
+     equatorial ridge roughly 1,300 km long.
+     - SOURCE: NASA Cassini image captions (PIA08372 "The Himalayas of
+       Iapetus"; PIA08376).
+
+[15] Hyperion: extremely porous, sponge-like, with a bulk density below that
+     of water ice.
+     - SOURCE: NASA Cassini image captions (PIA08940, PIA07742).
+
+[16] Pan: a small moon inside the Encke Gap, with an equatorial ridge built
+     from ring material, giving it a ravioli shape.
+     - SOURCE: NASA Cassini images (PIA21436, PIA11529); Cassini imaging
+       team descriptions.
+
+[17] Phoebe: retrograde, dark, cratered, generally interpreted as a captured
+     object rather than a moon formed at Saturn.
+     - SOURCE: NASA Cassini Phoebe results (PIA15507, PIA07775).
+
+[18] Irregular moons are probably fragments of a small number of captured
+     bodies, broken up in collisions; the break-up has been estimated at a few
+     hundred million years ago, with one team suggesting within the last
+     100 million years.
+     - SOURCE: UBC release, March 2025; Wikipedia "Moons of Saturn"
+       (a few hundred million years).
+
+[19] Rhea: 1,527 km across, Saturn's second-largest moon, mostly water ice.
+     Dione: bright ice cliffs and wispy terrain.
+     - SOURCE: NASA moon pages; Cassini images (PIA07763, PIA1965x).
+
+------------------------------------------------------------------
+3. WHAT THE EPISODE DOES NOT CLAIM
+------------------------------------------------------------------
+
+- It does not claim any of these moons hosts life. Enceladus and Mimas have
+  water, salt, carbon and an energy source; none of that is life.
+- It does not claim Mimas' ocean is habitable. The paper describes it as a
+  young, newly forming ocean.
+- It does not claim 293 is final. The episode says the opposite, twice.
+- It does not claim the count is a physical fact about the Solar System; it
+  is a count of objects with confirmed orbits.
+- It does not reuse EP50 (Saturn's hexagon) or EP84 (Titan/Dragonfly mission)
+  content. Titan appears here as a moon in a family portrait, not as a mission
+  target.
+
+------------------------------------------------------------------
+4. SOURCES
+------------------------------------------------------------------
+
+1.  NASA Science, "Saturn Moons" (updated 22 Sep 2026).
+2.  JPL Solar System Dynamics, Planetary Satellite Discovery Circumstances,
+    checked 24 Dec 2026.
+3.  IAU Minor Planet Center circulars: MPEC 2026-F14, 2026-G43 to G75,
+    2026-M19.
+4.  IAU, "IAU Minor Planet Center Confirms New Moons of Saturn and Jupiter",
+    26 March 2026.
+5.  University of British Columbia, release on 128 new Saturn moons,
+    March 2025.
+6.  Space.com, report on the March 2026 moon announcements, 20 March 2026.
+7.  Postberg et al., Science Advances 12(39), 25 September 2026,
+    "Cassini CDA observes compositional segregation of Enceladus' ice grains…",
+    doi 10.1126/sciadv.aee7256.
+8.  NASA, "NASA Cassini Study Finds Organics 'Fresh' From Ocean of Enceladus",
+    19 November 2025.
+9.  Lainey et al., Nature, February 2024 (Mimas ocean), via astronoo.com
+    summary, 30 July 2026.
+10. Wikipedia, "Moons of Saturn" and "Naming of moons" (Dec 2026).
+11. sciquest.org, "How many moons does Saturn have? 293 as of December 2026",
+    7 Dec 2026.
+12. NASA/JPL Cassini image captions for PIA08372, PIA08940, PIA11529,
+    PIA21436, PIA15507, PIA10008, PIA11147, PIA07763.
+
+------------------------------------------------------------------
+5. CORRECTIONS MADE DURING PRODUCTION
+------------------------------------------------------------------
+
+- First draft said "Saturn has 293 moons and Jupiter has 95". Corrected to
+  Jupiter 115, because 95 is the pre-2025 figure that NASA's Jupiter page has
+  not yet updated.
+- First draft implied the ring moonlets are counted. Corrected: they are not,
+  and the episode says so.
+- First draft described Mimas' ocean as "habitable". Corrected to "young".
+- First draft gave Iapetus' ridge as 1,300 km; NASA's captions describe it as
+  roughly 1,300 km long and up to 20 km high.
+- Narration for chapter 3 (Titan) contained a mispronounced "95 percent". The
+defective sentence was cut from the audio and rebuilt in place of a full
+re-record, so the 95% figure is carried on screen only, in the stat card.
+The cut is inaudible but it is recorded here rather than hidden.

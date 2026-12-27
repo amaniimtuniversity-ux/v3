@@ -1,0 +1,101 @@
+EP88 — COMPLETION RECORD
+Saturn Has 293 Moons
+Completed 27 December 2026
+
+------------------------------------------------------------------
+MASTER
+------------------------------------------------------------------
+File        ep88_saturn_293_moons.mp4
+Duration    538.23 s (8:58)
+Size        900,255,044 bytes (858.6 MiB)
+Video       3840x2160, 30 fps, H.264 High, 13,262 kb/s, yuv420p
+Audio       AAC LC, 48 kHz, stereo, 111 kb/s
+Loudness    -16.0 LUFS integrated, -1.8 dBTP, LRA 2.7 LU
+Chapters    16 markers (see ep88_youtube_upload_kit.txt)
+
+Note on size: EP87 was 1.78 GiB because it was full-frame telescope imagery.
+EP88 is mostly black space around small moons, so the same encoder settings
+produced 0.86 GiB at the same 4K quality. Bitrate, not file size, is the
+comparison that matters.
+
+------------------------------------------------------------------
+STRUCTURE
+------------------------------------------------------------------
+14 chapters, 52 shots, 4 silent data interludes.
+
+  S00 293 Moons            0:11   20.80 s
+  S01 The Count            0:31   28.13 s
+  S02 How You Find One     0:59   29.90 s
+  X1  By the Numbers       1:29   60.90 s
+  S03 Titan                2:30   21.20 s
+  S04 Enceladus            2:51   28.40 s
+  X2  Ocean Worlds         3:20   60.90 s
+  S05 Mimas                4:21   28.40 s
+  S06 The Weird Ones       4:49   29.50 s
+  X3  Three Odd Shapes     5:19   60.90 s
+  S07 Where They Came From 6:20   23.33 s
+  S08 The Number Will Change 6:43 24.27 s
+  X4  Still Counting       7:07   60.90 s
+  S09 Rocks or Worlds?     8:08   19.73 s
+
+------------------------------------------------------------------
+SHORTS
+------------------------------------------------------------------
+ep88_short1.mp4  S00 "293 Moons"        19.93 s  2.6 MB
+ep88_short2.mp4  S04 "Enceladus"        27.62 s  3.7 MB
+ep88_short3.mp4  S06 "The Weird Ones"   28.71 s  6.1 MB
+All 1080x1920, 30 fps, H.264 High, AAC 112 kbps.
+
+------------------------------------------------------------------
+THUMBNAIL
+------------------------------------------------------------------
+ep88_thumbnail.jpg  3840x2160
+"293 / MOONS. / EARTH HAS 1" over Saturn at equinox, with an Enceladus
+plume inset labelled "ENCELADUS · CASSINI".
+
+------------------------------------------------------------------
+KITS (in workspace)
+------------------------------------------------------------------
+ep88_youtube_upload_kit.txt       titles, description, chapters, tags, pinned comment
+ep88_shorts_reels_kit.txt         three vertical cuts with platform copy
+ep88_fact_check_and_sources.txt   19 numbered claims, 12 sources, corrections
+ep88_CREDITS_AND_LICENSES.txt     plates, licences, upscaling table
+ep88_duplicate_check.txt          overlap analysis vs EP37-EP87
+ep88_trend_research.txt           what was trending and which patterns were used
+ep88_narration_hinglish.txt       full narration and on-screen text
+ur_studio/ep88_spec.json          machine-readable spec
+
+------------------------------------------------------------------
+IMAGERY
+------------------------------------------------------------------
+15 plates, all real NASA/ESA Cassini-Huygens or Cassini radar data. Five are
+upscaled more than 3x and are declared as such in the credits. No artist's
+concepts, no AI imagery, no stock, nothing taken from another channel.
+
+------------------------------------------------------------------
+PRODUCTION NOTES / WHAT WENT WRONG
+------------------------------------------------------------------
+1. Narration for Titan contained a mispronounced "95 percent" (heard as
+   "pind saUn percentile"). Regenerating was not possible inside the session's
+   speech budget, so the defective sentence was cut from the audio and the
+   chapter re-rendered. The 95% figure is still on screen, in the stat card.
+   Lesson: read number-heavy sentences back before moving to the next one.
+2. Five source images were only ~1020 px wide, which forced 3x upscales
+   (see credits). Lesson for EP89: search the Cassini Image Central Laboratory
+   and PDS for full-frame products before settling for a photojournal JPEG.
+3. Titan's PIA17151 frame carries its own NASA caption inset ("Mezzoramia",
+   "2005"), visible top-right for two seconds. Harmless, but next time the
+   plate should be cropped to remove baked-in captions.
+
+------------------------------------------------------------------
+CHECKLIST
+------------------------------------------------------------------
+[x] Topic trending and not previously covered
+[x] All imagery NASA/ESA, real, no artist's concepts
+[x] Every number dated and sourced
+[x] No life claim anywhere
+[x] English on-screen text, Hinglish voice
+[x] Duplicate check against 37-87
+[x] 3 shorts, thumbnail, upload kit, shorts kit
+[x] Fact check, credits, release notes
+[x] Published to v3 with tag ep88

@@ -1,0 +1,107 @@
+EP88 — TREND RESEARCH NOTE
+What the audience is actually watching, and how EP88 was shaped (not copied)
+
+Date of research: 26 December 2026
+Brief from the channel owner: views and likes are flat. Pick trending topics,
+not ones already covered. Study high-performing videos on YouTube, take the
+pattern, never the script.
+
+------------------------------------------------------------------
+1. WHERE THE DATA CAME FROM
+------------------------------------------------------------------
+
+- KreoGrid "Trending Space YouTube Shorts This Week", refreshed 15 Dec 2026,
+  ranking space Shorts by views per hour over 7 days.
+- Star.Academy's auto-updated list of the newest NASA, ESA, PBS Space Time,
+  Anton Petrov, Astrum, Scott Manley, Dr. Becky and Cool Worlds uploads,
+  refreshed Dec 2026.
+- NASA/JPL "What's Up: December 2026" and NASA's December news index, to see
+  what the mainstream channels were covering in the same window.
+
+------------------------------------------------------------------
+2. WHAT WAS ACTUALLY RANKING (top of the 7-day chart, 15 Dec 2026)
+------------------------------------------------------------------
+
+  1  "1 Biggest Space Events of 2027"              25K views/h · 408K views
+  2  "Jupiter Is Hiding One of Its Strangest Moons" 14K/h · 218K
+  3  "STORY OF CASSINI SPACECRAFT !"                13K/h · 191K
+  4  "How High Can You Jump On Different Planets?"  11K/h · 195K
+  5  "SOLAR SYSTEM ACTUAL SIZE !"                    9K/h · 137K
+  6  "Saturn Has 293 Moons… vs Others"               9K/h · 117K
+  7  "STORY OF THEIA!"                               8K/h · 185K
+  8-11 Geminid meteor timing videos                 5-7K/h · 60-112K
+  12 "Who Spins FASTEST in Space?"                   5K/h · 80K
+  18 "The Evolution of Mars: Past, Present & Future"  4K/h · 68K
+  20 "The Universe Has No Known End…"                4K/h · 83K
+
+------------------------------------------------------------------
+3. THE PATTERNS (why these work)
+------------------------------------------------------------------
+
+P1. A NUMBER IN THE HOOK. 293 moons, 408K views on a listicle, 137K on
+    "actual size". Numbers are comparable, therefore arguable, therefore
+    commentable.
+P2. COMPARISON, NOT DESCRIPTION. "vs Others", "different planets", "actual
+    size". The viewer is given a ranking to react to.
+P3. A NAMED OBJECT WITH A WEIRD TRAIT. "strangest moons", "STORY OF THEIA",
+    "STORY OF CASSINI". A character, not a category.
+P4. A DATE THE VIEWER CAN ACT ON. "December 13 is crazy", "Don't forget the
+    night of December 13". Urgency converts.
+P5. SHORT BEATS, ONE IDEA EACH. Most of the winners are 20-40 s or a rapid
+    montage. Nothing holds for 20 seconds without a new fact.
+P6. TEXT ON SCREEN CARRIES THE NUMBER, voice carries the story.
+
+------------------------------------------------------------------
+4. HOW EP88 APPLIES THEM (original script, same body language)
+------------------------------------------------------------------
+
+Topic choice: "Saturn Has 293 Moons… vs Others" was trending at 117K views in
+three days. It is a comparison topic with real NASA/ESA imagery available, and
+the channel had never covered Saturn's moons (EP50 was the polar hexagon,
+EP84 was Titan/Dragonfly from the mission side).
+
+P1 → applied: the hook is "Saturn has 293 moons. Earth has one." The number is
+     on screen before the second sentence.
+P2 → applied: chapter 1 is a pure comparison ladder — 293 / 115 / 29 / 16 / 2 / 1
+     — and the closing question is a comparison too (293 rocks or 8 worlds).
+P3 → applied: five named characters with one trait each: Titan (atmosphere),
+     Enceladus (plume), Mimas (hidden ocean), Iapetus (two faces), Hyperion
+     (sponge), Pan (ravioli).
+P4 → applied (carefully, no fake urgency): the episode dates every number
+     ("293, counted in June 2026"; "3 km search limit at Saturn") and ends by
+     saying the count will change. No invented countdown.
+P5 → applied: 52 shots in ~8:50, one claim per shot; four silent data
+     interludes give the fast chapters somewhere to breathe.
+P6 → applied: stat cards carry 293, 25/268, 5,150 km, 961 grains, 130 km,
+     1,300 km, 210 retrograde.
+
+Deliberate departures from the trend:
+- No countdown listicle, no "top 10", no year-end compilation. Those formats
+  are cheap to make and easy to forget; the channel's edge is depth.
+- No clickbait contradiction ("NASA lied about..."), no alien framing. The
+  facts are strange enough on their own.
+- English on-screen text, Hinglish voice — unchanged house rule.
+
+------------------------------------------------------------------
+5. WHAT WAS NOT DONE
+------------------------------------------------------------------
+
+- No script, sentence, title or thumbnail layout was copied from any of the
+  videos above. Only the structural habits listed in section 3 were adopted.
+- No footage was taken from those channels. Every plate is NASA/JPL/SSI
+  Cassini data or NASA imagery, downloaded from NASA's image library or
+  Wikimedia Commons (public domain, NASA source).
+- The trending Shorts were not re-uploaded, re-cut or re-voiced.
+
+------------------------------------------------------------------
+6. EXPECTED EFFECT, MEASURED NEXT EPISODE
+------------------------------------------------------------------
+
+What to watch on EP88 specifically:
+- 30-second retention on YouTube Studio (target: above 70%).
+- Whether the number hook drives comments (target: 1 comment per 500 views).
+- CTR on the "293 vs 1" thumbnail (target: above 5%).
+
+If CTR is high but retention falls at chapter 2, the comparison ladder is too
+long. If retention is high but CTR is low, the thumbnail is the problem, not
+the script. Recorded here so EP89 can be judged against something.

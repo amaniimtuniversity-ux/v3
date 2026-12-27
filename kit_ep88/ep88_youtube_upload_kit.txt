@@ -1,0 +1,143 @@
+EP88 — SATURN HAS 293 MOONS
+YouTube upload kit. All text English (house rule from EP86).
+
+==================================================================
+1. TITLE — pick one
+==================================================================
+A) Saturn Has 293 Moons. Earth Has 1.
+B) Saturn Has 293 Moons — and Only 8 You'd Call a World
+C) 293 Moons Around One Planet (and We Only Understand 8)
+
+Recommendation: A. The number lands first, the comparison is instant, the
+curiosity gap is the word "why" the viewer supplies themselves. 38 characters,
+fully visible on mobile.
+
+==================================================================
+2. THUMBNAIL
+==================================================================
+ep88_thumbnail.jpg (3840x2160)
+   Line 1: 293
+   Line 2: MOONS.
+   Underline strip, then in gold: EARTH HAS 1
+   Inset: Enceladus plumes, tagged "ENCELADUS · CASSINI"
+   Kicker: SATURN · EPISODE 88
+Background: Saturn at equinox, rings edge-on, full colour.
+
+==================================================================
+3. DESCRIPTION
+==================================================================
+Saturn has 293 confirmed moons. Earth has one. Jupiter, the runner-up, has
+115. More than half of Saturn's moons were confirmed in the last three years,
+and most of them are fragments a few kilometres across, found by stacking
+hundreds of telescope images on top of each other.
+
+Only eight of those 293 are worlds you would recognise. Titan has lakes of
+liquid methane and an atmosphere thicker than Earth's. Enceladus is throwing
+its own ocean into space, and Cassini flew through the spray. Mimas looks like
+the Death Star and hides an ocean barely 5 million years old. Iapetus is two
+different colours. Hyperion is a sponge. Pan is a ravioli.
+
+This episode counts them, explains how a moon gets confirmed, and ends with
+the uncomfortable part: there is no official definition of a moon, so the
+number is a date, not a fact.
+
+No artist's concepts. Every image is real Cassini/NASA data.
+
+CHAPTERS
+00:00 Opening
+00:11 293 Moons
+00:32 The Count
+01:00 How You Find One
+01:30 By the Numbers
+02:31 Titan
+02:52 Enceladus
+03:20 Ocean Worlds
+04:21 Mimas
+04:50 The Weird Ones
+05:19 Three Odd Shapes
+06:20 Where They Came From
+06:43 The Number Will Change
+07:08 Still Counting
+08:09 Rocks or Worlds?
+08:28 Closing
+
+SOURCES
+NASA Science "Saturn Moons" (updated 22 Sep 2026); JPL Solar System Dynamics
+satellite table (checked 24 Dec 2026); IAU Minor Planet Center circulars
+MPEC 2026-F14, 2026-G43 to G75, MPEC 2026-M19; IAU statement of 26 Mar 2026;
+Postberg et al., Science Advances 12(39), 25 Sep 2026 (Enceladus salt grains,
+doi 10.1126/sciadv.aee7256); NASA, "Cassini Study Finds Organics 'Fresh' From
+Ocean of Enceladus", 19 Nov 2025; Lainey et al., Nature, Feb 2024 (Mimas
+ocean); NASA/JPL Cassini image captions.
+
+IMAGE CREDITS
+NASA/JPL-Caltech/Space Science Institute (Cassini orbiter); NASA/JPL/ASI/
+University of Arizona (Titan radar). Full plate list and upscaling notes in
+ep88_CREDITS_AND_LICENSES.txt.
+
+MUSIC
+Original score generated in-pipeline. No library track, no Content ID claim.
+
+==================================================================
+4. TAGS
+==================================================================
+saturn moons, how many moons does saturn have, 293 moons, titan, enceladus,
+mimas ocean, iapetus, hyperion, pan ravioli, cassini, saturn vs jupiter,
+solar system, space documentary, nasa 2026, unseen reality, hinglish space
+
+==================================================================
+5. PINNED COMMENT
+==================================================================
+Numbers, with dates, because this count changes:
+
+• Saturn: 293 confirmed moons (NASA's figure as of August 2026; JPL list
+  checked 24 December 2026). It was 146 before March 2025.
+• Jupiter 115, Uranus 29, Neptune 16, Mars 2, Earth 1.
+• 25 regular, 268 irregular. 210 of the irregulars orbit retrograde.
+• Only 63 of the 293 have names; 226 still carry S/ labels.
+• The 293rd was S/2009 S 2, found in four Cassini images from 2009 and
+  announced on 17 June 2026.
+• There is no official definition of a moon. The ~150 ring moonlets are not
+  counted.
+• Enceladus salt result: 961 grains, at least 5 salt subtypes, Science
+  Advances, 25 Sep 2026.
+• Mimas ocean: 20-30 km below the ice, estimated 5-15 million years old
+  (Nature, 2024).
+• No life has been found anywhere in this episode. Water, salt, carbon and
+  energy are ingredients, not evidence.
+
+Full source list: ep88_fact_check_and_sources.txt.
+
+==================================================================
+6. END SCREEN / COMMUNITY
+==================================================================
+End-card line (in the video): "Which moon would you visit? Tell us below."
+Pinned question: "If you could land on one of Saturn's moons tomorrow, which
+one — and what would you look for first?"
+
+==================================================================
+7. UPLOAD SETTINGS
+==================================================================
+Category: Science & Technology
+Visibility: Public, 19:30 IST
+Language: video Hindi (Hinglish audio), title/description English
+Captions: English .srt (numbers spelled out where they are on screen)
+Monetisation: on. No Content ID risk (original score).
+Age restriction: none. Comments: on.
+
+==================================================================
+8. WHY THIS TOPIC (from the trend research)
+==================================================================
+"Saturn Has 293 Moons… vs Others" was ranking at about 9K views per hour,
+117K views in three days, on 15 December 2026. Number hook + comparison +
+named weird objects. EP88 uses the same body language with an original
+script and Cassini imagery; see ep88_trend_research.txt for the full
+pattern analysis and for what was deliberately not copied.
+
+==================================================================
+9. A/B PLAN
+==================================================================
+Day 0-2: title A, thumbnail as produced.
+Day 3: CTR below 4% → swap to title C and test a thumbnail with "293 vs 1"
+as one giant number. Retention below 45% → the comparison ladder in chapter 1
+is too long; cut chapter 2 in future episodes.

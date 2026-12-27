@@ -1,0 +1,96 @@
+EP88 — SATURN HAS 293 MOONS
+Narration script (Hinglish voice), English on-screen text
+
+--- S00 — 293 Moons  (Saturn, and everything circling it)
+   [spoken beat]
+   ON SCREEN: SATURN HAS 293 MOONS.  | Confirmed by the IAU, as counted in June 2026.
+   ON SCREEN: EARTH HAS ONE.  | Mars has 2. Jupiter has 115. Saturn has 293.
+   ON SCREEN: ONLY EIGHT ARE BIG.  | The other 285 are fragments, a few kilometres across.
+   ON SCREEN: AND ONE OF THEM IS SHOOTING WATER INTO SPACE.  | Enceladus, seen from Cassini, backlit by the Sun.
+
+--- S01 — The Count  (Saturn 293, Jupiter 115)
+   [spoken beat]
+   ON SCREEN: 293. 115. 29. 16. 2. 1.  | Saturn, Jupiter, Uranus, Neptune, Mars, Earth.
+   ON SCREEN: ONLY 25 SATELLITES ARE REGULAR.  | They orbit close, in Saturn's equatorial plane, and formed with the planet.
+   ON SCREEN: 268 ARE IRREGULAR.  | Far out, tilted, and often orbiting backwards.
+   ON SCREEN: SATURN ALONE HAS MORE MOONS THAN EVERY OTHER PLANET COMBINED.  | 293 against 163 for all the other planets.
+
+--- S02 — How You Find One  (Magnitude 27, three kilometres wide)
+   [spoken beat]
+   ON SCREEN: THE NEW ONES ARE BARELY THERE.  | Apparent magnitude 25 to 27. A few kilometres wide.
+   ON SCREEN: SO ASTRONOMERS STACK THE SKY.  | Many long exposures, shifted to follow Saturn, then added together.
+   ON SCREEN: MARCH 2025: 128 MOONS IN ONE DAY.  | The IAU confirmed them all at once. The count reached 274.
+
+--- X1 — By the Numbers  (Two numbers that matter)
+   [silent data interlude — music only]
+   • 293 confirmed moons.  — NASA's figure, as of August 2026.
+   • 25 regular. 268 irregular.  — Two different families, two different histories.
+   • Only 63 have names.  — 67 carry permanent numbers. The rest are still S/ labels.
+
+--- S03 — Titan  (Bigger than Mercury)
+   [spoken beat]
+   ON SCREEN: TITAN: 5,150 KILOMETRES.  | Wider than Mercury, and second only to Ganymede.
+   ON SCREEN: THE ONLY MOON WITH A REAL ATMOSPHERE.  | 95% nitrogen, surface pressure about 1.5 times Earth's.
+   ON SCREEN: AND LAKES ON THE SURFACE.  | Methane and ethane. It rains methane there, not water.
+   ON SCREEN: RADAR SAW THEM FIRST.  | Cassini mapped dark, flat, liquid-filled basins near the poles.
+
+--- S04 — Enceladus  (A plume you can fly through)
+   [spoken beat]
+   ON SCREEN: ENCELADUS: 504 KILOMETRES.  | And it is venting its ocean straight into space.
+   ON SCREEN: CASSINI FLEW THROUGH THE PLUMES.  | It tasted the spray without ever landing.
+   ON SCREEN: 961 SALT GRAINS, FIVE KINDS OF SALT.  | Sodium chloride, carbonate, phosphate, hydroxide, potassium.
+   ON SCREEN: AND FRESHLY MADE ORGANICS.  | Grains minutes old, carrying carbon chemistry from the ocean.
+
+--- X2 — Ocean Worlds  (Oceans under ice)
+   [silent data interlude — music only]
+   • An ocean 26-31 km deep.  — Under an ice shell, over a rocky core.
+   • And Mimas has one too.  — 20-30 km below the ice, found in 2024.
+   • Both have the ingredients.  — Water, salt, carbon, and an energy source.
+
+--- S05 — Mimas  (The Death Star with an ocean)
+   [spoken beat]
+   ON SCREEN: MIMAS LOOKS LIKE THE DEATH STAR.  | A 130-kilometre crater: one third of its own diameter.
+   ON SCREEN: AND NOTHING ELSE ON ITS SURFACE.  | No cracks, no smooth plains, no sign of an ocean.
+   ON SCREEN: UNTIL THE ORBIT GAVE IT AWAY.  | Small wobbles in its motion required a hidden, liquid layer.
+   ON SCREEN: ITS OCEAN IS 5-15 MILLION YEARS OLD.  | So young the surface has not had time to react.
+
+--- S06 — The Weird Ones  (Two faces, a sponge, a ravioli)
+   [spoken beat]
+   ON SCREEN: IAPETUS HAS TWO FACES.  | One hemisphere near-white, the other almost black.
+   ON SCREEN: AND A RIDGE 1,300 KILOMETRES LONG.  | A wall of ice running along its equator.
+   ON SCREEN: HYPERION IS A SPONGE.  | Deep pits everywhere, and a density lower than water ice.
+   ON SCREEN: PAN IS A RAVIOLI.  | A ridge of ring material piled up around its equator.
+   ON SCREEN: PHOEBE ORBITS BACKWARDS.  | Dark, cratered, and probably not born at Saturn at all.
+
+--- X3 — Three Odd Shapes  (Iapetus, Hyperion, Pan)
+   [silent data interlude — music only]
+   • One moon, two hemispheres.  — Iapetus: a boundary you can see from Earth.
+   • A moon that is mostly holes.  — Hyperion's craters have flat floors and no rims.
+   • A moon shaped by its own ring.  — An equatorial ridge, built from ring debris.
+
+--- S07 — Where They Came From  (Captured, then shattered)
+   [spoken beat]
+   ON SCREEN: MOST OF THE 293 WERE NOT BORN AT SATURN.  | They were captured, then broken apart.
+   ON SCREEN: 210 ORBIT THE WRONG WAY.  | Retrograde. Against the direction Saturn spins.
+   ON SCREEN: ONE COLLISION, A FEW HUNDRED MILLION YEARS AGO.  | The fragments scatter, and keep scattering.
+   ON SCREEN: THE COUNT IS A FOSSIL RECORD.  | Each number is a piece of one old break-up.
+
+--- S08 — The Number Will Change  (No definition of a moon)
+   [spoken beat]
+   ON SCREEN: THERE IS NO OFFICIAL DEFINITION OF A MOON.  | The IAU has never drawn the line.
+   ON SCREEN: 150 MOONLETS ARE EMBEDDED IN THE RINGS.  | They are not counted. Nobody agrees where a particle ends.
+   ON SCREEN: THE SEARCH IS NOT FINISHED.  | Complete to 3 km at Saturn. 8 km at Uranus. 14 km at Neptune.
+   ON SCREEN: SO 293 IS A DATE, NOT A FACT.  | The next survey will change it again.
+
+--- X4 — Still Counting  (Where the search stops)
+   [silent data interlude — music only]
+   • Saturn: 293. Jupiter: 115.  — Both are still growing.
+   • Rhea: 1,527 km across.  — The second-largest moon of Saturn, and almost all ice.
+   • Dione: bright ice cliffs.  — Wispy terrain, and a possible ocean deep inside.
+
+--- S09 — Rocks or Worlds?  (What gets counted)
+   [spoken beat]
+   ON SCREEN: SO WHICH NUMBER MATTERS?  | The 293, or the eight you could stand on?
+   ON SCREEN: MIMAS HIDES AN OCEAN NOBODY EXPECTED.  | Because its orbit wobbled.
+   ON SCREEN: ENCELADUS IS ALREADY THROWING ITS OCEAN AT US.  | All we have to do is catch it.
+   ON SCREEN: AND THE REST ARE STILL WAITING FOR NAMES.  | 226 of the 293 have a label, not a name.

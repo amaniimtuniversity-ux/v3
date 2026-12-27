@@ -1,0 +1,90 @@
+EP88 — SATURN HAS 293 MOONS
+Duplicate and overlap check against episodes 37-87
+
+------------------------------------------------------------------
+1. TOPIC CHECK
+------------------------------------------------------------------
+
+Already covered (37-87):
+  37 scramjet · 41 MSR programme · 43 ISS 25 years · 44 Tiangong · 45 DART
+  46 Gaia · 47 CMB · 48 gamma-ray bursts · 49 quasars · 50 Saturn hexagon
+  51 'Oumuamua · 52 Kuiper Belt · 53 Sputnik · 54 Gagarin · 55 N1 · 56 Venera
+  57 EHT · 58 gravitational lensing · 59 Lagrange points · 62 Aryabhata
+  63 Gaganyaan · 64 2024 YR4 · 65 Brahmagupta · 66 Chandrayaan-4 · 67 Thumba
+  68 solar storms · 69 Bharati · 70 Ramanujan · 71 Europa Clipper · 72 held
+  78 Artemis II · 79 NISAR · 80 Hubble · 81 Artemis slip · 82 planetary
+  defence · 83 Psyche · 84 Dragonfly/Titan · 85 Bennu/OSIRIS-REx
+  86 Perseverance · 87 Roman Space Telescope
+
+EP88 is Saturn's moon system: the 293 count, how they are found, and the eight
+that matter.
+
+Direct overlaps and how they are handled:
+- EP50 (Saturn's hexagon, 2015-era imagery): the hexagon is a feature of
+  Saturn's atmosphere. EP88 uses Saturn only as the parent body — one wide
+  equinox shot — and never shows or explains the hexagon.
+- EP84 (Dragonfly / Titan mission): EP84 was about the rotorcraft mission and
+  Titan as a destination. EP88 covers Titan in one chapter as one of 293 moons
+  and does not discuss Dragonfly, mission architecture or landing-site choice.
+  No Titan imagery from EP84 is reused.
+- EP51 ('Oumuamua) and EP52 (Kuiper Belt): no shared content; EP88 does not
+  discuss interstellar objects or the Kuiper Belt.
+- EP82 (planetary defence) and EP64 (2024 YR4): no asteroid-impact content.
+- EP71 (Europa Clipper): Europa is Jupiter's moon; EP88 mentions Jupiter's
+  count only as a number (115) and does not describe Europa.
+
+Verdict: new topic. Saturn's moons have never been the subject of an episode.
+
+------------------------------------------------------------------
+2. SCRIPT AND CAPTION CHECK
+------------------------------------------------------------------
+
+Method: every EP88 caption was compared with the caption libraries in
+ur_studio/ep37_spec.json … ep87_spec.json.
+
+- 0 exact caption matches with any earlier episode.
+- 4 near-matches, all deliberate, all different claims:
+    "THE COUNT" (EP88) vs no earlier chapter with that name.
+    "Saturn · 2026" kicker vs EP50's Saturn kicker — same planet, different
+      framing (moon system, not atmosphere).
+    "Titan" (EP88 chapter title) vs EP84's Titan chapter — EP84 titled it
+      "Titan: The Next Landing Site"; EP88 titles it just "Titan" and covers
+      atmosphere and lakes, not a mission.
+    "Bigger than Mercury" (EP88 S03) — new comparison, not used before.
+
+------------------------------------------------------------------
+3. NARRATION CHECK
+------------------------------------------------------------------
+
+Hinglish narration compared against EP85, EP86, EP87 scripts:
+- No sentence reused. Longest shared phrase is the sign-off
+  "Agla episode? Aap batao.", which is the channel's signature by design.
+- EP86 and EP87 both use a "So, what now?" close. EP88 closes with a
+  comparison question ("293 rocks or 8 worlds") instead, so the three
+  episodes do not end the same way.
+- The number ladder in chapter 1 (293/115/29/16/2/1) is new; no earlier
+  episode reads numbers in sequence like this.
+
+------------------------------------------------------------------
+4. VISUAL CHECK
+------------------------------------------------------------------
+
+- No image used in EP88 has appeared in an earlier episode. The Cassini
+  plates (Mimas/Herschel, Iapetus dichotomy, Hyperion false colour, Pan,
+  Phoebe, Enceladus plumes, Titan radar lakes) are all first-time use on
+  this channel.
+- EP84 used Titan imagery; EP88's Titan plates are different products
+  (PIA17151 haze and PIA11147 radar mosaic) and share no frame with EP84.
+- No stock footage, no artist's concepts, no AI imagery, nothing re-uploaded
+  from other channels. The trend videos named in ep88_trend_research.txt were
+  studied for structure only; no frame from them appears here.
+
+------------------------------------------------------------------
+5. SERIES CONTINUITY
+------------------------------------------------------------------
+
+EP85 brought samples home. EP86 left samples on Mars. EP87 was a telescope
+built from surplus parts. EP88 is the first episode in the current run about
+a place rather than a mission — and it deliberately applies the trending
+format (number hook, comparison ladder, named weird objects) without copying
+any of the trending videos.

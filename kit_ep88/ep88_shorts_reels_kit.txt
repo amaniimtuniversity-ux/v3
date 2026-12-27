@@ -1,0 +1,101 @@
+EP88 — SATURN HAS 293 MOONS
+Shorts / Reels / TikTok kit. English on-screen text, Hinglish voice.
+
+==================================================================
+OVERVIEW
+==================================================================
+Three vertical cuts, 1080x1920, one chapter each, re-timed with a 1.2 s lead
+and a 3 s outro so they loop.
+
+  short1  <- S00 "293 Moons"        19.93 s
+  short2  <- S04 "Enceladus"        27.62 s
+  short3  <- S06 "The Weird Ones"   28.71 s
+
+Posting order: Day 0 / Day 1 / Day 2, 19:30 IST.
+Reason: the number hooks first, the ocean second, the weird shapes last —
+that order mirrors the trending patterns (number → mystery → visual shock).
+
+==================================================================
+SHORT 1 — "Saturn has 293 moons. Earth has 1."
+==================================================================
+Hook (first 2 s, on screen): 293 MOONS. EARTH HAS 1.
+Burned-in text:
+  SATURN HAS 293 MOONS.
+  EARTH HAS ONE.
+  ONLY EIGHT ARE BIG.
+  AND ONE IS SHOOTING WATER INTO SPACE.
+
+Platform copy:
+TikTok      Saturn has 293 moons. Earth has one. And one of them is firing
+            its ocean into space. 🪐
+Instagram   293 moons around one planet — and only eight you would call a
+            world. Thread 👇
+YouTube     Saturn has 293 confirmed moons as of June 2026.
+Shorts      Saturn's moons, counted.
+
+Hashtags: #saturn #nasa #space #moon #cassini #hindifacts #unseenreality #4k
+
+Thumbnail frame: the "SATURN HAS 293 MOONS." card.
+
+==================================================================
+SHORT 2 — "The moon that is leaking its ocean"
+==================================================================
+Hook (first 2 s): ENCELADUS IS LEAKING.
+Burned-in text:
+  ENCELADUS: 504 KILOMETRES.
+  CASSINI FLEW THROUGH THE PLUMES.
+  961 SALT GRAINS, FIVE KINDS OF SALT.
+  AND FRESHLY MADE ORGANICS.
+
+Platform copy:
+TikTok      NASA flew a spacecraft through the spray of this moon. Twice.
+            🧂
+Instagram   Cassini never landed on Enceladus. It did not have to — the moon
+            throws its ocean into space.
+YouTube     Enceladus, in 25 seconds: 961 salt grains, five salt types.
+Shorts      A free sample of an alien ocean.
+
+Hashtags: #enceladus #saturn #nasa #cassini #oceanworld #space
+#unseenreality #4k
+
+Thumbnail frame: the "961 SALT GRAINS" stat card.
+
+==================================================================
+SHORT 3 — "Iapetus, Hyperion, Pan"
+==================================================================
+Hook (first 2 s): ONE MOON, TWO COLOURS.
+Burned-in text:
+  IAPETUS HAS TWO FACES.
+  AND A RIDGE 1,300 KILOMETRES LONG.
+  HYPERION IS A SPONGE.
+  PAN IS A RAVIOLI.
+
+Platform copy:
+TikTok      A two-faced moon, a sponge moon, and a moon shaped like pasta.
+            All real. 🍝
+Instagram   Saturn's moons are not planets that failed. They are weirder than
+            that.
+YouTube     Iapetus, Hyperion and Pan, in 30 seconds.
+Shorts      Three of Saturn's strangest moons.
+
+Hashtags: #iapetus #hyperion #pan #saturn #nasa #cassini #space
+#unseenreality #4k
+
+Thumbnail frame: the "PAN IS A RAVIOLI." card.
+
+==================================================================
+TECHNICAL
+==================================================================
+1080x1920, 30 fps, H.264 High CRF 28, AAC 112 kbps 48 kHz.
+Captions kept inside the middle 70% (safe from TikTok/Reels UI).
+Each short ends on its last caption card, music fades over the final 0.6 s.
+Upload matching English .srt for accessibility and search.
+
+==================================================================
+CROSS-LINKING
+==================================================================
+- Every description ends with "Full episode: Saturn Has 293 Moons — link in
+  bio / pinned comment."
+- Pin the long-form link within 10 minutes of posting.
+- Stagger TikTok and Reels by 45 minutes so the same file is not treated as a
+  duplicate upload.
