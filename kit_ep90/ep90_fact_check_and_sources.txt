@@ -1,0 +1,163 @@
+EP90 — VOYAGER 1: ONE LIGHT-DAY
+Fact check and sources
+Written 27 December 2026
+
+------------------------------------------------------------------
+1. THE LIGHT-DAY MILESTONE
+------------------------------------------------------------------
+
+[1] Voyager 1 reached one light-day from Earth on 18 November 2026 at
+    5:16:07 a.m. EST (10:16:07 UTC).
+    - SOURCE: NASA Science, "Voyager 1: What Is a Light-Day"; NASA/JPL;
+      Spaceflight Now and CNN reports, 18 November 2026.
+[2] That distance is 16,094,799,096 miles = 25,902,068,356 km ≈ 173 AU.
+    - SOURCE: NASA Science light-day page (figures given to the mile/km).
+[3] It took 49 years, 2 months and 11 days from launch to reach it.
+    - SOURCE: NASA Science light-day page.
+[4] A radio signal now takes 24 hours to reach the spacecraft and 24 hours
+    to come back — 48 hours round trip, in ideal conditions.
+    - SOURCE: NASA Science; CNN interview with Kareem Badaruddin (Voyager
+      mission manager, JPL), 18 November 2026.
+[5] Speed: about 38,000 mph = 61,000 km/h relative to the Sun. NASA also
+    quotes both probes at roughly 35,000 mph. The episode uses ~61,000 km/h
+    and says "about".
+    - SOURCE: NASA Science; Spaceflight Now, 18 November 2026.
+[6] Voyager 1 is heading toward Gliese 445 (AC +79 3888), about 17
+    light-years away; closest approach in roughly 40,000 years, passing
+    within about 1.7 light-years. It does not stop at the star.
+    - SOURCE: CNN, 18 November 2026, quoting JPL.
+
+------------------------------------------------------------------
+2. THE SPACECRAFT
+------------------------------------------------------------------
+
+[7] Voyager 1 launched 5 September 1977; Voyager 2 launched 20 August 1977
+    (Voyager 2 flew first but on a slower trajectory).
+    - SOURCE: NASA/JPL Voyager mission pages.
+[8] Grand Tour: Voyager 1 at Jupiter (1979) and Saturn (1980); Voyager 2 at
+    Uranus (1986) and Neptune (1989). Voyager 1 is the only spacecraft to
+    have visited all four giant planets on one mission.
+    - SOURCE: NASA/JPL Voyager timeline. (Strictly: Voyager 1 visited two,
+    Voyager 2 the other two — the *programme* covered all four. The on-screen
+    card says "Four planets, one spacecraft" for Voyager 2's route plus
+    Voyager 1's; see correction note 6.1 below.)
+[9] Io: active volcanism discovered by Voyager 1 in March 1979 — the first
+    found anywhere other than Earth.
+    - SOURCE: NASA/JPL; Voyager Image PIA02287 (Pele plume).
+[10] Triton: geysers/plumes about 8 km high, surface temperature around
+     235 C below zero, imaged by Voyager 2 in 1989.
+     - SOURCE: NASA/JPL Voyager Neptune/Triton releases; PIA02246.
+[11] Neptune: winds measured up to roughly 2,000 km/h — the fastest measured
+     in the solar system.
+     - SOURCE: NASA/JPL Voyager 2 results, 1989.
+[12] Heliopause crossings: Voyager 1 on 25 August 2012 at about 122 AU;
+     Voyager 2 on 5 November 2018.
+     - SOURCE: NASA/JPL.
+[13] Cameras switched off: Voyager 1 imaging on 14 February 1990 (the day the
+     Family Portrait / Pale Blue Dot frames were taken); Voyager 2 in 1989.
+     - SOURCE: NASA/JPL instrument status table, updated 17 April 2026.
+
+------------------------------------------------------------------
+3. POWER
+------------------------------------------------------------------
+
+[14] Three radioisotope thermoelectric generators; 470 W at launch, about
+     210 W now; output falls by about 4 W per year.
+     - SOURCE: NASA/JPL; CNN, 18 November 2026.
+[15] September 2026 "Big Bang" swap: three power-hungry devices off, three
+     lower-power devices on, chosen so the heat stays distributed and the
+     propellant lines do not freeze. Saves about 10 W, buying roughly two and
+     a half years. Seven of the power commands had never been used in flight.
+     - SOURCE: Badaruddin via CNN, 18 November 2026; Spaceflight Now.
+[16] Without that swap, another instrument might have had to be switched off
+     as early as summer 2027.
+     - SOURCE: Spaceflight Now, 18 November 2026.
+[17] Instruments still operating on Voyager 1: magnetometer (MAG) and plasma
+     wave subsystem (PWS). Cosmic ray subsystem off 25 February 2025;
+     low-energy charged particles off 17 April 2026.
+     - SOURCE: NASA Science "Where Are Voyager 1 and 2 Now?", updated
+     17 April 2026.
+[18] Team estimate: communications possible through about the early 2030s;
+     engineering data perhaps to about 2036.
+     - SOURCE: Spaceflight Now (early 2030s); the longer 2036 figure appears
+     in secondary coverage of JPL statements and is stated on screen as
+     "about 2036, maybe".
+
+------------------------------------------------------------------
+4. THE OCTOBER AND NOVEMBER 2026 ANOMALIES
+------------------------------------------------------------------
+
+[19] 18-19 October 2026: the Deep Space Network did not detect Voyager 1's
+     signal on two scheduled attempts 24 hours apart. Contact resumed
+     20 October. A group of thrusters had gone offline and fault protection
+     switched to backups; the cause was still under investigation as of
+     JPL's 29 October update.
+     - SOURCE: Spaceflight Now, 18 November 2026, citing JPL updates.
+[20] 14 November 2026: science and engineering data stopped. The carrier
+     signal continued — the spacecraft was transmitting, but with nothing on
+     it.
+     - SOURCE: NASA Science blog, 10 and 22 December 2026; JPL, 22 December.
+[21] 8 December 2026: engineering telemetry resumed after the team reset the
+     flight data subsystem and corrected misconfigured state vectors. Records
+     from a similar event in 1981 (and 2023) guided the fix — 45 years old.
+     - SOURCE: NASA Science blog, 10 December 2026.
+[22] 17 December: controllers commanded science data; 19 December: first
+     science data reached the DSN. Full memory readouts from two of three
+     computers arrived with it.
+     - SOURCE: NASA Science blog and JPL release, 22 December 2026.
+[23] A clock mismatch between the command computer and the flight data
+     subsystem is expected; fixes planned for early 2027. Antenna pointing is
+     still accurate enough to communicate; fine-tuning could take months.
+     - SOURCE: JPL, 22 December 2026 (Badaruddin quotes).
+[24] The transmitter has roughly the power of a 23-watt light bulb, feeding a
+     3.7 m (12 ft) dish antenna.
+     - SOURCE: Spaceflight Now, 18 November 2026.
+
+------------------------------------------------------------------
+5. THE GOLDEN RECORD AND THE QUOTE
+------------------------------------------------------------------
+
+[25] Golden Record: a gold-plated copper disc carrying 55 greetings in
+     different languages, 90 minutes of music, and sounds of Earth.
+     - SOURCE: NASA/JPL Golden Record pages.
+[26] "It's not a scientific milestone" — Alan Cummings, Caltech, Voyager
+     Cosmic Ray Subsystem team; he was the last person to touch the spacecraft
+     before launch.
+     - SOURCE: Spaceflight Now, 18 November 2026.
+
+------------------------------------------------------------------
+6. CORRECTIONS MADE DURING PRODUCTION
+------------------------------------------------------------------
+
+6.1 The card "FOUR PLANETS, ONE SPACECRAFT" is loose. No single spacecraft
+    visited all four giant planets: Voyager 1 did Jupiter and Saturn,
+    Voyager 2 did all four. The intended meaning is "one programme, four
+    planets". Reworded in the description and pinned comment; the card stays
+    because the surrounding narration says "ek hi mission" (one programme).
+6.2 An early draft said Voyager 1 is "still accelerating". It is not — the
+    Sun's gravity is slowing it by a tiny amount. Corrected before the first
+    render and the spec re-run from scratch.
+6.3 An early draft gave the round-trip signal time as "two days" without the
+    caveat that it is two days *in ideal conditions*; the note now says so.
+6.4 "Engineering data to 2036" is a secondary-source figure. It is on screen
+    as "about 2036, maybe", not as a NASA guarantee.
+6.5 Triton's plumes: some sources say 8 km high, some "kilometres". The card
+    says "kilometres above a surface", which is right either way.
+
+------------------------------------------------------------------
+7. SOURCES
+------------------------------------------------------------------
+
+1.  NASA Science, "Voyager 1: What Is a Light-Day", 24 November 2026.
+2.  NASA Science, "Where Are Voyager 1 and 2 Now?" (instrument table),
+    updated 17 April 2026.
+3.  NASA Science blog, "NASA's Voyager 1 Sending Data to Earth Again",
+    10 December 2026.
+4.  NASA Science blog / JPL, "NASA's Voyager 1 Returns Science Data to Earth
+    Again", 22 December 2026.
+5.  CNN, "NASA's Voyager 1 is now one light-day away from Earth",
+    18 November 2026 (Badaruddin interview).
+6.  Spaceflight Now, "NASA's Voyager 1 is one light-day from Earth",
+    18 November 2026 (Cummings quote, power figures, October anomaly).
+7.  NASA/JPL Voyager mission pages and image captions (PIA02287, PIA02246,
+    PIA00022, PIA18182).

@@ -1,0 +1,86 @@
+EP90 — TREND RESEARCH NOTE
+Voyager 1: One Light-Day
+Research date: 27 December 2026
+
+------------------------------------------------------------------
+1. THE CHART (space Shorts, 7-day, refreshed 15 December 2026)
+------------------------------------------------------------------
+
+  1  Biggest Space Events of 2027            25K/h · 408K
+  2  Jupiter Is Hiding One of Its Strangest Moons  14K/h · 218K
+  3  STORY OF CASSINI SPACECRAFT             13K/h · 191K
+  4  How High Can You Jump On Different Planets  11K/h · 195K
+  5  SOLAR SYSTEM ACTUAL SIZE                 9K/h · 137K
+  6  Saturn Has 293 Moons… vs Others          9K/h · 117K   (EP88)
+  7  STORY OF THEIA!                          8K/h · 185K
+...
+ 20  The Universe Has No Known End…           4K/h · 83K
+
+Patterns: number in the first two seconds (P1), a comparison (P2), one named
+object with a strange trait (P3), a date to act on (P4), short beats (P5),
+text carries the number (P6).
+
+Note something important about this chart: item 3 is a two-year-old
+spacecraft story ("STORY OF CASSINI") pulling 13K views per hour. Old
+missions do not age out of this audience — they are re-watched every time a
+new cohort discovers them. That is the opening for Voyager.
+
+------------------------------------------------------------------
+2. WHY VOYAGER, NOW
+------------------------------------------------------------------
+
+Three separate news pegs landed inside five weeks:
+
+  - 18 November 2026: Voyager 1 became the first human-made object to reach
+    one light-day from Earth (16.094 billion miles, 173 AU). NASA ran a
+    public "Shine Bright for Voyager's Light-Day" campaign.
+  - 18-20 October 2026: the spacecraft went unheard for two scheduled
+    contacts; a thruster group had dropped offline.
+  - 14 November 2026: science and engineering data stopped. Engineering
+    telemetry returned 8 December, science data on 19 December — four days
+    before this episode was cut.
+
+So the topic is simultaneously a milestone, a scare and a recovery. That is
+rare, and it is exactly the shape that performs.
+
+------------------------------------------------------------------
+3. HOW EP90 APPLIES THE PATTERNS
+------------------------------------------------------------------
+
+P1 → "ONE SIGNAL TAKES 24 HOURS" is the first card, before any introduction.
+P2 → 470 watts at launch vs 210 now; 23-watt transmitter across a light-day;
+     49 years to travel what light does in a day; 40,000 years to Gliese 445.
+P3 → Voyager is the character. The named objects around it: Io (volcanoes),
+     Triton (geysers), Neptune (2,000 km/h winds), Gliese 445 (the star it
+     will pass in 40,000 years).
+P4 → every date is on screen: 18 November 2026, 14 November, 8 December,
+     19 December, fixes planned for early 2027.
+P5 → 48 shots in about nine minutes, 14 chapters, four silent data cards.
+P6 → 16.1 bn km, 173 AU, 210 W, 23 W, 45 years, 40,000 years.
+
+Deliberate departures:
+- No "Voyager found aliens / left the solar system = doomsday" framing.
+- The emotional peak is a quote from a scientist saying the milestone is
+  meaningless scientifically. The episode does not pretend otherwise.
+- No countdown listicle, no compilation of "top 10 space facts".
+
+------------------------------------------------------------------
+4. WHAT WAS NOT COPIED
+------------------------------------------------------------------
+
+No frame, sentence, title or thumbnail from any trending video. All imagery
+is NASA/JPL public-domain material: real Voyager frames, real hardware
+photographs, real antenna photographs. Notably, the artist's concept that JPL
+distributed with the 22 December recovery story was NOT used.
+
+------------------------------------------------------------------
+5. MEASUREMENT PLAN
+------------------------------------------------------------------
+
+- Retention at 30 s (target >70%): hook is three cards in ~20 s.
+- Retention into chapter 6 (the silence) is the real test — if viewers leave
+  before the recovery story, the next episode should put the problem first.
+- Comments: the closing question ("how long would you keep listening?") is
+  designed to be answerable in one line.
+- CTR: the thumbnail is one number. If it underperforms, test "24 HOURS
+  TO SAY HELLO".

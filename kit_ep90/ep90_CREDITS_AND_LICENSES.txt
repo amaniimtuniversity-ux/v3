@@ -1,0 +1,119 @@
+EP90 — VOYAGER 1: ONE LIGHT-DAY
+Credits, licences and attribution
+
+All imagery is real NASA/JPL mission data or NASA/JPL hardware photography.
+No artist's concepts, no stock, no AI imagery, nothing from another channel.
+
+------------------------------------------------------------------
+1. THE ONE IMAGE THAT WAS NOT USED
+------------------------------------------------------------------
+
+JPL's 22 December 2026 release on the science-data recovery carried an
+artist's concept of a Voyager probe drifting through a nebula. That image is
+attractive, on-brand and free to use — and it is a painting, not data. It was
+deliberately not used, including in the thumbnail. The channel rule (real
+imagery only) is worth more than a pretty frame.
+
+------------------------------------------------------------------
+2. PLATES
+------------------------------------------------------------------
+
+plate             content                                 credit
+pale_blue_dot     Earth as a single pixel, 14 Feb 1990    NASA/JPL-Caltech
+pale_dot_zoom     centre crop of the same frame, dot      NASA/JPL-Caltech
+                  enlarged (our crop, no invented detail)
+dsn_goldstone     Goldstone Deep Space Communications     NASA/JPL-Caltech
+                  Complex at dawn
+dsn_34m           34-metre DSN antennas, Goldstone        NASA/JPL-Caltech
+                  (PIA26777 panorama)
+vibration         Voyager spacecraft in vibration test    NASA/JPL-Caltech
+                  (GPN-2003-000008)
+launch            Voyager 2 launch, Titan IIIE-Centaur,   NASA/JPL-Caltech
+                  20 August 1977 (PIA01480)
+encapsulation     Voyager 2 encapsulation before launch   NASA/JPL-Caltech
+                  (PIA21743)
+rtg               Voyager's radioisotope thermoelectric   NASA/JPL-Caltech
+                  generator (PIA25782)
+jupiter_grs       Jupiter's Great Red Spot, Voyager 1     NASA/JPL
+                  (PIA00022)
+io_pele           Io's Pele volcano, Voyager colour       NASA/JPL/USGS
+                  mosaic
+uranus            Uranus from Voyager 2 (PIA18182)        NASA/JPL
+neptune           Neptune from Voyager 2                  NASA/JPL
+triton            Triton, Voyager 2 colour mosaic         NASA/JPL/USGS
+triton_geyser     Triton's geysers/plume deposits         NASA/JPL/USGS
+golden_record     The Golden Record cover                 NASA/JPL-Caltech
+golden_etch       Etching of the record's cover diagrams  NASA/JPL-Caltech
+
+------------------------------------------------------------------
+3. LICENCE
+------------------------------------------------------------------
+
+NASA content is generally not protected by copyright in the United States and
+may be used under NASA's Media Usage Guidelines
+(nasa.gov/nasa-brand-center/images-and-media). Credit is given on screen in
+the lower third of every shot and in the video description.
+
+Some Voyager planetary images are credited NASA/JPL/USGS in the original
+captions (Io, Triton); that joint credit is preserved here and on screen.
+
+The Golden Record photographs are NASA/JPL photographs of NASA hardware.
+
+No ESA, JAXA, CNSA, commercial or third-party imagery is used. No ESA
+material was needed for this episode.
+
+------------------------------------------------------------------
+4. RESOLUTION AND UPSCALING
+------------------------------------------------------------------
+
+plate             source px      treatment
+pale_blue_dot     3840x3800      native (Commons 4400 px version)
+pale_dot_zoom     1600x900 crop  upscaled 2.40x, sharpened
+dsn_goldstone     3840x2560      native
+dsn_34m           2200x981       upscaled 2.20x
+vibration         2258x2788      upscaled 1.70x (portrait crop)
+launch            2012x2994      upscaled 1.91x (portrait crop)
+encapsulation     1760x2227      upscaled 2.18x (portrait crop)
+rtg               7074x8974      downscaled 0.54x
+jupiter_grs       2798x2030      upscaled 1.37x
+io_pele           2625x1840      upscaled 1.46x
+uranus            1720x1720      upscaled 2.23x
+neptune           2200x2200      upscaled 1.75x
+triton            3840x3840      cropped to 16:9
+triton_geyser     2896x1796      upscaled 1.33x
+golden_record     2215x2215      upscaled 1.73x
+golden_etch       2332x2222      upscaled 1.65x
+
+Nine plates are upscaled; four exceed 2x (dsn_34m, pale_dot_zoom, uranus,
+encapsulation). All four are either hardware photography or a deliberately
+enlarged crop, where softness reads as grain rather than as blur. Declared
+here rather than hidden. The 1977 Voyager photographic record simply does not
+exist at 4K — the honest options are to upscale or to not show the hardware.
+
+pale_dot_zoom is our own crop of the NASA frame, centred on the pixel that is
+Earth (x 2283, y 1975 in the 3840x3800 source). No detail was added; the
+contrast was raised slightly so the dot survives video compression.
+
+------------------------------------------------------------------
+5. MUSIC AND VOICE
+------------------------------------------------------------------
+
+Score: original bed generated in-pipeline for this episode — D-based sine
+drones at 73.42 / 146.83 / 174.61 / 220 Hz, brown-noise texture, tremolo,
+echo, compression. Deliberately slower and lower than EP88 and EP89,
+because the subject is a machine running out of power. Not a library track,
+nothing to clear, no Content ID registration.
+
+Voice: synthetic Hinglish narration generated in-pipeline. Script written
+in-house and published as ep90_narration_hinglish.txt.
+
+On-screen text: English (house rule from EP86).
+
+------------------------------------------------------------------
+6. QUOTES
+------------------------------------------------------------------
+
+One direct quote is used, attributed on screen: Alan Cummings (Caltech) that
+the light-day is "not a scientific milestone", as reported by Spaceflight Now
+on 18 November 2026. It is quoted once, in context, and the episode agrees
+with him rather than contradicting him.

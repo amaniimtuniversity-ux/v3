@@ -1,0 +1,82 @@
+EP90 — VOYAGER 1: ONE LIGHT-DAY
+Narration script (Hinglish voice). English on-screen text.
+
+--- S00 — One Light-Day  (16.1 billion km from home)
+   • ONE SIGNAL TAKES 24 HOURS.  |  And the reply takes another 24 hours to come back.  [24 h]
+   • THIS IS THE FURTHEST ANYTHING HUMAN HAS GONE.  |  16.1 billion km. One light-day. First reached 18 November 2026.  [16.1 bn km]
+   • IT LEFT IN 1977.  |  Voyager 1 launched 5 September 1977. Voyager 2 went first.  [1977]
+   • AND IT IS STILL TALKING.  |  Two science instruments, one radio carrier, one receiver on Earth.  [still]
+
+--- S01 — How Far  (173 AU, and still moving)
+   • ONE LIGHT-DAY: 25.9 BILLION KM.  |  The distance light travels in 24 hours. Voyager 1 crossed it on 18 November 2026, at 10:16 UTC.  [25.9 bn km]
+   • IT TOOK 49 YEARS TO GET THERE.  |  Launched September 1977, one light-day in November 2026.  [49]
+   • RIGHT NOW: 173 AU FROM THE SUN.  |  Coasting outward at about 61,000 km/h. The Sun's gravity still pulls, just barely.  [173 AU]
+
+--- S02 — The Grand Tour  (Jupiter, Saturn, Uranus, Neptune)
+   • JUPITER, 1979.  |  The Great Red Spot, and storms that had never been seen close up.  [1979]
+   • IO HAD VOLCANOES.  |  The first active volcanism found anywhere except Earth. Voyager 1, March 1979.  [first]
+   • URANUS, 1986.  |  Voyager 2 found new moons and two more rings.  [1986]
+   • TRITON, 1989.  |  A frozen world at the edge, with a surface younger than its craters.  [1989]
+
+--- S03 — What It Found  (Volcanoes, geysers, rings)
+   • TRITON HAS GEYSERS.  |  Dark plumes rising kilometres above a surface at -235 C.  [geysers]
+   • NEPTUNE HAS THE FASTEST WINDS MEASURED.  |  Up to about 2,000 km per hour, seen by Voyager 2 in 1989.  [2,000]
+   • FOUR PLANETS, ONE SPACECRAFT.  |  The only mission to visit all four giant planets. It has not been repeated.  [4]
+
+--- X1 — The Numbers  (1977 to 2026)
+   [silent data interlude — music only]
+   • 16.1 billion km.  |  One light-day from Earth, reached 18 November 2026.  [16.1 bn]
+   • 49 years, 2 months, 11 days.  |  The time between launch and one light-day.  [49]
+   • 173 AU from the Sun.  |  Roughly four times Neptune's distance, and still climbing.  [173]
+
+--- S04 — Interstellar Space  (Across the heliopause)
+   • AUGUST 2012: OUT OF THE HELIOSPHERE.  |  Voyager 1 crossed the heliopause at about 122 AU. No solar wind beyond.  [2012]
+   • NOVEMBER 2018: VOYAGER 2 FOLLOWED.  |  Both probes are now in interstellar space, on different paths.  [2018]
+   • ONLY TWO INSTRUMENTS ARE LEFT ON.  |  The magnetometer and the plasma wave subsystem, on Voyager 1.  [2]
+
+--- S05 — Running Out of Power  (210 watts and falling)
+   • POWER FALLS BY 4 WATTS A YEAR.  |  Three radioisotope generators: 470 watts at launch, about 210 now.  [470 W]
+   • EVERY WATT IS BUDGETED.  |  Heaters and instruments are switched off in a careful order.  [watts]
+   • SEPTEMBER 2026: THE "BIG BANG" SWAP.  |  Three devices off, three weaker ones on — 10 watts saved, about two and a half years bought.  [10 W]
+   • NOTHING ON BOARD LANDS OR DOCK OR RETURNS.  |  It just keeps going, and keeps being pointed at Earth.  [one way]
+
+--- X2 — Every Watt  (Four watts a year)
+   [silent data interlude — music only]
+   • 210 watts.  |  About two light bulbs, fifty years from home.  [210 W]
+   • 4 watts a year.  |  The plutonium is decaying. Nothing can stop it.  [-4 W]
+   • Two instruments left.  |  Magnetometer: on. Plasma wave: on. The rest: off.  [2]
+
+--- S06 — The Silence  (November to December 2026)
+   • 14 NOVEMBER 2026: THE DATA STOPPED.  |  Not the signal. Just the data inside it.  [14 Nov]
+   • THE CARRIER KEPT ARRIVING.  |  A carrier with nothing on it. The team knew it was alive, not what it was doing.  [carrier]
+   • THE FIX CAME FROM 1981.  |  Documentation from a similar failure 45 years earlier.  [1981]
+   • 8 DECEMBER: TELEMETRY. 19 DECEMBER: SCIENCE.  |  The flight data subsystem was reset, its state vectors corrected.  [Dec 8]
+
+--- S07 — The Link  (Forty-eight hours round trip)
+   • THE 70-METRE DISHES LISTEN.  |  NASA's Deep Space Network: Goldstone, Madrid, Canberra.  [70 m]
+   • THE TRANSMITTER IS 23 WATTS.  |  A fridge light, aimed across a light-day.  [23 W]
+   • SO THERE IS NO REAL-TIME CONTROL.  |  Send Monday, hear Wednesday. Every command is checked twice.  [no]
+
+--- X3 — Two Days  (Send Monday, hear Wednesday)
+   [silent data interlude — music only]
+   • One day out.  |  A command takes 24 hours to arrive.  [24 h]
+   • One day back.  |  The reply takes another 24 hours.  [24 h]
+   • A record, for whoever finds it.  |  The Golden Record: 55 languages, 90 minutes of music.  [55]
+
+--- S08 — The Long Goodbye  (Gliese 445, in 40,000 years)
+   • COMMUNICATIONS UNTIL ABOUT THE EARLY 2030s.  |  That is the team's own estimate, and it keeps being revised.  [early]
+   • ENGINEERING DATA TO ABOUT 2036.  |  Then the transmitter can no longer reach us.  [2036]
+   • IN 40,000 YEARS: GLIESE 445.  |  Closest approach about 1.7 light-years. It will not arrive; it will pass.  [40,000]
+   • AND IT HAS NO PROGRAMME TO RETURN.  |  No camera, no way home, nobody inside.  [no]
+
+--- X4 — What Is Left  (Two instruments, one record)
+   [silent data interlude — music only]
+   • Gliese 445.  |  17 light-years away, and moving toward us.  [17 ly]
+   • 55 greetings.  |  On a gold-plated copper disc, with a stylus.  [55]
+   • One spacecraft.  |  Four planets. Forty-nine years. One light-day.  [1]
+
+--- S09 — A Very Small Voice  (23 watts across a light-day)
+   • ONE SCIENTIST CALLED IT A NON-MILESTONE.  |  Alan Cummings: no scientific first happened on 18 November.  [not]
+   • HE IS RIGHT. NOTHING CHANGED.  |  The spacecraft did not know it had crossed a number we invented.  [nothing]
+   • WHAT CHANGED IS THE DISTANCE.  |  A machine from 1977 is out there, still answering.  [1977]
+   • HOW LONG WOULD YOU KEEP LISTENING?  |  Tell us below — and say which instrument you would keep on.  [your]

@@ -1,0 +1,110 @@
+EP90 — COMPLETION RECORD
+Voyager 1: One Light-Day
+Completed 27 December 2026
+
+------------------------------------------------------------------
+MASTER
+------------------------------------------------------------------
+File        ep90_voyager_one_light_day.mp4
+Duration    542.47 s (9:02)
+Size        836,076,533 bytes
+Video       3840x2160, 30 fps, H.264 High, 12,209 kb/s, yuv420p
+Audio       AAC LC, 48 kHz, stereo, 111 kb/s
+Loudness    -15.9 LUFS integrated, -2.0 dBTP, LRA 3.1 LU
+Chapters    16 markers
+
+Encoded at CRF 22, not 20, to hold the file near 800 MB: the plates are
+bright, grainy hardware photographs and a 4K frame of Voyager-era spacecraft
+imagery does not benefit from the extra bits.
+
+------------------------------------------------------------------
+STRUCTURE
+------------------------------------------------------------------
+14 chapters, 48 shots, 4 silent data interludes (73.9 s each).
+
+  S00 One Light-Day          0:11  20.13 s
+  S01 How Far                0:31  21.20 s
+  S02 The Grand Tour         0:52  20.40 s
+  S03 What It Found          1:12  20.30 s
+  X1  The Numbers            1:33  73.90 s
+  S04 Interstellar Space     2:46  19.60 s
+  S05 Running Out of Power   3:06  23.33 s
+  X2  Every Watt             3:29  73.90 s
+  S06 The Silence            4:43  21.33 s
+  S07 The Link               5:05  17.70 s
+  X3  Two Days               5:22  73.90 s
+  S08 The Long Goodbye       6:36  20.13 s
+  X4  What Is Left           6:56  73.90 s
+  S09 A Very Small Voice     8:10  21.73 s
+
+------------------------------------------------------------------
+SHORTS
+------------------------------------------------------------------
+ep90_short1.mp4  S00 "One Light-Day"         19.27 s  3.7 MB
+ep90_short2.mp4  S06 "The Silence"           20.58 s  5.7 MB
+ep90_short3.mp4  S05 "Running Out of Power"  22.47 s  7.1 MB
+
+------------------------------------------------------------------
+THUMBNAIL
+------------------------------------------------------------------
+ep90_thumbnail.jpg  3840x2160
+"ONE / LIGHT-DAY." with gold "24 HOURS TO SAY HELLO", over the real Pale Blue
+Dot frame, inset: a Deep Space Network dish at dawn, "VOYAGER 1 · STILL
+TALKING".
+
+------------------------------------------------------------------
+KITS (in workspace)
+------------------------------------------------------------------
+ep90_youtube_upload_kit.txt       title options, description, chapters, tags, pinned comment
+ep90_shorts_reels_kit.txt         three vertical cuts with platform copy
+ep90_fact_check_and_sources.txt   26 numbered claims, 7 sources, 5 corrections
+ep90_CREDITS_AND_LICENSES.txt     plates, NASA terms, upscaling table, the image we refused to use
+ep90_duplicate_check.txt          overlap analysis vs EP37-EP89
+ep90_trend_research.txt           chart analysis and patterns used
+ep90_narration_hinglish.txt       narration and on-screen text
+ur_studio/ep90_spec.json          machine-readable spec
+
+------------------------------------------------------------------
+IMAGERY
+------------------------------------------------------------------
+16 plates, all NASA/JPL public domain: the actual Pale Blue Dot frame and our
+own centred crop of it, Voyager hardware (vibration test, encapsulation, 1977
+launch, RTG), DSN antennas, the Golden Record, and Voyager-era planetary
+frames of Jupiter, Io, Uranus, Neptune and Triton.
+
+Back inside the NASA/ESA rule after EP89's documented one-off.
+
+Industrial note: JPL shipped an artist's concept of a Voyager probe with its
+22 December recovery release. It would have been the easiest frame in the
+episode. It was not used — not in the video, not in the thumbnail.
+
+------------------------------------------------------------------
+PRODUCTION NOTES
+------------------------------------------------------------------
+1. An early card read "still accelerating slightly outward". Voyager 1 is
+   not accelerating; the Sun's gravity is very slightly slowing it. The
+   render was stopped within a minute, the spec patched, and the build
+   restarted from scratch rather than re-rendering one chapter later.
+2. The "FOUR PLANETS, ONE SPACECRAFT" card is loose and is flagged in the
+   fact check and the pinned comment: Voyager 2 visited all four giants,
+   Voyager 1 visited two. What is true is that one programme covered all four,
+   which is what the narration says.
+3. The "engineering data to 2036" figure is secondary-source; it is on screen
+   as "about 2036, maybe".
+4. Nine of 16 plates are upscaled, four above 2x. The 1977 photographic
+   record does not exist at 4K; the alternative was not showing the hardware.
+   Declared in the credits rather than smoothed over.
+
+------------------------------------------------------------------
+CHECKLIST
+------------------------------------------------------------------
+[x] Topic current (light-day 18 Nov 2026; recovery 19 Dec 2026) and not covered before
+[x] All imagery NASA/JPL real data and hardware photography
+[x] Every number dated and sourced
+[x] No life, no aliens, no invented mystery
+[x] One scientist quoted, attributed, in context
+[x] English on-screen text, Hinglish voice
+[x] Duplicate check against 37-89
+[x] 3 shorts, thumbnail, upload kit, shorts kit
+[x] Fact check, credits, release notes
+[x] Published to v3 with tag ep90

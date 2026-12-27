@@ -1,0 +1,92 @@
+EP90 — VOYAGER 1: ONE LIGHT-DAY
+Duplicate and overlap check against episodes 37-89
+
+------------------------------------------------------------------
+1. TOPIC CHECK
+------------------------------------------------------------------
+
+Covered (37-89): scramjet, MSR, ISS 25 years, Tiangong, DART, Gaia, CMB, GRB,
+quasars, Saturn hexagon, 'Oumuamua, Kuiper Belt, Sputnik, Gagarin, N1, Venera,
+EHT, lensing, Lagrange points, Aryabhata, Gaganyaan, 2024 YR4, Brahmagupta,
+Chandrayaan-4, Thumba, solar storms, Bharati, Ramanujan, Europa Clipper,
+Artemis II, NISAR, Hubble, Artemis slip, planetary defence, Psyche,
+Dragonfly/Titan, Bennu, Perseverance, Roman, Saturn's 293 moons, Rubin camera.
+
+EP90 is Voyager 1's one light-day milestone, its 2026 outage and recovery, and
+what is left on board.
+
+Nearest neighbours:
+
+- EP78/EP81 Artemis II. Both are "crewed/robotic mission" stories but the
+  subject, era, agency hardware and imagery are unrelated; no shared frame.
+- EP71 Europa Clipper. Clipper is a current Jupiter-bound orbiter; Voyager
+  passed Jupiter in 1979. EP90 uses Voyager-era Jovian imagery only.
+- EP85 Bennu / EP52 Kuiper Belt. Nothing shared.
+- EP80 Hubble. Different machine, different orbit, different ending.
+- EP51 'Oumuamua and EP90 Gliese 445: both mention an object beyond the
+  heliosphere. 'Oumuamua was an interstellar visitor; Gliese 445 is a
+  destination star 40,000 years away. No overlap in content or imagery.
+- EP46 Gaia. Both measure "where we are"; Gaia maps stars by parallax, EP90
+  measures a distance by signal delay. Distinct.
+
+Verdict: Voyager has never been covered. Also worth noting: a two-year-old
+Cassini story is still pulling 13K views/hour on the Shorts chart, which is
+why an "old mission" is not a repeat risk but a re-discovery opportunity.
+
+------------------------------------------------------------------
+2. SCRIPT AND CAPTION CHECK
+------------------------------------------------------------------
+
+All 48 EP90 captions compared against ep37_spec.json … ep89_spec.json.
+
+- 0 exact caption matches.
+- 2 near-matches:
+    "your answer" (EP90 close) vs "your turn" (EP88/EP89). Third variation on
+      the same CTA idea — will use a completely different close in EP91.
+    "Two instruments left" (EP90 X2) vs EP89's material-count cards. Same
+      card shape, different claim.
+
+------------------------------------------------------------------
+3. NARRATION CHECK
+------------------------------------------------------------------
+
+Hinglish scripts compared with EP86-EP89:
+- No sentence reused.
+- EP88 ended on a comparison question, EP89 on an open invitation, EP90 on a
+  direct invitation tied to the subject ("how long would you keep
+  listening?"). Three different endings in three episodes.
+- EP90 is the first episode with a named human voice other than the
+  narrator's: Alan Cummings is quoted in the close. Attributed on screen and
+  in the description.
+
+------------------------------------------------------------------
+4. VISUAL CHECK
+------------------------------------------------------------------
+
+- No image used in EP90 has appeared in an earlier episode.
+- First use on the channel of: Pale Blue Dot (both the full frame and our
+  injected crop), the 1977 launch and encapsulation photographs, the Golden
+  Record plates, Voyager hardware under vibration test, the RTG, and the
+  Voyager-era Jupiter/Io/Uranus/Neptune/Triton frames.
+- Zero artist's concepts — including the one JPL shipped with the 22 December
+  recovery release, which would have been the easiest possible choice.
+- Nothing from any trending video.
+
+------------------------------------------------------------------
+5. LICENCE CHECK
+------------------------------------------------------------------
+
+Back inside the NASA/ESA rule after EP89's one-off. All 16 plates are NASA/JPL
+public-domain material, credited on screen and in the description. EP89's
+CC BY 4.0 exception is documented in its own credits file and is not repeated
+here.
+
+------------------------------------------------------------------
+6. SERIES CONTINUITY
+------------------------------------------------------------------
+
+EP87 pointed a telescope, EP88 counted moons, EP89 built a camera, EP90 points
+an antenna at a machine that is leaving. If EP91 goes back to a live mission,
+the natural next step is something still arriving somewhere — Tianwen-3,
+Chang'e-7, or IMAP's heliosphere results (NASA imagery, first results
+released 8 December 2026).

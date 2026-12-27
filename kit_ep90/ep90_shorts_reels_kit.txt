@@ -1,0 +1,95 @@
+EP90 — VOYAGER 1: ONE LIGHT-DAY
+Shorts / Reels / TikTok kit. English on-screen text, Hinglish voice.
+
+==================================================================
+OVERVIEW
+==================================================================
+Three vertical cuts, 1080x1920, 1.2 s lead, 3 s tail so they loop.
+
+  short1  <- S00 "One Light-Day"            19.27 s
+  short2  <- S06 "The Silence"              20.58 s
+  short3  <- S05 "Running Out of Power"     22.47 s
+
+Posting order: Day 0 / Day 1 / Day 2 at 19:30 IST. Milestone → scare →
+power. The middle one is the one people comment on.
+
+==================================================================
+SHORT 1 — "24 hours to say hello"
+==================================================================
+Hook (first 2 s): 24 HOURS TO SAY HELLO.
+Burned-in text:
+  A SIGNAL TAKES 24 HOURS TO REACH IT.
+  AND 24 HOURS TO COME BACK.
+  IT LEFT EARTH IN 1977.
+  IT IS STILL TALKING.
+
+Platform copy:
+TikTok      Voyager 1 is so far away that "hello" takes two days, round
+            trip. 🛰️
+Instagram   One light-day from Earth. The furthest anything human has ever
+            gone.
+YouTube     Voyager 1 reached one light-day from Earth on 18 November 2026.
+Shorts      One light-day.
+
+Hashtags: #voyager #nasa #space #interstellar #lightday #astronomy
+#unseenreality
+
+Thumbnail frame: the "ONE SIGNAL TAKES 24 HOURS" card.
+
+==================================================================
+SHORT 2 — "It went quiet"
+==================================================================
+Hook (first 2 s): IT WENT SILENT.
+Burned-in text:
+  14 NOVEMBER 2026: THE DATA STOPPED.
+  THE SIGNAL KEPT COMING.
+  THE FIX CAME FROM 1981.
+  19 DECEMBER: SCIENCE WAS BACK.
+
+Platform copy:
+TikTok      A 49-year-old spacecraft stopped talking. Engineers fixed it
+            using notes from 1981. 🛠️
+Instagram   If it breaks, there is no technician. Only a manual from 45 years
+            ago and a 48-hour round trip.
+YouTube     Voyager 1 stopped sending data on 14 November 2026. Here is how
+            NASA got it back.
+Shorts      The fix came from 1981.
+
+Hashtags: #voyager #nasa #space #engineering #deepspace #unseenreality
+
+Thumbnail frame: the "THE FIX CAME FROM 1981" card.
+
+==================================================================
+SHORT 3 — "Running out of power"
+==================================================================
+Hook (first 2 s): 210 WATTS LEFT.
+Burned-in text:
+  470 WATTS AT LAUNCH.
+  210 WATTS TODAY.
+  MINUS 4 WATTS EVERY YEAR.
+  TWO INSTRUMENTS STILL ON.
+
+Platform copy:
+TikTok      This spacecraft runs on a battery that loses 4 watts a year —
+            and NASA keeps it alive anyway. 🔋
+Instagram   470 W to 210 W, and every watt is argued over. This is what the
+            end of a mission looks like.
+YouTube     Voyager 1's power budget: 470 W at launch, about 210 W now.
+Shorts      4 watts a year.
+
+Hashtags: #voyager #nasa #space #engineering #rtg #plutonium #unseenreality
+
+Thumbnail frame: the "470 W → 210 W" card.
+
+==================================================================
+TECHNICAL
+==================================================================
+1080x1920, 30 fps, H.264 High CRF 28, AAC 112 kbps 48 kHz. English .srt for
+each. Text inside the middle 70% of the frame.
+
+==================================================================
+CROSS-LINKING
+==================================================================
+- Description ends with "Full episode: Voyager 1 — One Light-Day."
+- Pin the long-form link within 10 minutes.
+- Stagger TikTok and Reels by 45 minutes.

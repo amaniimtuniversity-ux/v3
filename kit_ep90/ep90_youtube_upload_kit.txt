@@ -1,0 +1,151 @@
+EP90 — VOYAGER 1: ONE LIGHT-DAY
+YouTube upload kit. All text English (house rule from EP86).
+
+==================================================================
+1. TITLE — pick one
+==================================================================
+A) Voyager 1 Is Now One Light-Day Away. It Takes 24 Hours to Say Hello.
+B) The Furthest Machine From Earth Just Got Further
+C) Voyager 1: 24 Hours Each Way
+
+Recommendation: A. Two numbers, one consequence, and the "hello" makes an
+abstract distance feel like a conversation. 68 characters; the first 45
+survive mobile truncation.
+
+==================================================================
+2. THUMBNAIL
+==================================================================
+ep90_thumbnail.jpg (3840x2160)
+   Line 1: ONE
+   Line 2: LIGHT-DAY.
+   Underline, then in gold: 24 HOURS TO SAY HELLO
+   Inset: a Deep Space Network dish at dawn, tagged "VOYAGER 1 · STILL TALKING"
+   Kicker: VOYAGER 1 · EPISODE 90
+Background: the actual Pale Blue Dot frame. Earth is the small pale pixel at
+centre right — not added, not enlarged in the background plate.
+
+==================================================================
+3. DESCRIPTION
+==================================================================
+On 18 November 2026, Voyager 1 became the first human-made object to be one
+light-day from Earth: 25.9 billion kilometres, or 173 AU. A radio command now
+takes 24 hours to reach it, and another 24 hours to come back. Nobody can
+steer it in real time. Nobody has been able to for decades.
+
+Then, on 14 November 2026, its data stopped arriving. The carrier signal kept
+coming — the spacecraft was alive, but saying nothing. The fix, in December,
+came partly from documentation of a similar failure in 1981.
+
+This episode is about the distance, the power budget (470 watts at launch,
+about 210 now, falling by 4 watts a year), the September 2026 "Big Bang"
+swap that bought two and a half more years, the two instruments still
+running, and the slow fade that is now in sight: communications through the
+early 2030s, engineering data maybe to 2036, and a flyby of Gliese 445 in
+about 40,000 years.
+
+All imagery is real NASA/JPL data and hardware photography. No artist's
+concepts.
+
+CHAPTERS
+00:00 Opening
+00:11 One Light-Day
+00:31 How Far
+00:52 The Grand Tour
+01:13 What It Found
+01:33 The Numbers
+02:47 Interstellar Space
+03:07 Running Out of Power
+03:30 Every Watt
+04:44 The Silence
+05:05 The Link
+05:23 Two Days
+06:37 The Long Goodbye
+06:57 What Is Left
+08:11 A Very Small Voice
+08:32 Closing
+
+SOURCES
+NASA Science, "Voyager 1: What Is a Light-Day" (24 Nov 2026); NASA Science
+"Where Are Voyager 1 and 2 Now?" (instrument table, updated 17 Apr 2026);
+NASA Science blog, 10 Dec 2026 and 22 Dec 2026 (the outage and recovery);
+NASA/JPL release, 22 Dec 2026; CNN, 18 Nov 2026 (Kareem Badaruddin
+interview); Spaceflight Now, 18 Nov 2026 (Alan Cummings quote, power figures,
+October anomaly); NASA/JPL Voyager mission pages and image captions.
+
+IMAGE CREDITS
+NASA/JPL-Caltech (Pale Blue Dot, launch, encapsulation, vibration test, RTG,
+DSN, Golden Record); NASA/JPL (Jupiter GRS, Uranus, Neptune);
+NASA/JPL/USGS (Io Pele mosaic, Triton mosaics).
+
+MUSIC
+Original score generated in-pipeline. No library track, no Content ID claim.
+
+==================================================================
+4. TAGS
+==================================================================
+voyager 1, voyager, light-day, interstellar space, nasa 2026, voyager 1
+distance, deep space network, pale blue dot, voyager golden record, space
+documentary, gliese 445, plutonium power, rtg, unseen reality, hinglish space
+
+==================================================================
+5. PINNED COMMENT
+==================================================================
+Numbers, with dates:
+
+• One light-day reached 18 November 2026, 5:16:07 a.m. EST (10:16:07 UTC).
+• Distance: 16.094 billion miles = 25.902 billion km = about 173 AU.
+• Time from launch to that point: 49 years, 2 months, 11 days.
+• Round trip for a signal: 48 hours, in ideal conditions.
+• Speed: about 61,000 km/h (38,000 mph) relative to the Sun.
+• Power: 470 W at launch, about 210 W now, minus about 4 W per year.
+• September 2026 "Big Bang" swap: 10 W saved, about 2.5 years bought;
+  seven of the power commands had never been used in flight.
+• Science instruments still on Voyager 1: 2 (magnetometer, plasma wave).
+  Cosmic rays off 25 Feb 2025, low-energy particles off 17 Apr 2026.
+• Outage: data stopped 14 Nov 2026; telemetry back 8 Dec; science data
+  back 19 Dec; the fix leaned on records from 1981.
+• Team estimate: communications through the early 2030s; engineering data
+  maybe to about 2036.
+• Gliese 445: about 17 light-years away, closest approach in roughly 40,000
+  years, passing within about 1.7 light-years. It does not stop there.
+• One correction made while editing: "four planets, one spacecraft" is loose
+  — Voyager 2 visited all four giants, Voyager 1 visited two; it was one
+  programme that covered all four.
+
+No life, no aliens, no "Voyager left the solar system and something
+answered". Sources are in the description.
+
+==================================================================
+6. COMMUNITY / END SCREEN
+==================================================================
+End-card line: "How long would you keep listening? Tell us below."
+Pinned question: "If you could turn one instrument back on, and the power
+budget allowed exactly one — which would you pick?"
+
+==================================================================
+7. UPLOAD SETTINGS
+==================================================================
+Category: Science & Technology
+Visibility: Public, 19:30 IST
+Language: video Hindi (Hinglish audio), title/description English
+Captions: English .srt
+Monetisation: on. No Content ID risk (original score).
+Age restriction: none. Comments: on.
+
+==================================================================
+8. WHY THIS TOPIC
+==================================================================
+Three news pegs inside five weeks: the light-day milestone (18 Nov 2026), the
+October communications scare, and the November-December outage and recovery
+(science data back 19 Dec 2026 — four days before this episode). Add the fact
+that a two-year-old Cassini story is still on the Shorts chart at 13K
+views/hour: old missions are re-discovered, not exhausted. Pattern analysis in
+ep90_trend_research.txt.
+
+==================================================================
+9. A/B PLAN
+==================================================================
+Day 0-2: title A, thumbnail as produced.
+Day 3: CTR under 4% → test "24 HOURS TO SAY HELLO" as the main line, dropping
+"ONE LIGHT-DAY". Retention below 45% before chapter 6 → lead with the outage
+next time; the milestone is the context, the silence is the story.
