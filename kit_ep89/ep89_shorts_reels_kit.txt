@@ -1,0 +1,97 @@
+EP89 — THE CAMERA THAT FILMS THE SKY
+Shorts / Reels / TikTok kit. English on-screen text, Hinglish voice.
+
+==================================================================
+OVERVIEW
+==================================================================
+Three vertical cuts, 1080x1920, one chapter each, 1.2 s lead and 3 s tail so
+they loop.
+
+  short1  <- S00 "3.2 Gigapixels"    23.40 s
+  short2  <- S03 "The Haul"          19.62 s
+  short3  <- S06 "The Fast One"      17.25 s
+
+Posting order: Day 0 / Day 1 / Day 2 at 19:30 IST. The order is deliberate —
+number hook first, discovery haul second, the weird object last.
+
+==================================================================
+SHORT 1 — "3,200 megapixels"
+==================================================================
+Hook (first 2 s): 3,200 MEGAPIXELS.
+Burned-in text:
+  THIS CAMERA IS 3,200 MEGAPIXELS.
+  IT FOUND 50,000 ASTEROIDS.
+  IN SIX MONTHS.
+
+Platform copy:
+TikTok      The biggest camera ever built for astronomy found 50,000
+            asteroids in six months. 🪨
+Instagram   3,200 megapixels, 20 terabytes a night, one mountain in Chile.
+            This is what it has already found.
+YouTube     The Rubin Observatory camera is 3,200 megapixels. Here is what
+            it did in its first six months.
+Shorts      3,200 megapixels. 50,000 asteroids.
+
+Hashtags: #space #astronomy #rubin #asteroid #nasa #science #unseenreality
+
+Thumbnail frame: the "3,200 MEGAPIXELS" title card.
+
+==================================================================
+SHORT 2 — "50,000 asteroids"
+==================================================================
+Hook (first 2 s): 50,000 NEW ASTEROIDS.
+Burned-in text:
+  11,000 IN SIX WEEKS.
+  50,000 BY DECEMBER.
+  33 COME NEAR EARTH.
+  380 ARE BEYOND NEPTUNE.
+
+Platform copy:
+TikTok      One telescope. Six months. 50,000 asteroids nobody had
+            catalogued. 🪨
+Instagram   The sky is full of moving dots. This camera is the first one fast
+            enough to catch them all.
+YouTube     In six months Rubin found nearly 50,000 new asteroids — and one
+            possible dwarf planet.
+Shorts      50,000 asteroids in six months.
+
+Hashtags: #asteroid #space #rubin #astronomy #nasa #2026 #unseenreality
+
+Thumbnail frame: the "50,000" stat card.
+
+==================================================================
+SHORT 3 — "1.9 minutes"
+==================================================================
+Hook (first 2 s): ONE DAY = 1.9 MINUTES.
+Burned-in text:
+  ONE ASTEROID SPINS EVERY 1.9 MINUTES.
+  THE FASTEST KNOWN OF ITS SIZE.
+  AND IT HAS NOT BROKEN APART.
+
+Platform copy:
+TikTok      An asteroid with a 1.9-minute day. It should have shattered. It
+            did not. 🌀
+Instagram   Fastest-spinning large asteroid ever found — and it is still in
+            one piece.
+YouTube     Rubin found the fastest-spinning large asteroid known: one
+            rotation every 1.9 minutes.
+Shorts      A 1.9-minute day.
+
+Hashtags: #asteroid #space #rubin #astronomy #physics #unseenreality
+
+Thumbnail frame: the "1.9 MIN PER SPIN" card.
+
+==================================================================
+TECHNICAL
+==================================================================
+1080x1920, 30 fps, H.264 High CRF 28, AAC 112 kbps 48 kHz.
+Text kept inside the middle 70%; hooks in the top third, numbers in the
+middle band where thumb and replay buttons do not sit.
+English .srt for each upload.
+
+==================================================================
+CROSS-LINKING
+==================================================================
+- Every description ends with "Full episode: The Camera That Films the Sky."
+- Pin the long-form link within 10 minutes.
+- Stagger TikTok and Reels by 45 minutes to avoid duplicate-upload filtering.

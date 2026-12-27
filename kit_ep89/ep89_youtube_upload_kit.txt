@@ -1,0 +1,159 @@
+EP89 — THE CAMERA THAT FILMS THE SKY
+YouTube upload kit. All text English (house rule from EP86).
+
+==================================================================
+1. TITLE — pick one
+==================================================================
+A) This Camera Is 3,200 Megapixels. It Found 50,000 Asteroids.
+B) The Biggest Camera Ever Built Is Filming the Sky
+C) 3,200 Megapixels, 10 Years, One Mountain in Chile
+
+Recommendation: A. Two numbers, one cause and one effect, and the "how" is
+left to the viewer. 58 characters, truncates cleanly on mobile after
+"50,000".
+
+==================================================================
+2. THUMBNAIL
+==================================================================
+ep89_thumbnail.jpg (3840x2160)
+   Line 1: 3,200
+   Line 2: MEGAPIXEL.
+   Underline, then in gold: ONE CAMERA. TEN YEARS.
+   Inset: Rubin's map of new asteroid discoveries, tagged "50,000 NEW
+   ASTEROIDS"
+   Kicker: RUBIN · EPISODE 89
+Background: the Rubin Observatory dome under the Milky Way.
+
+==================================================================
+3. DESCRIPTION
+==================================================================
+On a mountain in Chile there is a camera with 3,200 megapixels. It is the
+largest digital camera ever built for astronomy: 189 sensors, a 1.5-metre
+lens, and a focal plane the size of a car. Every clear night it takes about a
+thousand photographs of the sky, writes 20 terabytes, and moves on.
+
+The Vera C. Rubin Observatory was formally inaugurated in December 2026. In
+its first six months of surveying it has already found close to 50,000 new
+asteroids, including 33 that come near Earth and about 380 beyond Neptune —
+plus a candidate dwarf planet, 2026 ED138, that is not confirmed yet.
+
+This episode is about the machine, not the mythology: how the camera works,
+why the mountain matters, how software called THOR finds asteroids that no
+human would spot, what "10 million alerts a night" actually means, and why
+the observatory is named after the astronomer who found the first convincing
+evidence for dark matter.
+
+Images are real telescope data from NSF-DOE Vera C. Rubin Observatory /
+NOIRLab, used under CC BY 4.0. No artist's concepts.
+
+CHAPTERS
+00:00 Opening
+00:11 3.2 Gigapixels
+00:35 The Camera
+00:58 The Mountain
+01:19 The Haul
+01:39 The Hardware
+02:53 The Distant One
+03:19 Finding Them
+03:42 What It Found
+04:56 The Fast One
+05:14 Alerts
+05:39 Every Night
+06:53 Dark Matter
+07:14 Ten Years
+08:28 A Movie, Not a Photo
+08:48 Closing
+
+SOURCES
+NSF-DOE Vera C. Rubin Observatory and NOIRLab releases (2025-2026), including
+the asteroid discovery counts of 8 December 2026 and the 10-11 December 2026
+inauguration; SLAC National Accelerator Laboratory; Asteroid Institute
+(THOR results, 10 December 2026); AAAS Science, "Rubin observatory begins a
+10-year movie of the changing universe", 30 June 2026 (updated 13 July 2026);
+Minor Planet Center.
+
+IMAGE CREDITS
+NSF-DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA, CC BY 4.0. Cropped and
+re-graded for video. Some images processed by M. Jurić (UW), D. de Martin and
+M. Zamani (NOIRLab). License: creativecommons.org/licenses/by/4.0/
+
+MUSIC
+Original score generated in-pipeline. No library track, no Content ID claim.
+
+NOTE ON SOURCING
+This is the channel's first episode not built from NASA/ESA imagery. Rubin is
+an NSF-DOE facility; NASA is a partner but does not publish its images. All
+imagery is genuine observatory data, credited on screen and here.
+
+==================================================================
+4. TAGS
+==================================================================
+vera rubin observatory, rubin telescope, lsst camera, 3200 megapixels, biggest
+camera ever built, asteroid discovery, 2026 ED138, near earth asteroid, dark
+matter, dark energy, noirlab, chile telescope, space documentary 2026, new
+discoveries, unseen reality, hinglish space
+
+==================================================================
+5. PINNED COMMENT
+==================================================================
+Every number in the video, with its date:
+
+• Camera: 3.2 gigapixels (3,200 MP), 189 CCD sensors, 1.5 m front lens.
+• Telescope: 8.4 m mirror, Cerro Pachón, Chile, 2,682 m altitude.
+• Cost: close to US$800 million (NSF/Chilean press, Dec 2026).
+• Survey: LSST began June 2026, runs 10 years, ~800 visits per patch of sky.
+• Data: ~20 TB and up to 1,000 images per night; alerts in about a minute;
+  up to 10 million alerts per night eventually.
+• Asteroids: 11,000 new ones in ~6 weeks of 2025 test data; nearly 50,000 new
+  by 8 December 2026; 33 new near-Earth objects (largest ~500 m, none a
+  threat); ~380 trans-Neptunian objects.
+• 2026 ED138: first candidate dwarf planet from Rubin data, announced October
+  2026 — a candidate, not a confirmed dwarf planet.
+• 2025 NQ585: ~10 km, ~8,000-year orbit, closest approach January 2028.
+• THOR: 648M detections → 96M possible movers → ~6,200 candidates → 4,825
+  confirmed new asteroids (3 Dec 2026); under 5 days on cloud machines, vs an
+  estimated 35 years on one processor.
+• Fastest known large asteroid: one rotation every 1.9 minutes (Greenstreet
+  et al., early Rubin data).
+• Field of view: ~40× the area of the full Moon (9.6 sq deg). Some outlets
+  say 45; the observatory says ~40, so the card says 40.
+• No life, no aliens, no confirmed Planet Nine. If we ever say otherwise,
+  check this comment first.
+
+Sources, credits and the full fact list are in the description.
+
+==================================================================
+6. COMMUNITY / END SCREEN
+==================================================================
+End-card line: "What would you point it at? Tell us below."
+Pinned question: "If you had one night on the Rubin telescope, what would you
+look at — and what would you expect to find?"
+
+==================================================================
+7. UPLOAD SETTINGS
+==================================================================
+Category: Science & Technology
+Visibility: Public, 19:30 IST
+Language: video Hindi (Hinglish audio), title/description English
+Captions: English .srt
+Monetisation: on. No Content ID risk (original score). Image licence CC BY
+4.0 is compatible with monetisation; credit is in the description.
+Age restriction: none. Comments: on.
+
+==================================================================
+8. WHY THIS TOPIC
+==================================================================
+Not on the Shorts chart this week — on the news cycle: inauguration 10-11
+December 2026, the 50,000-asteroid milestone on 8 December, the Asteroid
+Institute's 6,200 candidates on 10 December, Data Preview 2 on 15 December.
+A topic with a birthday and a headline number is the closest thing to a
+scheduled trend. Pattern analysis in ep89_trend_research.txt.
+
+==================================================================
+9. A/B PLAN
+==================================================================
+Day 0-2: title A, thumbnail as produced.
+Day 3: CTR under 4% → test a thumbnail that replaces "3,200 MEGAPIXEL" with
+"50,000 ASTEROIDS" (the more concrete number).
+Retention under 45% at 2 minutes → the camera-spec chapter is too long; cut it
+in half next time and start with the asteroid haul.

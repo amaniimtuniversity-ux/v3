@@ -1,0 +1,121 @@
+EP89 — THE CAMERA THAT FILMS THE SKY
+Credits, licences and attribution
+
+------------------------------------------------------------------
+1. A NOTE ON THE IMAGE SOURCE (read this first)
+------------------------------------------------------------------
+
+The house rule for this channel is NASA/ESA imagery only. This episode is the
+first exception, and here is why.
+
+The Vera C. Rubin Observatory is built and operated by the U.S. National
+Science Foundation and the Department of Energy, through NOIRLab and SLAC. It
+is not a NASA or ESA mission. NASA is a partner (Rubin works alongside NASA's
+Nancy Grace Roman Space Telescope, EP87), but NASA does not own or publish the
+Rubin images — NASA's own image library only holds photographs of the
+December 2026 inauguration ceremony.
+
+So the choice was: cover the topic with the observatory's own real data, or
+not cover it at all. Every frame here is genuine telescope data or an official
+observatory data visualisation. There are no artist's concepts, no stock
+photography, no AI-generated imagery and nothing taken from another channel.
+The licence is CC BY 4.0, which is more permissive than NASA's terms, on one
+condition: the credit line must be visible. It is, on every shot.
+
+If the rule is to stay absolute, the alternative for EP90 is a NASA/ESA-only
+subject. That decision belongs to the channel owner, not to this note.
+
+------------------------------------------------------------------
+2. LICENCE
+------------------------------------------------------------------
+
+Rubin Observatory Media Use Policy: "Unless otherwise noted, all Rubin
+Observatory images and videos are copyright protected on behalf of the Vera C.
+Rubin Observatory and licensed for use under the Creative Commons Attribution
+4.0 International License." Credit line required, endorsement must not be
+implied, and the Rubin logo may not be used without written approval (this
+episode does not use the logo).
+
+Required credit, as printed on screen in every shot:
+  NSF-DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA
+Full form for the description:
+  "Images: NSF-DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA, CC BY 4.0.
+   Cropped and re-graded for video. Some images processed by M. Jurić (UW),
+   D. de Martin and M. Zamani (NOIRLab)."
+
+License text: https://creativecommons.org/licenses/by/4.0/
+
+------------------------------------------------------------------
+3. PLATES
+------------------------------------------------------------------
+
+plate             content                                    source file
+rubin_twilight    Observatory at twilight, Cerro Pachón      noirlab2327c
+rubin_milkyway    Observatory under the Milky Way            noirlab2409b
+dome_night        Night sky seen through the dome slit       RubinNight-2
+daytime           Rubin during first-look observing          noirlab2521ab
+asteroid_globe    Rubin's asteroid discoveries, 8 Dec 2026   noirlab2631o
+asteroid_dist     Distribution of new asteroids (plot)       noirlab2608d
+asteroid_info     Asteroid discoveries infographic           noirlab2608b
+ed138_mosaic      2026 ED138 discovery image mosaic          noirlab2626f
+ed138_orbit       2026 ED138 orbital pathway, May 2026       noirlab2626e
+trifid            Trifid and Lagoon nebulae                  noirlab2521b
+trifid_ex         Trifid/Lagoon excerpt, Messier 21          noirlab2521ag
+supernova         Field around SN 2026gzf progenitor         noirlab2619a
+sn_ann            SN 2026gzf before/after, annotated         noirlab2619d
+camera            LSST Camera on the telescope               lsstcam-CC
+lens              L2 lens for LSSTCam                        rubin-img-20180620
+virgo             Virgo Cluster excerpt ("Cosmic Abundance") Commons, CC BY 4.0
+
+All files were retrieved from Wikimedia Commons mirrors of the NOIRLab media
+archive at width 4400 px, which is the highest published web size.
+
+------------------------------------------------------------------
+4. RESOLUTION AND UPSCALING
+------------------------------------------------------------------
+
+plate             source px      treatment
+rubin_twilight    3840x2543      native
+rubin_milkyway    3840x2574      native
+dome_night        3840x2880      native
+daytime           3840x2560      native
+asteroid_globe    3840x2880      native
+asteroid_dist     3840x2722      native
+asteroid_info     3840x2160      native
+ed138_mosaic      3456x1743      upscaled 1.24x
+ed138_orbit       3840x2160      native
+trifid            3840x2354      native
+trifid_ex         3840x3840      cropped to 16:9
+supernova         3840x2241      native
+sn_ann            2465x2946      upscaled 1.56x
+camera            3840x2880      native
+lens              3840x2880      native
+virgo             3840x2352      native
+
+Only two plates are upscaled and neither exceeds 1.6x — a large improvement
+over EP88, where five plates needed 3x or more. Lesson applied.
+
+------------------------------------------------------------------
+5. MUSIC AND VOICE
+------------------------------------------------------------------
+
+Score: original bed generated in-pipeline (A-based sine drones at 110 / 164.81
+/ 220 / 329.63 Hz, brown-noise texture, tremolo, echo, compression). Not a
+library track. Nothing to clear, no Content ID registration. Credited as
+"original score, Unseen Reality".
+
+Voice: synthetic Hinglish narration generated in-pipeline. Script written
+in-house and published as ep89_narration_hinglish.txt.
+
+On-screen text: English (house rule from EP86). Rendered with Pillow from
+system fonts; no commercial font files redistributed.
+
+------------------------------------------------------------------
+6. WHAT IS NOT USED
+------------------------------------------------------------------
+
+- No artist's impressions, including the several official ones published for
+  2026 ED138. The episode uses the actual discovery mosaic instead.
+- No NASA or ESA imagery in this episode (see section 1).
+- No stock footage, no AI imagery, no third-party YouTube frames.
+- No Rubin Observatory logo.

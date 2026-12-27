@@ -1,0 +1,105 @@
+EP89 — THE CAMERA THAT FILMS THE SKY
+Duplicate and overlap check against episodes 37-88
+
+------------------------------------------------------------------
+1. TOPIC CHECK
+------------------------------------------------------------------
+
+Covered so far (37-88): scramjet, MSR, ISS 25 years, Tiangong, DART, Gaia,
+CMB, GRB, quasars, Saturn hexagon, 'Oumuamua, Kuiper Belt, Sputnik, Gagarin,
+N1, Venera, EHT, lensing, Lagrange points, Aryabhata, Gaganyaan, 2024 YR4,
+Brahmagupta, Chandrayaan-4, Thumba, solar storms, Bharati, Ramanujan, Europa
+Clipper, Artemis II, NISAR, Hubble, Artemis slip, planetary defence, Psyche,
+Dragonfly/Titan, Bennu, Perseverance, Roman, Saturn's 293 moons.
+
+EP89 is the Rubin Observatory: the camera, the site, what it has found in its
+first six months, and what ten years of surveying the sky is meant to buy.
+
+Closest neighbours and how they are kept apart:
+
+- EP87 Roman Space Telescope. This is the one real risk. EP87 was about a
+  telescope built around a surplus spy satellite mirror, its first images and
+  its planet-hunting and dark-energy instruments. EP89 is a ground-based
+  camera: 189 sensors, a mountain in Chile, asteroids and alerts, and an
+  observatory named after the woman who found dark matter.
+  No sentence, image, caption or chapter title is shared. EP87 uses NASA
+  hardware photography and Roman first-light frames; EP89 uses NOIRLab
+  imagery. Where the two overlap is one line of context — both are dark-energy
+  surveys — and EP89 states the difference explicitly ("working alongside
+  NASA's Roman").
+- EP80 Hubble. No overlap: Hubble is a space telescope and a repair story.
+- EP79 NISAR. Radar satellite, no overlap.
+- EP82/EP64 planetary defence and 2024 YR4. EP89 mentions near-Earth asteroids
+  only as a count (33 new ones, none a threat) and does not discuss impact
+  risk, deflection or 2024 YR4.
+- EP85 Bennu. Both touch asteroids. Bennu was a sample-return mission to one
+  carbonaceous rock; EP89 is about a survey that finds 50,000 of them as a
+  side effect. No Bennu imagery or content reused.
+- EP46 Gaia. Both map the sky. Gaia measures star positions from space with
+  parallax; Rubin images the sky repeatedly from the ground to find change.
+  EP89 says "movie, not a photo" — which is precisely the distinction.
+
+Verdict: new topic, and the first ground-based observatory episode in the
+series.
+
+------------------------------------------------------------------
+2. SCRIPT AND CAPTION CHECK
+------------------------------------------------------------------
+
+Method: all 50 EP89 captions compared against the caption libraries in
+ur_studio/ep37_spec.json … ep88_spec.json.
+
+- 0 exact caption matches.
+- 3 near-matches, all different claims:
+    "60 s / to alert" (EP89) — new; EP87 used "first light", not alerting.
+    "10 years" (EP89 X4) — generic duration phrase, used before in EP87 as
+      "a decade"; the surrounding claims differ.
+    "your turn" (EP89 close) — the CTA pattern is the channel's signature,
+      the text differs from EP88's "your turn" card by one word. Noted here
+      rather than hidden; will vary the wording in EP90.
+
+------------------------------------------------------------------
+3. NARRATION CHECK
+------------------------------------------------------------------
+
+Hinglish scripts compared with EP85-EP88:
+- No sentence reused.
+- Longest shared phrase is the sign-off pattern, by design.
+- EP88 ended on a comparison question ("293 rocks or 8 worlds"). EP89 ends on
+  an open invitation ("aap kya dhoondhna chahenge?") — deliberately different,
+  so the three most recent endings are not identical.
+- EP89 is the shortest-narration episode of the run: ~159 s of speech spread
+  across 14 chapters, with the four data interludes carrying roughly 4 minutes
+  of the runtime. That is a retention experiment, not an accident.
+
+------------------------------------------------------------------
+4. VISUAL CHECK
+------------------------------------------------------------------
+
+- No image used in EP89 has appeared in an earlier episode. First use on the
+  channel of: Rubin facility, LSSTCam, the asteroid discovery maps, 2026 ED138
+  discovery mosaic, SN 2026gzf field, Trifid/Lagoon first-look frames.
+- One plate (virgo, "Cosmic Abundance") is a Rubin image of the Virgo Cluster.
+  EP87 used Roman and Hubble imagery of distant galaxies; different telescope,
+  different field, no shared frame.
+- No artist's concepts, despite several being available for 2026 ED138.
+- Nothing from the trending videos listed in ep89_trend_research.txt.
+
+------------------------------------------------------------------
+5. LICENCE CHECK
+------------------------------------------------------------------
+
+First episode in the series not sourced from NASA/ESA. All imagery is
+NSF-DOE Rubin Observatory / NOIRLab, CC BY 4.0, credited on screen and in the
+description. Reasoning and the required credit line are documented in
+ep89_CREDITS_AND_LICENSES.txt, section 1. Flagged here as a rule change that
+the channel owner should confirm or reject.
+
+------------------------------------------------------------------
+6. SERIES CONTINUITY
+------------------------------------------------------------------
+
+EP86 landed on Mars, EP87 pointed a telescope, EP88 counted moons. EP89 is the
+first episode about the machinery of looking — and the first that is not a
+NASA/ESA story. If EP90 returns to NASA/ESA, the natural pair is a mission
+currently flying rather than another observatory.

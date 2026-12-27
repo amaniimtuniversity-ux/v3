@@ -1,0 +1,147 @@
+EP89 — THE CAMERA THAT FILMS THE SKY
+Fact check and sources
+Written 27 December 2026
+
+Every number on screen or in the narration is listed below with its source.
+
+------------------------------------------------------------------
+1. THE CAMERA
+------------------------------------------------------------------
+
+[1] 3,200 megapixels (3.2 gigapixels). The LSST Camera is the largest digital
+    camera ever built for astronomy.
+    - SOURCE: NSF-DOE Vera C. Rubin Observatory; SLAC National Accelerator
+      Laboratory; AAAS Science, 30 June 2026 ("its car-size, 3200-megapixel
+      camera").
+[2] 189 CCD sensors, each 16 megapixels. The focal plane is about 64 cm across.
+    - SOURCE: Rubin Observatory / SLAC camera documentation.
+[3] 1.5-metre front lens (L1 is 1.57 m across, the largest high-performance
+    optical lens ever made).
+    - SOURCE: Rubin Observatory / SLAC camera documentation.
+[4] One image would need about 400 ultra-HD televisions to display at full
+    resolution.
+    - SOURCE: Rubin Observatory outreach material ("It would take 400 Ultra HD
+      TV screens to display a single Rubin image"), NOIRLab image
+      rubin-lsstcam-building-CC.
+[5] About 20 terabytes of data per night; up to 1,000 images per night.
+    - SOURCE: AAAS Science, 30 June 2026.
+
+------------------------------------------------------------------
+2. THE TELESCOPE AND THE SITE
+------------------------------------------------------------------
+
+[6] Simonyi Survey Telescope, 8.4-metre primary mirror, Cerro Pachón, Chile,
+    altitude 2,682 m.
+    - SOURCE: Rubin Observatory; NOIRLab (image captions give Cerro Pachón,
+      Coquimbo, Chile).
+[7] Field of view about 40 times the area of the full Moon (9.6 square
+    degrees). Some outlets round this to 45; the observatory's own figure is
+    ~40, and the on-screen card uses 40.
+    - SOURCE: Rubin Observatory; AAAS Science used "45 times the size of the
+      full Moon" — corrected to the observatory figure in this episode.
+[8] Construction cost close to US$800 million.
+    - SOURCE: NSF statement and Chilean press coverage of the inauguration,
+      12 December 2026.
+[9] Inaugurated 10-11 December 2026; the Legacy Survey of Space and Time began
+    in June 2026 and runs ten years; each patch of southern sky is imaged about
+    800 times.
+    - SOURCE: NSF/NOIRLab inauguration release; CNN Chile via ClickPetroleoEGas,
+      12 December 2026.
+[10] Alerts in about a minute; eventually up to 10 million alerts per night.
+     - SOURCE: AAAS Science, 30 June 2026.
+
+------------------------------------------------------------------
+3. WHAT IT HAS FOUND
+------------------------------------------------------------------
+
+[11] More than 11,000 new asteroids in about six weeks of summer-2025 test
+     data; nearly 50,000 new asteroids by 8 December 2026.
+     - SOURCE: Rubin Observatory asteroid-discoveries page and image
+       (noirlab2631o, "as of 8 December 2026"); SLAC count cited at the
+       inauguration, December 2026.
+[12] 33 new near-Earth objects; the largest about 500 m across; none a threat.
+     - SOURCE: Rubin Observatory / Minor Planet Center submission, reported
+       April 2026 and updated December 2026.
+[13] About 380 trans-Neptunian objects among the new discoveries.
+     - SOURCE: same submission; the two most distant, 2025 LS2 and 2025 MX348,
+       reach roughly 1,000 times Earth's distance from the Sun.
+[14] 2026 ED138 — first candidate dwarf planet found in Rubin data, announced
+     October 2026, not yet confirmed.
+     - SOURCE: NOIRLab (noirlab2626 series); Rubin Observatory.
+[15] 2025 NQ585 — about 10 km across, orbital period roughly 8,000 years,
+     closest to the Sun in January 2028, probably from the inner Oort Cloud.
+     - SOURCE: Asteroid Institute / Rubin data analysis, reported
+       10-12 December 2026.
+[16] THOR software: about 11,500 Rubin images, 648 million detections
+     narrowed to 96 million possible moving objects, about 6,200 candidates,
+     4,825 confirmed new discoveries by 3 December 2026; the run took under
+     five days on cloud machines, work the institute estimates would take about
+     35 years on a single processor.
+     - SOURCE: Asteroid Institute announcement, 10 December 2026.
+[17] One large asteroid rotates every 1.9 minutes — the fastest-spinning large
+     asteroid known — found in early Rubin data by Sarah Greenstreet's team at
+     the University of Washington.
+     - SOURCE: AAAS Science, 30 June 2026.
+[18] SN 2026gzf: a supernova imaged by Rubin before and after outburst; the
+     progenitor field is shown in NOIRLab release noirlab2619.
+     - SOURCE: NOIRLab image release, 2026.
+[19] November 2025 gravitational-wave follow-up: Rubin data helped rule out
+     more than 450 candidate counterparts of an event whose compact object
+     appeared lighter than the Sun. No counterpart was confirmed.
+     - SOURCE: AAAS Science, 30 June 2026 (including its correction of
+       13 July 2026).
+[20] Vera Rubin's galaxy-rotation measurements provided the most convincing
+     early evidence for dark matter; the survey is intended to map about
+     200 million stars in and around the Milky Way and about 20 billion
+     distant galaxies over ten years.
+     - SOURCE: AAAS Science, 30 June 2026; NSF-DOE Rubin Observatory.
+
+------------------------------------------------------------------
+4. WHAT THE EPISODE DOES NOT CLAIM
+------------------------------------------------------------------
+
+- It does not claim 2026 ED138 is a dwarf planet. It is a candidate, and the
+  episode says "not yet confirmed".
+- It does not claim Rubin discovered dark matter or solved dark energy. It
+  maps the sky; the physics is still open.
+- It does not claim the 50,000 asteroid count is complete or final. The count
+  is dated (8 December 2026) and the survey runs to 2036.
+- It does not claim the unexplained gravitational-wave event was solved.
+- It does not claim this is NASA's telescope. It is NSF-DOE, with NASA as a
+  partner through the Roman Space Telescope collaboration. This is stated in
+  the credits and in the description.
+
+------------------------------------------------------------------
+5. SOURCES
+------------------------------------------------------------------
+
+1.  AAAS Science, "Rubin observatory begins a 10-year movie of the changing
+    universe", 30 June 2026 (updated 13 July 2026).
+2.  NSF / NOIRLab, NSF-DOE Vera C. Rubin Observatory inauguration release,
+    10-11 December 2026.
+3.  SLAC National Accelerator Laboratory, asteroid count as of 8 December 2026.
+4.  Rubin Observatory, "Rubin's Asteroid Discoveries (as of 8 December 2026)",
+    image noirlab2631o.
+5.  NOIRLab image releases: noirlab2608 (asteroid distribution and
+    infographic), noirlab2626 (2026 ED138), noirlab2619 (SN 2026gzf),
+    noirlab2521 (first look), noirlab2327, noirlab2409.
+6.  Asteroid Institute, THOR results, 10 December 2026.
+7.  Minor Planet Center / IAU circulars for the 2025-2026 Saturn and Jupiter
+    batches (background only).
+8.  CNN Chile / ClickPetroleoEGas, inauguration report, 12 December 2026.
+9.  Rubin Observatory media use policy and data preview pages (DP2,
+    15 December 2026).
+
+------------------------------------------------------------------
+6. CORRECTIONS MADE DURING PRODUCTION
+------------------------------------------------------------------
+
+- Field of view first written as 45 full Moons (science-press figure);
+  corrected to the observatory's ~40 and re-rendered.
+- The first draft of chapter 3 said "50,000 asteroids in a year". The survey
+  began in June 2026 and the count is dated 8 December 2026 — the on-screen
+  card now says so.
+- The first draft called Rubin "NASA's telescope". It is NSF-DOE; NASA is a
+  partner. Corrected in the narration and in the credits.
+- "35 years" of computing was initially written as "35 years of work"; the
+  source says a single processor running nonstop, which is what the card says.

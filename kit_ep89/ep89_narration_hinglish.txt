@@ -1,0 +1,84 @@
+EP89 — THE CAMERA THAT FILMS THE SKY
+Narration script (Hinglish voice). English on-screen text.
+
+--- S00 — 3.2 Gigapixels  (Rubin, and the sky it is filming)
+   • THIS CAMERA IS 3,200 MEGAPIXELS.  |  The largest digital camera ever built for astronomy, on Cerro Pachón in Chile.  [3,200]
+   • IT FOUND 50,000 ASTEROIDS.  |  Nearly all of them new. Count from 8 December 2026.  [50,000]
+   • IN SIX MONTHS.  |  The survey began in June 2026 and runs for ten years.  [6]
+   • AND IT HAS BARELY STARTED.  |  The Trifid and Lagoon nebulae, first Rubin images, June 2025.  [first]
+
+--- S01 — The Camera  (3,200 megapixels, 189 sensors)
+   • A 1.5-METRE LENS.  |  Three mirrors, one lens, and a filter wheel that swaps in seconds.  [1.5 m]
+   • 189 SENSORS. 3.2 GIGAPIXELS.  |  The focal plane is the size of a car.  [189]
+   • ONE IMAGE, 400 ULTRA HD SCREENS.  |  That is how much sky goes into a single exposure.  [400]
+   • AND 20 TERABYTES EVERY NIGHT.  |  About the size of five million songs, filmed through a hole in a dome.  [20 TB]
+
+--- S02 — The Mountain  (Cerro Pachón, 2,682 m)
+   • CERRO PACHÓN, 2,682 METRES.  |  Chile. Built for about 800 million dollars.  [2,682 m]
+   • AN 8.4-METRE MIRROR.  |  The Simonyi Survey Telescope. Two mirrors and a camera that auto-focuses itself.  [8.4 m]
+   • 40 FULL MOONS PER SHOT.  |  That is the field of view, every 30 seconds.  [40×]
+   • AND IT CAN MOVE IN SECONDS.  |  Point, shoot, move, repeat. All night, every clear night.  [seconds]
+
+--- S03 — The Haul  (50,000 asteroids in months)
+   • THE FIRST SIX WEEKS FOUND 11,000.  |  Summer 2025 test data. 1.5 months of the sky.  [11,000]
+   • BY DECEMBER, 50,000.  |  A map of new asteroid discoveries, 8 December 2026.  [50,000]
+   • 33 OF THEM COME NEAR EARTH.  |  The largest is about 500 metres across. None is a threat.  [33]
+   • AND 380 ARE BEYOND NEPTUNE.  |  Trans-Neptunian objects, in orbits nobody had mapped.  [380]
+
+--- X1 — The Hardware  (Eight metres, three gigapixels)
+   [silent data interlude — music only]
+   • One camera, 189 sensors.  |  The largest focal plane astronomy has ever flown or built.  [189]
+   • 8.4-metre mirror.  |  A mountain in Chile, a mirror the size of a living room.  [8.4 m]
+   • 3,200 megapixels.  |  One image is bigger than a wall of screens.  [3.2]
+
+--- S04 — The Distant One  (A dwarf planet candidate)
+   • A DWARF PLANET CANDIDATE.  |  2026 ED138, found in Rubin data in 2026. Not yet confirmed.  [2026]
+   • FURTHER OUT THAN ANYTHING FINDS US.  |  Its orbit keeps it in the cold outer dark, for thousands of years at a time.  [beyond]
+   • AND ONE THAT TAKES 8,000 YEARS.  |  2025 NQ585: a 10-kilometre object on an 8,000-year orbit, from near the Oort Cloud.  [8,000]
+
+--- S05 — Finding Them  (Software does the searching)
+   • A SKY THIS FULL CANNOT BE SEARCHED BY EYE.  |  Hundreds of thousands of galaxies in one field. The moving dots matter.  [hundreds]
+   • SOFTWARE FINDS THE MOTION.  |  THOR fits orbits instead of pairs of pictures — even a single night is enough.  [THOR]
+   • 648 MILLION DETECTIONS.  |  Narrowed to 96 million that could be moving. 4,825 confirmed new asteroids.  [648M]
+   • 35 YEARS OF COMPUTING. DONE IN 5 DAYS.  |  Run on cloud machines, because a single processor would still be going.  [5]
+
+--- X2 — What It Found  (Asteroids, near and far)
+   [silent data interlude — music only]
+   • 50,000 asteroids.  |  New discoveries, as of 8 December 2026.  [50,000]
+   • 33 near-Earth objects.  |  All new. None currently a threat.  [33]
+   • 380 beyond Neptune.  |  Including one dwarf planet candidate.  [380]
+
+--- S06 — The Fast One  (One spin every 1.9 minutes)
+   • ONE ASTEROID SPINS EVERY 1.9 MINUTES.  |  A large asteroid. Being that fast should tear it apart.  [1.9]
+   • IT IS THE FASTEST KNOWN OF ITS SIZE.  |  Found by a team at the University of Washington, in the first Rubin data.  [fastest]
+   • AND IT IS STILL IN ONE PIECE.  |  Which tells us how strong a pile of rubble can be.  [one]
+
+--- S07 — Alerts  (10 million a night)
+   • EVERY NIGHT, 10 MILLION ALERTS.  |  Each one: something in the sky changed since last time.  [10M]
+   • SENT OUT IN ABOUT A MINUTE.  |  Fast enough that other telescopes can swing round and watch.  [60 s]
+   • A SUPERNOVA, BEFORE AND AFTER.  |  SN 2026gzf: the same galaxy, months apart, and a new point of light.  [SN 2026gzf]
+   • AND SOMETIMES, A RIDDLE.  |  In 2025 Rubin joined the hunt for a gravitational-wave source, and helped rule out 450 candidates. It is still unexplained.  [450]
+
+--- X3 — Every Night  (20 TB, 1,000 images, 10M alerts)
+   [silent data interlude — music only]
+   • 20 TB a night.  |  Written, processed and shipped to astronomers.  [20 TB]
+   • Up to 1,000 images a night.  |  Each one 3.2 gigapixels.  [1,000]
+   • 10 million alerts a night.  |  The sky as a live feed.  [10M]
+
+--- S08 — Dark Matter  (Vera Rubin, and the missing mass)
+   • VERA RUBIN FOUND THE MISSING MASS.  |  Galaxies spin too fast for the matter we can see. Something else is there.  [dark]
+   • HER TELESCOPE MAPS 20 BILLION GALAXIES.  |  Over ten years, in six colours, from one mountain.  [20 bn]
+   • AND 200 MILLION STARS IN OUR GALAXY.  |  A 3D map of the Milky Way, built one exposure at a time.  [200 M]
+   • TO SEE HOW DARK ENERGY WORKS.  |  By measuring how the expansion of the universe has changed.  [dark]
+
+--- X4 — Ten Years  (800 visits per patch of sky)
+   [silent data interlude — music only]
+   • 800 visits per patch of sky.  |  Over ten years. The same ground, filmed again and again.  [800]
+   • 10 years.  |  One decade, then the survey ends and the archive stays.  [10]
+   • 20 billion galaxies.  |  The largest map of the sky ever attempted.  [20 bn]
+
+--- S09 — A Movie, Not a Photo  (What a decade buys)
+   • SO IT IS NOT TAKING PHOTOS.  |  It is filming.  [filming]
+   • WHAT IT FOUND IS THE FIRST SIX MONTHS.  |  50,000 asteroids, and one possible dwarf planet.  [6]
+   • WHAT IT WILL FIND IS THE NEXT TEN YEARS.  |  Anything that moves, brightens, or fades — twice a week.  [10]
+   • WHAT WOULD YOU POINT IT AT?  |  Tell us below — and we will look at the answers.  [your]

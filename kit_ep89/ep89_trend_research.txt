@@ -1,0 +1,89 @@
+EP89 — TREND RESEARCH NOTE
+The Camera That Films the Sky
+Research date: 27 December 2026
+
+------------------------------------------------------------------
+1. WHAT THE AUDIENCE IS WATCHING
+------------------------------------------------------------------
+
+Source: KreoGrid's space Shorts chart, refreshed 15 December 2026, ranked by
+views per hour over the previous seven days.
+
+  1  Biggest Space Events of 2027            25K/h · 408K views
+  2  Jupiter Is Hiding One of Its Strangest Moons  14K/h · 218K
+  3  STORY OF CASSINI SPACECRAFT             13K/h · 191K
+  4  How High Can You Jump On Different Planets  11K/h · 195K
+  5  SOLAR SYSTEM ACTUAL SIZE                 9K/h · 137K
+  6  Saturn Has 293 Moons… vs Others          9K/h · 117K   (EP88)
+...
+ 12  Who Spins FASTEST in Space?              5K/h · 80K
+
+Patterns that repeat across the top of the chart:
+  P1  a number in the first two seconds
+  P2  a comparison the viewer can argue about
+  P3  one named object with one strange trait
+  P4  a date or deadline the viewer can act on
+  P5  short beats, one idea each, visual change every few seconds
+  P6  the on-screen text carries the number, the voice carries the story
+
+------------------------------------------------------------------
+2. WHY RUBIN, THIS WEEK
+------------------------------------------------------------------
+
+The topic is not on the Shorts chart — it is on the news cycle, which is where
+the chart gets its next batch of ideas:
+
+  - 10-11 December 2026: the NSF-DOE Vera C. Rubin Observatory was formally
+    inaugurated by the President of Chile and NASA's administrator.
+  - 8 December 2026: the observatory's own asteroid count passed ~50,000.
+  - 10 December 2026: the Asteroid Institute reported ~6,200 new candidate
+    discoveries from Rubin data.
+  - 15 December 2026: the Data Preview 2 release opened to data-rights
+    holders.
+
+A topic with a birthday, a headline number and a live dataset is the closest
+thing to a scheduled trend. It also fits P1 better than anything else on the
+list: 3,200 megapixels is a number people repeat.
+
+------------------------------------------------------------------
+3. HOW EP89 APPLIES THE PATTERNS
+------------------------------------------------------------------
+
+P1 → the hook is literally the specification: "This camera is 3,200
+     megapixels", then "it found 50,000 asteroids", then "in six months".
+P2 → 3,200 megapixels = 400 ultra-HD screens; 20 TB a night = five million
+     songs; 35 years of computing done in 5 days.
+P3 → four named characters: 2026 ED138 (the dwarf-planet candidate),
+     2025 NQ585 (the 8,000-year orbit), the 1.9-minute asteroid (no name yet —
+     which is itself the point), and SN 2026gzf.
+P4 → dates throughout: survey began June 2026, inauguration December 2026,
+     count as of 8 December 2026, closest approach of NQ585 in January 2028.
+P5 → 50 shots in about nine minutes, four silent data interludes.
+P6 → every number appears as a stat card while the voice does the explaining.
+
+Deliberate departures:
+- No "top 10 discoveries" listicle, even though that is the format with the
+  best views this week.
+- No "the universe is a simulation / NASA is hiding something" framing.
+- The episode ends by asking the audience a question rather than by summarising.
+
+------------------------------------------------------------------
+4. WHAT WAS NOT COPIED
+------------------------------------------------------------------
+
+No script, sentence, title, thumbnail layout or frame from any trending video
+was reused. The structural habits in section 1 are common to the whole genre;
+the sentences here were written for this episode. Every image is genuine
+Rubin/NOIRLab telescope data or a data visualisation published by the
+observatory — nothing was taken from another channel's upload.
+
+------------------------------------------------------------------
+5. WHAT TO MEASURE ON THIS EPISODE
+------------------------------------------------------------------
+
+- 30-second retention (target >70%): the hook is three stat cards in 20 s.
+- CTR (target >5%): thumbnail is a single camera number.
+- Comments: the closing question is open-ended on purpose.
+- If chapter 3 (the asteroid haul) holds retention but chapter 5 (THOR)
+  drops it, the lesson is that software stories need a face — next time, name
+  the person who wrote the code.

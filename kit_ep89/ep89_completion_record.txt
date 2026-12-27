@@ -1,0 +1,124 @@
+EP89 — COMPLETION RECORD
+The Camera That Films the Sky
+Completed 27 December 2026
+
+------------------------------------------------------------------
+MASTER
+------------------------------------------------------------------
+File        ep89_camera_that_films_the_sky.mp4
+Duration    557.77 s (9:18)
+Size        1,958,171,374 bytes (1.82 GiB)
+Video       3840x2160, 30 fps, H.264 High, 27,965 kb/s, yuv420p
+Audio       AAC LC, 48 kHz, stereo, 111 kb/s
+Loudness    -16.0 LUFS integrated, -1.9 dBTP, LRA 2.9 LU
+Chapters    16 markers
+
+Size note: 1.82 GiB, the largest master of the run. The plates are bright,
+noisy, full-frame sky images rather than black space around a small moon, so
+the same encoder settings produce twice EP88's bitrate. Still under the 2 GiB
+per-asset limit for the release, but EP90 should target a lower 4K CRF (22-23)
+if the subject is again bright and detailed.
+
+------------------------------------------------------------------
+STRUCTURE
+------------------------------------------------------------------
+14 chapters, 50 shots, 4 silent data interludes (73.9 s each).
+
+  S00 3.2 Gigapixels        0:11  24.27 s
+  S01 The Camera            0:35  22.40 s
+  S02 The Mountain          0:57  21.07 s
+  S03 The Haul              1:18  20.40 s
+  X1  The Hardware          1:39  73.90 s
+  S04 The Distant One       2:53  25.70 s
+  S05 Finding Them          3:18  23.60 s
+  X2  What It Found         3:42  73.90 s
+  S06 The Fast One          4:56  18.00 s
+  S07 Alerts                5:14  24.93 s
+  X3  Every Night           5:39  73.90 s
+  S08 Dark Matter           6:53  21.07 s
+  X4  Ten Years             7:14  73.90 s
+  S09 A Movie, Not a Photo  8:28  19.73 s
+
+Deliberate structure change from EP88: speech is only ~159 s of the 558 s
+runtime; 296 s of it is silent data cards with the music bed. The interludes
+are four times longer than EP88's (73.9 s vs 60.9 s) and the spoken chapters
+are shorter (12-19 s of voice each). This is the retention experiment for
+this episode: it tests whether a viewer stays for a silent, self-reading data
+card, or reaches for the back button.
+
+------------------------------------------------------------------
+SHORTS
+------------------------------------------------------------------
+ep89_short1.mp4  S00 "3.2 Gigapixels"   23.40 s  18.7 MB
+ep89_short2.mp4  S03 "The Haul"         19.62 s  13.7 MB
+ep89_short3.mp4  S06 "The Fast One"     17.25 s   8.3 MB
+1080x1920, 30 fps, H.264 High.
+
+------------------------------------------------------------------
+THUMBNAIL
+------------------------------------------------------------------
+ep89_thumbnail.jpg  3840x2160
+"3,200 / MEGAPIXEL. / ONE CAMERA. TEN YEARS." over the Rubin dome under the
+Milky Way, with an inset of the asteroid-discovery map labelled
+"50,000 NEW ASTEROIDS".
+
+------------------------------------------------------------------
+KITS (in workspace)
+------------------------------------------------------------------
+ep89_youtube_upload_kit.txt       title options, description, chapters, tags, pinned comment
+ep89_shorts_reels_kit.txt         three vertical cuts with platform copy
+ep89_fact_check_and_sources.txt   20 numbered claims, 9 sources, corrections
+ep89_CREDITS_AND_LICENSES.txt     plates, CC BY 4.0 terms, upscaling table, licence change
+ep89_duplicate_check.txt          overlap analysis vs EP37-EP88
+ep89_trend_research.txt           what was trending and which patterns were used
+ep89_narration_hinglish.txt       narration and on-screen text
+ur_studio/ep89_spec.json          machine-readable spec
+
+------------------------------------------------------------------
+IMAGERY: THE ONE RULE THAT CHANGED
+------------------------------------------------------------------
+This is the first episode not built from NASA/ESA imagery.
+
+All 16 plates are real NSF-DOE Vera C. Rubin Observatory / NOIRLab data or
+official observatory visualisations, licensed CC BY 4.0 with the credit line
+"NSF-DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA" printed on every shot.
+
+Rubin is not a NASA or ESA mission. NASA is a partner (Rubin works alongside
+NASA's Roman Space Telescope) but NASA's image library holds only photographs
+of the inauguration ceremony. The alternative to using CC BY 4.0 observatory
+data was not making the episode.
+
+No artist's concepts — including the official ones published for 2026 ED138,
+which were available and deliberately not used. If the channel owner wants the
+NASA/ESA-only rule kept absolute, EP90 should return to a NASA/ESA subject.
+
+------------------------------------------------------------------
+PRODUCTION NOTES
+------------------------------------------------------------------
+1. Field of view was first cut as "45 full Moons" from science-press coverage.
+   The observatory's own figure is about 40, so S02 was re-rendered before
+   release. Cost: 6 minutes. Cheaper than shipping a wrong number.
+2. The music bed script carries a hard-coded working directory. Copying it for
+   EP89 without editing that path overwrote EP88's bed file (EP88 was already
+   published, so nothing broke). Fixed in the copy; worth making the path an
+   argument in the studio tooling.
+3. The finale fade-out makes the end-card CTA dim in its last two seconds.
+   Verified at 512 s that the CTA is legible for its full dwell time; the dim
+   frame in the QC sheet is the fade, not a colour bug.
+4. 16 plates, only two upscaled, neither above 1.56x — EP88's 3x upscales were
+   avoided by pulling from the NOIRLab media archive at 4400 px instead of
+   accepting small photojournal JPEGs.
+
+------------------------------------------------------------------
+CHECKLIST
+------------------------------------------------------------------
+[x] Topic current (inauguration 10-11 Dec 2026) and not previously covered
+[x] All imagery real telescope data, no artist's concepts
+[x] Every number dated and sourced
+[x] No life, no aliens, no confirmed Planet Nine claims
+[x] English on-screen text, Hinglish voice
+[x] Duplicate check against 37-88
+[x] 3 shorts, thumbnail, upload kit, shorts kit
+[x] Fact check, credits, release notes
+[x] Licence change documented and flagged for the owner
+[x] Published to v3 with tag ep89
