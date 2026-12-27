@@ -1,0 +1,28 @@
+EP90 PUBLISH VERIFICATION
+Checked 27 December 2026
+
+Repository   https://github.com/amaniimtuniversity-ux/v3
+Commit       231dc5e  "EP90: Voyager 1 One Light-Day — 4K master, 3 shorts, kit, fact check, credits"
+Tag          ep90 -> 231dc5e
+Release      499488087
+URL          https://github.com/amaniimtuniversity-ux/v3/releases/tag/ep90
+
+Assets (8), verified with HTTP range requests (expect 206):
+
+  ep90_voyager_one_light_day.mp4     836,076,533 B   206 OK
+  ep90_thumbnail.jpg                     706,408 B   206 OK
+  ep90_spec.json                          20,915 B   206 OK
+  ep90_fact_check_and_sources.txt          9,011 B   206 OK
+  ep90_youtube_upload_kit.txt              6,910 B   206 OK
+  ep90_CREDITS_AND_LICENSES.txt            5,934 B   206 OK
+  ep90_trend_research.txt                  4,274 B   206 OK
+  ep90_shorts_reels_kit.txt                3,618 B   206 OK
+
+Shorts in workspace: ep90_short1/2/3.mp4 (19.27 / 20.58 / 22.47 s).
+
+Master integrity: 542.47 s, 3840x2160, 30 fps, H.264 High 12,209 kb/s,
+AAC 48 kHz stereo 111 kb/s, -15.9 LUFS, -2.0 dBTP, LRA 3.1 LU.
+Upload took 43 s.
+
+Licence: NASA/JPL public domain throughout; credits on screen and in the
+description. No CC BY material this episode (EP89's exception not repeated).
