@@ -29,3 +29,22 @@ Master integrity:
 Licence check: every asset is either original work or CC BY 4.0 Rubin/NOIRLab
 imagery, with the credit line present in the video, the description and
 ep89_CREDITS_AND_LICENSES.txt. No third-party footage.
+
+=====================================================================
+ADDENDUM — 27 November 2026: vertical shorts backfilled
+=====================================================================
+The three vertical shorts for EP89 were never attached to this release;
+the note above records them as staying in the workspace only. They are now
+on the release, in v3 where the rest of EP89 lives (NOT v4).
+
+  ep89_short1.mp4    18,664,198 B   23.40 s  1080x1920 30 fps
+  ep89_short2.mp4    13,653,643 B   19.62 s  1080x1920 30 fps
+  ep89_short3.mp4     8,335,984 B   17.25 s  1080x1920 30 fps
+
+False-colour / missing kit files were also backfilled in the same pass so
+the release matches the EP91+ standard: credits and licences, completion
+record, duplicate check, narration script. Release now holds 14 assets.
+
+Each short was range-checked (HTTP 206, "ftypisom" at offset 4) and is the
+same file that was already published to the channel, so nothing on YouTube
+has to be re-uploaded.

@@ -29,3 +29,22 @@ Master integrity, read back from the downloaded range and from the local file:
 Remote history note: the first push was rejected as non-fast-forward because
 the clone was behind origin. Rebased onto 4d272ca, resolved a duplicate
 mkbed87.sh add, then pushed 4837664 and force-updated the ep88 tag.
+
+=====================================================================
+ADDENDUM — 27 November 2026: vertical shorts backfilled
+=====================================================================
+The three vertical shorts for EP88 were never attached to this release;
+the note above records them as staying in the workspace only. They are now
+on the release, in v3 where the rest of EP88 lives (NOT v4).
+
+  ep88_short1.mp4     2,574,200 B   19.93 s  1080x1920 30 fps
+  ep88_short2.mp4     3,669,013 B   27.62 s  1080x1920 30 fps
+  ep88_short3.mp4     6,091,719 B   28.70 s  1080x1920 30 fps
+
+False-colour / missing kit files were also backfilled in the same pass so
+the release matches the EP91+ standard: credits and licences, completion
+record, duplicate check, narration script. Release now holds 14 assets.
+
+Each short was range-checked (HTTP 206, "ftypisom" at offset 4) and is the
+same file that was already published to the channel, so nothing on YouTube
+has to be re-uploaded.

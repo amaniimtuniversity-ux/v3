@@ -26,3 +26,22 @@ Upload took 43 s.
 
 Licence: NASA/JPL public domain throughout; credits on screen and in the
 description. No CC BY material this episode (EP89's exception not repeated).
+
+=====================================================================
+ADDENDUM — 27 November 2026: vertical shorts backfilled
+=====================================================================
+The three vertical shorts for EP90 were never attached to this release;
+the note above records them as staying in the workspace only. They are now
+on the release, in v3 where the rest of EP90 lives (NOT v4).
+
+  ep90_short1.mp4     3,723,997 B   19.27 s  1080x1920 30 fps
+  ep90_short2.mp4     5,660,405 B   20.58 s  1080x1920 30 fps
+  ep90_short3.mp4     7,086,685 B   22.47 s  1080x1920 30 fps
+
+False-colour / missing kit files were also backfilled in the same pass so
+the release matches the EP91+ standard: credits and licences, completion
+record, duplicate check, narration script. Release now holds 14 assets.
+
+Each short was range-checked (HTTP 206, "ftypisom" at offset 4) and is the
+same file that was already published to the channel, so nothing on YouTube
+has to be re-uploaded.

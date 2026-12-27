@@ -1,0 +1,67 @@
+EP88-EP90 — SHORTS BACKFILL RECORD (v3)
+Unseen Reality · retro-fix committed 27 November 2026 (IST)
+
+=====================================================================
+WHAT WAS WRONG
+=====================================================================
+EP88, EP89 and EP90 shipped without their three vertical shorts on the
+release. The EP88 verification note even said so explicitly: "Shorts stay in
+the workspace, not attached to the release, per the pattern used since EP84."
+That pattern ended at EP91, which shipped 16 assets including its shorts.
+So EP88-EP90 were the only episodes in the run whose shorts lived nowhere
+but this workspace — nothing to download, nothing to re-post.
+
+=====================================================================
+WHAT WAS DONE
+=====================================================================
+Uploaded to the three v3 releases (amaniimtuniversity-ux/v3 — NOT v4):
+
+  ep88  499327540   7 -> 14 assets
+  ep89  499412374   8 -> 14 assets
+  ep90  499488087   8 -> 14 assets
+
+Per episode, added:
+
+  epXX_short1.mp4 / short2 / short3     1080x1920, 30 fps, H.264 + AAC 48 kHz
+  plus the kit files that were also missing from the release:
+    ep88   CREDITS_AND_LICENSES, completion_record, duplicate_check,
+           narration_hinglish
+    ep89   completion_record, duplicate_check, narration_hinglish
+    ep90   completion_record, duplicate_check, narration_hinglish
+
+Nothing was re-rendered. These are byte-identical to the files already used
+on the channel, so no YouTube upload needs replacing.
+
+  EP   short        duration   size
+  88   short1        19.93 s     2,574,200 B
+  88   short2        27.62 s     3,669,013 B
+  88   short3        28.70 s     6,091,719 B
+  89   short1        23.40 s    18,664,198 B
+  89   short2        19.62 s    13,653,643 B
+  89   short3        17.25 s     8,335,984 B
+  90   short1        19.27 s     3,723,997 B
+  90   short2        20.58 s     5,660,405 B
+  90   short3        22.47 s     7,086,685 B
+
+=====================================================================
+VERIFICATION
+=====================================================================
+All 42 assets across the three releases report state "uploaded".
+Range check on one short per episode: HTTP 206, container signature
+"ftypisom" at offset 4, Content-Range matching the asset size.
+
+=====================================================================
+KNOWN QUALITY ISSUE IN THESE NINE SHORTS (unchanged, documented)
+=====================================================================
+EP88-EP90 shorts were cut by cropping the finished horizontal master to
+9:16, so the on-screen stat chip — which sits at the right edge of the 16:9
+frame — survives only as a translucent box with its label clipped at the
+right border. Visible in most shots of all nine files.
+
+EP91 onwards fixed this (shorts built from clean plates with portrait
+layouts). EP93 goes further: hooks auto-fit the 900 px safe width and the
+CTA sits inside the feed crop.
+
+Re-cutting EP88-EP90 is possible but would produce files that no longer
+match what is already live on the channel. Left as-is deliberately; the
+decision is the channel owner's.
